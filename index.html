@@ -122,6 +122,9 @@ details.grp:not([open])>summary::after{transform:rotate(90deg)}
 .vid:hover{border-color:#c00}.vid .play{flex:none;width:40px;height:40px;border-radius:10px;background:#d61f1f;color:#fff;display:grid;place-items:center;font-size:15px}
 .vid b{display:block;font-size:14px}.vid small{display:block;color:var(--muted);font-size:11.5px;direction:ltr;text-align:start;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:220px}
 .srcs{margin:0;padding-inline-start:20px}.srcs li{margin:6px 0}
+.btn.navb{background:var(--surface);color:var(--primary2);border:1px solid var(--primary2);font-weight:600}
+.btn.navb:hover{background:var(--primary2);color:#fff}
+[data-theme=dark] .btn.navb{color:var(--ink);border-color:var(--line)}[data-theme=dark] .btn.navb:hover{background:var(--primary2);border-color:var(--primary2)}
 details.why summary{cursor:pointer;font-size:12.5px;color:var(--primary2);margin-top:6px}
 .tool{border:1px solid var(--line);border-radius:var(--radius);padding:16px;margin-top:16px;background:var(--surface2)}
 .tool>.card-h h3{margin:0;font-size:17px}
@@ -553,20 +556,20 @@ const CASES = {
   facts:[["التاريخ","Date","29 مايو 1985","29 May 1985"],["المكان","Place","ملعب هيسل – بروكسل، بلجيكا","Heysel Stadium – Brussels, Belgium"],
    ["الفعالية","Event","نهائي كأس أوروبا: ليفربول × يوفنتوس","European Cup final: Liverpool v Juventus"],["الحضور","Attendance","نحو 58 ألف","About 58,000"],
    ["الوفيات","Deaths","39 (أغلبهم مشجعو يوفنتوس)","39 (mostly Juventus fans)"],["الإصابات","Injuries","نحو 600","About 600"],["نوع الحادثة","Type","هجوم جماهيري ثم انهيار جدار احتواء","Fan charge, then a retaining-wall collapse"]],
-  sumAr:"قبل النهائي اخترق مشجعو ليفربول سياجاً واهياً يفصلهم عن قسم مجاور فيه مشجعو يوفنتوس، فاندفع هؤلاء هرباً نحو جدار احتواء متهالك انهار تحت الضغط. الملعب كان قديماً ورديء الصيانة وسبق أن أخفق في عمليات تفتيش، ومع ذلك اعتُمد لاستضافة أكبر مباراة أندية في أوروبا.",
-  sumEn:"Before the final, Liverpool fans breached a flimsy fence separating them from an adjacent section holding Juventus fans, who fled towards a decaying retaining wall that collapsed under the pressure. The stadium was old, poorly maintained and had failed earlier inspections, yet it was approved to host Europe's biggest club match.",
-  timeline:[["قبل الفعالية","Before","ملعب من العشرينات بحالة سيئة: مدرجات وقوف، أسوار من شبك رقيق، جدران متآكلة.","1920s stadium in poor repair: standing terraces, thin wire fences, crumbling walls."],
-   ["قبل البداية","Pre-match","مناوشات وقذف أشياء عبر الفصل بين الجماهير.","Skirmishes and objects thrown across the segregation line."],
-   ["نحو ساعة قبل البداية","~1h before KO","مشجعو ليفربول يخترقون السياج ويندفعون نحو القسم المجاور.","Liverpool fans breach the fence and charge the adjacent section."],
-   ["دقائق","Minutes","الهاربون يُحشرون على جدار الاحتواء فينهار؛ 39 وفاة.","Those fleeing are pressed against the retaining wall, which collapses; 39 die."],
-   ["مساء اليوم","Same evening","لُعبت المباراة رغم الكارثة لأسباب تتعلق بالنظام العام.","The match was played anyway for public-order reasons."],
-   ["2 يونيو 1985","2 June 1985","يويفا يحظر الأندية الإنجليزية 5 سنوات وليفربول 6.","UEFA bans English clubs for 5 years, Liverpool for 6."]],
+  sumAr:"قبل النهائي اخترق مشجعو ليفربول سياجاً واهياً يفصلهم عن القسم Z (المخصص نظرياً لجماهير محايدة والممتلئ فعلياً بمشجعي يوفنتوس)، فاندفع هؤلاء هرباً نحو جدار احتواء متهالك انهار تحت الضغط. الملعب كان قديماً ورديء الصيانة وسبق أن أخفق في عمليات تفتيش، ومع ذلك اعتُمد لاستضافة أكبر مباراة أندية في أوروبا.",
+  sumEn:"Before the final, Liverpool fans breached a flimsy fence separating them from section Z (meant for neutral fans but largely filled with Juventus supporters), who fled towards a decaying retaining wall that collapsed under the pressure. The stadium was old, poorly maintained and had failed earlier inspections, yet it was approved to host Europe's biggest club match.",
+  timeline:[["قبل الفعالية","Before","ملعب من العشرينات بحالة سيئة وسبق أن أخفق في التفتيش. قسم Z المجاور لجماهير ليفربول خُصّصت تذاكره لجماهير بلجيكية محايدة، لكن امتلأ بمشجعين ليوفنتوس، ولا يفصله عن جماهير ليفربول إلا سياج شبكي رقيق.","1920s stadium in poor repair that had failed inspections. Section Z, next to the Liverpool end, was sold to neutral Belgian fans but filled largely with Juventus supporters, separated from Liverpool fans only by a thin wire fence."],
+   ["نحو 19:00","About 19:00","قبل ساعة تقريباً من البداية المقررة بدأ تبادل رمي الحجارة والمقذوفات بين القسمين X وZ؛ تآكل المدرجات جعل الحجارة في متناول الجماهير.","About an hour before the scheduled kick-off, stones and missiles start flying between sections X and Z; the crumbling terraces put loose stones within reach."],
+   ["نحو 19:45","About 19:45","مجموعة من مشجعي ليفربول تخترق السياج وتندفع نحو القسم Z.","A group of Liverpool fans breaches the wire fence and charges into section Z."],
+   ["الدقائق التالية","Minutes later","المتراجعون لا يجدون مخرجاً فيُحشرون على الجدار الجانبي حتى ينهار؛ 39 وفاة ونحو 600 إصابة.","With nowhere to go, those retreating are pressed against the side wall until it collapses; 39 die and about 600 are injured."],
+   ["مساء اليوم","Same evening","المباراة تُلعب بعد تأخير لأسباب تتعلق بالنظام العام، ويفوز يوفنتوس 1–0.","The match is played after a delay for public-order reasons; Juventus win 1–0."],
+   ["2 يونيو 1985","2 June 1985","يويفا يحظر الأندية الإنجليزية من البطولات الأوروبية 5 سنوات، وليفربول 6.","UEFA bans English clubs from European competition for 5 years, Liverpool for 6."]],
   causesAr:["اعتماد منشأة غير صالحة إنشائياً لحدث عالي المخاطر.","فصل ضعيف بين جماهير متنافسة (سياج شبكي) وقسم مجاور غير مضبوط.","إشارات مبكرة (قذف أشياء) دون تدخل استباقي.","قرارات شرطية سابقة سمحت بدخول جماهير مشاغبة بدل التعامل معها."],
   causesEn:["A structurally unfit venue approved for a high-risk event.","Weak segregation of rival fans (wire fence) and an uncontrolled adjacent section.","Early signals (objects thrown) without proactive intervention.","Earlier police decisions admitted disorderly fans instead of dealing with them."],
   courseAr:["قائمة البنية: لا اعتماد لمنشأة لم تجتز التفتيش؛ الجدران والحواجز جزء من حساب السعة.","الفصل: منطقة عازلة فعلية + بيع تذاكر يمنع اختلاط الجماهير المتنافسة.","مؤشرات السلوك: قذف الأشياء عبر الفصل مؤشر تصعيد يستلزم إجراءً فورياً."],
   courseEn:["Structure checklist: never approve a venue that failed inspection; walls and barriers are part of the capacity calculation.","Segregation: a real buffer zone + ticketing that prevents rival fans mixing.","Behaviour indicators: objects thrown across segregation are an escalation signal requiring immediate action."],
   videos:[["وثائقي عن كارثة هيسل","Heysel disaster documentary","Heysel stadium disaster 1985 documentary"],["أرشيف التغطية الإخبارية","News archive coverage","Heysel 1985 news archive"]],
-  sources:[["Britannica – Heysel Stadium disaster","https://www.britannica.com/event/Heysel-Stadium-Disaster"],["UEFA – Football mourns Heysel victims","https://www.uefa.com/uefachampionsleague/news/0253-0d7b1e29a07a-96de9655acd4-1000--1984-85-football-mourns-heysel-victims/"],["Wikipedia – Heysel Stadium disaster","https://en.wikipedia.org/wiki/Heysel_Stadium_disaster"]]},
+  sources:[["Euronews – Heysel: a tragedy waiting to happen","https://www.euronews.com/2015/05/28/heysel-a-tragedy-waiting-to-happen"],["Britannica – Heysel Stadium disaster","https://www.britannica.com/event/Heysel-Stadium-Disaster"],["UEFA – Football mourns Heysel victims","https://www.uefa.com/uefachampionsleague/news/0253-0d7b1e29a07a-96de9655acd4-1000--1984-85-football-mourns-heysel-victims/"],["Wikipedia – Heysel Stadium disaster","https://en.wikipedia.org/wiki/Heysel_Stadium_disaster"]]},
  LP10:{
   facts:[["التاريخ","Date","24 يوليو 2010","24 July 2010"],["المكان","Place","دويسبورغ، ألمانيا (ساحة شحن سابقة)","Duisburg, Germany (former freight yard)"],
    ["الفعالية","Event","مهرجان لوف باريد للموسيقى","Love Parade music festival"],["الحضور","Attendance","متنازع عليه: المنظّم أعلن 1.4 مليون والشرطة قدّرت نحو 400 ألف","Disputed: organiser claimed 1.4m, police estimated ~400,000"],
@@ -766,7 +769,7 @@ function profile(e){const p=e.profile;const f=(k,lab,type="text")=>`<label class
  ${s("rival","rival",[t("no"),t("yes")])}${f("langs","langs")}${s("risk","risk",UI.levels[L])}${f("manager","manager")}</div></section>
  <section class="card banner lvl-green" style="display:block">${t("golden")}</section>${nextPrev()}`}
 function nextPrev(){const ks=NAV().map(x=>x[0]);const i=ks.indexOf(tab);const p=ks[i-1],n=ks[i+1];const nm=k=>NAV().find(x=>x[0]===k)[1];
- return `<div class="nextprev noprint">${p?`<button class="btn" data-tab="${p}">${L?"←":"→"} ${esc(nm(p))}</button>`:"<span></span>"}${n?`<button class="btn pri" data-tab="${n}">${esc(nm(n))} ${L?"→":"←"}</button>`:""}</div>`}
+ return `<div class="nextprev noprint">${p?`<button class="btn navb" data-tab="${p}">${L?"←":"→"} ${esc(nm(p))}</button>`:"<span></span>"}${n?`<button class="btn navb" data-tab="${n}">${esc(nm(n))} ${L?"→":"←"}</button>`:""}</div>`}
 
 /* ================= phase ================= */
 function phase(e,ph){const s=stats(e);const[a,b]=s.per[ph.id];const idx=PHASES.indexOf(ph)+1;
@@ -907,7 +910,7 @@ function casePage(k){const c=CASES[k],le=LESSONS[k];if(!c)return reference();con
  <div class="banner lvl-orange"><b>${A(le.lessonAr,le.lessonEn)}</b></div>
  <h3>${t("facts")}</h3><dl class="facts">${c.facts.map(f=>`<div><dt>${A(f[0],f[1])}</dt><dd>${A(f[2],f[3])}</dd></div>`).join("")}</dl>
  <h3>${t("whatHap")}</h3><p class="lead">${A(c.sumAr,c.sumEn)}</p>
- <h3>${t("timeline")}</h3><ol class="tl">${c.timeline.map(x=>`<li><b><bdi>${esc(x[0])}</bdi></b><span>${A(x[1],x[2])}</span></li>`).join("")}</ol>
+ <h3>${t("timeline")}</h3><ol class="tl">${c.timeline.map(x=>{const tm=x.length>3?(L?x[1]:x[0]):x[0],o=x.length>3?2:1;return `<li><b><bdi>${esc(tm)}</bdi></b><span>${A(x[o],x[o+1])}</span></li>`}).join("")}</ol>
  <div class="grid2"><div><h3>${t("causes")}</h3><ul class="clist">${(L?c.causesEn:c.causesAr).map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>
  <div><h3>${t("courseLink")}</h3><ul class="clist ok">${(L?c.courseEn:c.courseAr).map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div></div>
  <dl class="facts" style="margin-top:6px"><div><dt>${t("rootC")}</dt><dd>${A(le.rootAr,le.rootEn)}</dd></div><div><dt>${t("sig")}</dt><dd>${A(le.sigAr,le.sigEn)}</dd></div><div><dt>${t("toolC")}</dt><dd>${A(le.toolAr,le.toolEn)}</dd></div></dl>
@@ -916,7 +919,7 @@ function casePage(k){const c=CASES[k],le=LESSONS[k];if(!c)return reference();con
  <p class="small muted">${t("ytNote")}</p>
  <h3>${t("sources")}</h3><ol class="srcs">${c.sources.map(x=>`<li><a href="${x[1]}" target="_blank" rel="noopener"><bdi dir="ltr">${esc(x[0])}</bdi></a></li>`).join("")}</ol>
  <p class="small muted">${t("caseNote")}</p></section>
- <div class="nextprev noprint">${(()=>{const ks=Object.keys(CASES),j=ks.indexOf(k),p=ks[j-1],n=ks[j+1];return (p?`<button class="btn" data-case="${p}">${L?"←":"→"} ${esc(L?LESSONS[p].en:LESSONS[p].ar)}</button>`:"<span></span>")+(n?`<button class="btn pri" data-case="${n}">${esc(L?LESSONS[n].en:LESSONS[n].ar)} ${L?"→":"←"}</button>`:"")})()}</div>`}
+ <div class="nextprev noprint">${(()=>{const ks=Object.keys(CASES),j=ks.indexOf(k),p=ks[j-1],n=ks[j+1];return (p?`<button class="btn navb" data-case="${p}">${L?"←":"→"} ${esc(L?LESSONS[p].en:LESSONS[p].ar)}</button>`:"<span></span>")+(n?`<button class="btn navb" data-case="${n}">${esc(L?LESSONS[n].en:LESSONS[n].ar)} ${L?"→":"←"}</button>`:"")})()}</div>`}
 
 /* ================= share: report specs ================= */
 function specHeader(e,title){return{title,event:e.profile.name,meta:[e.profile.venue,e.profile.date&&e.profile.date.replace("T"," ")].filter(Boolean).join(" · ")}}
