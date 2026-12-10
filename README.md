@@ -1,0 +1,39 @@
+# CMEC – Crowd Manager Event Checklist | قائمة تحقق مدير الحشود
+
+**العربية** · [English](#english)
+
+صفحة ويب تفاعلية تساعد مدير الحشود على بناء خطة عمل أي فعالية رياضية أو جماهيرية ومتابعة جاهزيتها، من الحوكمة قبل الحدث إلى التحسين بعده. المحتوى مبني على برنامج «إدارة الحشود في الفعاليات الرياضية – مسار مدير الحشود».
+
+## المحتوى
+- **قائمة تحقق بست مراحل:** الحوكمة والأدوار، السعة والتصميم والتدفق، المخاطر والطوارئ، الحماية والوصول والتواصل والتنسيق، يوم الفعالية، ما بعد الفعالية. البنود الحرجة معلّمة، ولكل بند مالك ومهلة وملاحظة.
+- **حاسبة السعة الآمنة** بمعادلات الدليل الأخضر، وتعطي السعة المعتمدة (الأدنى بين القيود) والقيد الحاكم.
+- **مصفوفة مخاطر** (الاحتمالية × الأثر) مع خريطة حرارية.
+- **خريطة تبعات** تقترح نقطة الرافعة.
+- **منشئ RACI** يتحقق تلقائياً من قاعدة المالك الواحد.
+- **وضع يوم الفعالية:** مستويات الإنذار، إعلان الحادث، سجل قرارات بمؤقت 5 دقائق (OODA)، ورسائل جاهزة للجمهور.
+- **مراجعة ما بعد الحدث:** الدروس المستفادة ومؤشرات الأداء.
+- **قسم مرجعي:** المصطلحات، مقارنة VOC/EOC/ICS، ودروس الكوارث الخمس.
+
+## الاستخدام
+افتح `index.html` في المتصفح. لا يحتاج خادماً ولا تسجيل دخول. البيانات تُحفظ في متصفحك فقط، ويمكن تصديرها بصيغة JSON أو CSV أو طباعتها PDF.
+تبديل اللغة من زر الشريط العلوي، أو مباشرة عبر الرابط `?lang=en` أو `?lang=ar`.
+
+---
+
+## English
+An interactive single-page tool that helps crowd managers build and track the plan for any sports or public event, from pre-event governance to post-event improvement. Content is based on the *Crowd Management in Sports Events – Crowd Manager track* programme.
+
+**Includes:**
+- A six-phase checklist with critical flags, owners and due dates.
+- A Green Guide safe-capacity calculator.
+- A risk matrix with heat map.
+- A consequence map with a leverage-point suggestion.
+- A RACI builder with single-owner validation.
+- An event-day mode with alert levels, incident declaration, a 5-minute OODA decision log and ready public messages.
+- A post-event review with lessons learned and KPIs.
+- A reference glossary.
+
+**Use:** open `index.html` in a browser. No server and no login are needed. Data stays in your browser's local storage, and you can export it as JSON or CSV or print it to PDF. Switch language from the header, or link directly with `?lang=en` or `?lang=ar`.
+
+## Files
+- `index.html`: the complete page (data, styles and script in one file).

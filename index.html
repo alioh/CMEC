@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>دليل مدير الحشود | Crowd Manager Event Checklist</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5f7fa;--card:#fff;--ink:#14213d;--muted:#5b6475;--line:#dde3ec;--brand:#0b2545;--accent:#13856b;--accent-soft:#e3f4ef;
+--red:#c62828;--orange:#e07b00;--yellow:#c9a400;--green:#2e7d32;--red-bg:#fdecea;--orange-bg:#fff2e0;--yellow-bg:#fff9db;--green-bg:#e8f5e9;--shadow:0 1px 3px rgba(16,24,40,.08)}
+[data-theme=dark]{--bg:#0e1420;--card:#172131;--ink:#e8edf5;--muted:#9aa6b8;--line:#2a3648;--brand:#8fb3ff;--accent:#3cc49c;--accent-soft:#16352f;
+--red-bg:#3a1a1a;--orange-bg:#3a2a12;--yellow-bg:#36321a;--green-bg:#183020;--shadow:none}
+*{box-sizing:border-box}
+body{margin:0;font-family:"IBM Plex Sans Arabic",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;font-size:15px}
+button,input,select,textarea{font:inherit;color:inherit}
+header.top{background:var(--brand);color:#fff;padding:10px 16px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+[data-theme=dark] header.top{background:#0a1a33}
+header.top h1{font-size:17px;margin:0;flex:1 1 220px}
+header.top select,header.top button{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);color:#fff;border-radius:8px;padding:6px 10px;cursor:pointer}
+header.top select option{color:#000}
+nav.tabs{display:flex;gap:4px;overflow-x:auto;padding:8px 12px;background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:19}
+nav.tabs button{border:0;background:none;padding:8px 12px;border-radius:8px;white-space:nowrap;cursor:pointer;color:var(--muted)}
+nav.tabs button.on{background:var(--accent-soft);color:var(--accent);font-weight:600}
+main{max-width:1100px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:14px;box-shadow:var(--shadow)}
+h2{font-size:20px;margin:0 0 6px}h3{font-size:16px;margin:16px 0 8px}
+.muted{color:var(--muted)}.small{font-size:13px}
+.grid{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
+label.f{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--muted)}
+input,select,textarea{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:7px 9px;width:100%}
+textarea{min-height:60px;resize:vertical}
+.btn{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:7px 12px;cursor:pointer}
+.btn.pri{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.big{padding:14px 18px;font-size:16px}
+.btn:focus-visible,input:focus-visible,select:focus-visible,button:focus-visible{outline:3px solid #4d90fe;outline-offset:1px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.bar{height:8px;background:var(--line);border-radius:6px;overflow:hidden}.bar>i{display:block;height:100%;background:var(--accent)}
+.pill{display:inline-block;padding:1px 8px;border-radius:20px;font-size:12px;font-weight:600}
+.crit{background:var(--red-bg);color:var(--red)}.oos{background:var(--accent-soft);color:var(--accent)}
+.lvl-red{background:var(--red-bg);color:var(--red)}.lvl-orange{background:var(--orange-bg);color:var(--orange)}.lvl-yellow{background:var(--yellow-bg);color:var(--yellow)}.lvl-green{background:var(--green-bg);color:var(--green)}
+details.grp{border-top:1px solid var(--line);padding:6px 0}details.grp>summary{cursor:pointer;font-weight:600;padding:6px 0}
+.item{display:grid;grid-template-columns:28px 1fr;gap:8px;padding:10px 0;border-bottom:1px dashed var(--line)}
+.item input[type=checkbox]{width:20px;height:20px;margin-top:3px}
+.item.done .txt{color:var(--muted);text-decoration:line-through}
+.meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:6px;margin-top:6px}
+.meta input{padding:5px 8px;font-size:13px}
+.lesson{font-size:13px;background:var(--accent-soft);border-radius:8px;padding:6px 10px;margin-top:6px}
+.tool{border:2px solid var(--accent-soft);border-radius:12px;padding:14px;margin-top:14px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{border-bottom:1px solid var(--line);padding:6px;text-align:start;vertical-align:top}
+th{font-size:13px;color:var(--muted);font-weight:600}
+.scroll{overflow-x:auto}
+.kpi{display:flex;flex-direction:column;padding:12px;border-radius:10px;background:var(--bg);border:1px solid var(--line)}
+.kpi b{font-size:22px}
+.gov{outline:3px solid var(--accent);background:var(--accent-soft)}
+.warn{padding:8px 12px;border-radius:8px;margin:6px 0;font-size:14px}
+.heat{display:grid;grid-template-columns:28px repeat(5,1fr);gap:3px;max-width:380px;direction:ltr}
+.heat div{min-height:42px;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600;text-align:center}
+.heat .ax{background:none;color:var(--muted)}
+.alerts{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.alerts button{border:2px solid transparent;border-radius:10px;padding:12px 4px;font-weight:700;cursor:pointer}
+.alerts button.on{border-color:var(--ink)}
+.timer{font-size:28px;font-weight:700;font-variant-numeric:tabular-nums}
+.late{color:var(--red)}
+.owner-card{padding:12px;border-radius:10px;font-weight:600}
+svg text{font-family:inherit}
+.hide{display:none!important}
+footer{max-width:1100px;margin:0 auto;padding:16px;color:var(--muted);font-size:12px}
+@media (max-width:640px){main{padding:10px}.card{padding:12px}.alerts{grid-template-columns:repeat(2,1fr)}}
+@media print{header.top,nav.tabs,.noprint,.btn,footer{display:none!important}body{background:#fff;color:#000;font-size:12px}.card{box-shadow:none;break-inside:avoid;border-color:#bbb}.hide{display:none!important}.print-all section{display:block!important}details{display:block}details>*{display:block}}
+</style>
+</head>
+<body>
+<header class="top">
+ <h1 id="t-title"></h1>
+ <select id="eventSel" aria-label="event"></select>
+ <button id="newEv" class="noprint"></button>
+ <button id="langBtn" aria-label="language">English</button>
+ <button id="themeBtn" aria-label="theme">🌓</button>
+</header>
+<nav class="tabs" id="tabs" role="tablist"></nav>
+<main id="main"></main>
+<footer id="foot"></footer>
+<script>/* CMEC – content data (Arabic / English). Source: Sports Crowd Management – Manager track (LDI / Ministry of Sport) */
+const LESSONS = {
+  H89: {ar:"هيلزبره 1989", en:"Hillsborough 1989",
+    rootAr:"لا مالك لقرار السعة", rootEn:"No owner for the capacity decision",
+    sigAr:"معدّل العبور مقابل المنتظرين", sigEn:"Pass-through rate vs. people waiting",
+    toolAr:"RACI + السعة الآمنة", toolEn:"RACI + safe capacity",
+    lessonAr:"السعة الآمنة وفصل التدفقات ووحدة القيادة قرارات حوكمة تُتخذ وتُملك مسبقاً.",
+    lessonEn:"Safe capacity, flow separation and unity of command are governance decisions owned in advance."},
+  HY85: {ar:"هيسل 1985", en:"Heysel 1985",
+    rootAr:"اعتماد منشأة غير صالحة وفصل غير كافٍ", rootEn:"Unfit venue approved, weak segregation",
+    sigAr:"قذف الأشياء عبر الفصل", sigEn:"Objects thrown across segregation",
+    toolAr:"قائمة البنية والفصل", toolEn:"Structure & segregation checklist",
+    lessonAr:"سلوك الجماهير المتنافسة يُدار بالتصميم والفصل الاستباقي قبل الاستجابة.",
+    lessonEn:"Rival-fan behaviour is managed by design and proactive segregation before response."},
+  LP10: {ar:"لوف باريد 2010", en:"Love Parade 2010",
+    rootAr:"نقطة فشل مفردة (منفذ وحيد)", rootEn:"Single point of failure (one access route)",
+    sigAr:"تباطؤ التدفق عند المنحدر", sigEn:"Flow slowing at the ramp",
+    toolAr:"عتبات الإنذار بالبيانات", toolEn:"Data-driven alert thresholds",
+    lessonAr:"تصميم التدفق قرار مخاطر استراتيجي؛ المنفذ الوحيد يُزال في مرحلة التصميم.",
+    lessonEn:"Flow design is a strategic risk decision; a single access route must be removed at design stage."},
+  PS12: {ar:"بورسعيد 2012", en:"Port Said 2012",
+    rootAr:"مؤشرات بلا تفعيل", rootEn:"Indicators without activation",
+    sigAr:"النزول المتكرر إلى الملعب", sigEn:"Repeated pitch incursions",
+    toolAr:"مصفوفة التحديث + RACI", toolEn:"Update matrix + RACI",
+    lessonAr:"خطة لا تُفعَّل عند المؤشر الصحيح = لا خطة؛ والفجوة بين الجهات أخطر من ضعف جهة واحدة.",
+    lessonEn:"A plan not activated at the right indicator is no plan; gaps between agencies are worse than one weak agency."},
+  SDF22: {ar:"ستاد دو فرانس 2022", en:"Stade de France 2022",
+    rootAr:"لا إشراف موحّد", rootEn:"No unified oversight",
+    sigAr:"تكدّس عند نقطة التفتيش", sigEn:"Crowding at the checkpoint",
+    toolAr:"خطة اتصال + قائمة الامتثال", toolEn:"Communication plan + compliance checklist",
+    lessonAr:"الرسالة الأولى الخاطئة أعلى كلفة من صمت مدروس قصير؛ ونزاهة التذاكر التزام.",
+    lessonEn:"A wrong first message costs more than a short considered silence; ticket integrity is an obligation."}
+};
+
+/* item: [id, ar, en, critical(1/0), outOfScope(1/0), lessonKey] */
+const PHASES = [
+ {id:"p1", ar:"الحوكمة والأدوار", en:"Governance & roles", whenAr:"قبل الفعالية بأسابيع", whenEn:"Weeks before",
+  goalAr:"لا يبقى أي قرار حرِج بلا مالك واضح قبل الفعالية.", goalEn:"No critical decision is left without a clear owner before the event.",
+  tools:["raci"],
+  groups:[
+   {ar:"الصلاحيات وحدودها", en:"Authority and its limits", items:[
+    ["p1a1","توثيق ما يملكه مدير الحشود: خطة إدارة الحشود، مصفوفة المخاطر، التخطيط التشغيلي، السعة الآمنة، حوكمة الأدوار، القيادة والتنسيق في VOC/EOC، مراجعة ما بعد الحدث.","Document what the crowd manager owns: crowd management plan, risk matrix, operational planning, safe capacity, role governance, leading and coordinating in VOC/EOC, post-event review.",1,0,"H89"],
+    ["p1a2","توثيق ما لا يملكه: الإنفاذ الأمني، قيادة الاستجابة الميدانية بدلاً من ICS، تشغيل أنظمة المراقبة فنياً، اعتماد الاشتراطات الهندسية، التدخل المباشر في مهام المشرف والمنظم.","Document what they do not own: security enforcement, leading field response instead of ICS, technical operation of monitoring systems, approving engineering requirements, direct intervention in supervisor/steward tasks.",0,0,""],
+    ["p1a3","فصل مكتوب بين صلاحيات مدير الحشود والجهة الأمنية.","Written separation between crowd manager and security authority.",0,0,""],
+    ["p1a4","تحديد جهة الحوكمة الاستراتيجية التي تعتمد السياسات ومعايير السلامة والميزانيات والقرارات السيادية (إلغاء، تأجيل، إخلاء شامل).","Identify the strategic governance body that approves policies, safety standards, budgets and sovereign decisions (cancel, postpone, full evacuation).",0,1,""]]},
+   {ar:"مراكز العمليات ونقطة الانتقال", en:"Operations centres & hand-over point", items:[
+    ["p1b1","تجهيز VOC بممثلي الجهات: إدارة الملعب، منظمو الحشود، الأمن، الصيانة، البث، الشرطة، الإسعاف.","Set up the VOC with all agencies: venue management, stewards, security, maintenance, broadcast, police, ambulance.",1,0,""],
+    ["p1b2","تحديد EOC وجهاته (الدفاع المدني، الشرطة، الصحة، المرور، الجهات الحكومية) وشروط تفعيله: أزمة تتجاوز قدرات الملعب.","Define the EOC, its agencies (civil defence, police, health, traffic, government) and its activation trigger: a crisis beyond venue capability.",0,0,""],
+    ["p1b3","تعريف صريح لنقطة الانتقال إلى ICS: من يعلن الحادث، ومن هو قائد الحادث (IC)، وأين مركز القيادة الميداني (ICP).","Explicit hand-over point to ICS: who declares the incident, who the Incident Commander (IC) is, where the Incident Command Post (ICP) is.",1,0,"H89"],
+    ["p1b4","توثيق دور مدير الحشود بعد إعلان الحادث: إسناد بالمعلومات والموارد والتنسيق، لا إنفاذ.","Document the crowd manager's role after declaration: support with information, resources and coordination, not enforcement.",0,0,""],
+    ["p1b5","قنوات تصعيد موثقة لكل مستوى، مع زمن استجابة مستهدف.","Documented escalation channels for each level, with a target response time.",0,0,""]]},
+   {ar:"مصفوفة RACI", en:"RACI matrix", items:[
+    ["p1c1","حصر القرارات الحرجة (8 على الأقل) وتوزيع R/A/C/I على 5 جهات على الأقل.","List critical decisions (at least 8) and assign R/A/C/I across at least 5 agencies.",1,0,""],
+    ["p1c2","التحقق: A واحد فقط في كل صف، وR واحد على الأقل، وعدد قليل من C حتى لا يبطؤ القرار.","Check: exactly one A per row, at least one R, few Cs so decisions stay fast.",0,0,""],
+    ["p1c3","تغطية القرارات الأساسية: السعة، إيقاف الدخول، إعادة توجيه التدفق، فتح وإغلاق البوابات، الشغب، الإخلاء الجزئي، الإسناد الطبي، الحريق، أعطال البوابات، الرسالة الموحدة.","Cover key decisions: capacity, stopping entry, re-routing flow, opening/closing gates, disorder, partial evacuation, medical support, fire, gate failures, the unified message.",0,0,""],
+    ["p1c4","تحديد فجوتين على الأقل (صف بلا A أو بأكثر من A) ومعالجتهما.","Identify at least two gaps (row with no A or more than one A) and fix them.",0,0,""],
+    ["p1c5","اعتماد المصفوفة رسمياً وتعميمها على كل الجهات.","Formally approve the matrix and share it with all agencies.",0,0,""]]},
+   {ar:"تقييم النموذج الإشرافي (8 معايير)", en:"Supervisory model review (8 criteria)", items:[
+    ["p1d1","مالك A واحد واضح لكل قرار حرِج.","One clear A for every critical decision.",0,0,""],
+    ["p1d2","نقطة انتقال صريحة إلى ICS.","Explicit hand-over point to ICS.",0,0,""],
+    ["p1d3","قنوات تصعيد موثقة مع زمن استجابة مستهدف.","Documented escalation channels with target response time.",0,0,""],
+    ["p1d4","فصل واضح بين صلاحيات المدير والجهة الأمنية.","Clear separation between manager and security authority.",0,0,""],
+    ["p1d5","مركز عمليات بأدوار ومهام محددة.","Operations centre with defined roles and tasks.",0,0,""],
+    ["p1d6","آلية اعتماد للسعة الآمنة.","Approval mechanism for safe capacity.",0,0,""],
+    ["p1d7","مصفوفة RACI مفعّلة بين الجهات.","RACI matrix active across agencies.",0,0,""],
+    ["p1d8","حلقة مراجعة ما بعد الحدث والتحسين المستمر.","Post-event review and continuous-improvement loop.",0,0,""]]}
+  ]},
+ {id:"p2", ar:"السعة الآمنة والتصميم والتدفق", en:"Safe capacity, design & flow", whenAr:"قبل الفعالية بأسابيع", whenEn:"Weeks before",
+  goalAr:"سعة معتمدة = الأدنى بين القيود، لا المتوسط ولا الإنشائية؛ وتصميم يمنع الاختناق قبل حدوثه.", goalEn:"Approved capacity = the lowest constraint, not the average and not the built capacity; a design that prevents bottlenecks.",
+  tools:["capacity"],
+  groups:[
+   {ar:"جمع البيانات", en:"Data collection", items:[
+    ["p2a1","السعة الإنشائية (عدد المقاعد)، وعدد المقاعد الخارجة عن الخدمة.","Built capacity (seats) and seats out of service.",0,0,""],
+    ["p2a2","تقييم عامل P (الحالة المادية) وعامل S (إدارة السلامة)، وكلاهما بين 0 و1.","Assess factor P (physical condition) and factor S (safety management), both 0–1.",0,0,""],
+    ["p2a3","التأكد من وجود شهادة سلامة المنشأة وصلاحيتها (اختصاص جهة السلامة والمنشأة).","Confirm the venue safety certificate exists and is valid (safety/venue authority's remit).",1,1,"HY85"],
+    ["p2a4","عدد البوابات الدوّارة ومعدل الدخول الفعلي لكل بوابة.","Number of turnstiles and actual entry rate per gate.",0,0,""],
+    ["p2a5","عدد المخارج وعرضها ونوعها: سلالم/منحدرات أو مستوية.","Number, width and type of exits: stairs/ramps or level.",0,0,""],
+    ["p2a6","زمن الإخلاء المستهدف: عادي ≤ 8 دقائق، طارئ 2.5–8 دقائق، والمناطق عالية الخطورة 2.5 دقيقة.","Target evacuation time: normal ≤ 8 min, emergency 2.5–8 min, high-risk zones 2.5 min.",0,0,""]]},
+   {ar:"الحساب (معادلات الدليل الأخضر)", en:"Calculation (Green Guide formulas)", items:[
+    ["p2b1","سعة الاستيعاب = المقاعد الصالحة × S × P","Holding capacity = valid seats × S × P",0,0,""],
+    ["p2b2","سعة الدخول = البوابات × 660 شخص/بوابة/ساعة (660 حد أعلى؛ يُستخدم المعدل الفعلي إن كان أقل).","Entry capacity = gates × 660 persons/gate/hour (660 is a ceiling; use the actual rate if lower).",0,0,""],
+    ["p2b3","سعة الخروج = عرض × عدد المخارج × 66 (درج/منحدر) أو 82 (مستوٍ) × 8 د","Exit capacity = width × number of exits × 66 (stairs/ramp) or 82 (level) × 8 min",0,0,""],
+    ["p2b4","سعة الإخلاء الطارئ = عرض × عدد المخارج × 66 أو 82 × زمن الإخلاء","Emergency evacuation capacity = width × exits × 66 or 82 × evacuation time",0,0,""],
+    ["p2b5","السعة المعتمدة = الأدنى بين القيود، مع تحديد القيد الحاكم وتوثيقه.","Approved capacity = the lowest constraint; identify and document the governing constraint.",1,0,"H89"],
+    ["p2b6","حساب السعة لكل منطقة أو مدرج على حدة، ثم للملعب كاملاً.","Calculate per zone/stand, then for the whole venue.",0,0,""],
+    ["p2b7","مراجعة حدود الكثافة لمناطق الوقوف: 4–4.7 شخص/م² كحد أقصى.","Check standing-area density limits: 4–4.7 persons/m² maximum.",0,0,""],
+    ["p2b8","اعتماد السعة رسمياً من مالك القرار (A) وإبلاغ التذاكر والتشغيل.","Formal capacity approval by the decision owner (A); inform ticketing and operations.",1,0,""]]},
+   {ar:"التصميم والتدفق", en:"Design & flow", items:[
+    ["p2c1","رسم خريطة كاملة (100%) لنقاط الاختناق.","Map 100% of bottlenecks.",1,0,""],
+    ["p2c2","فحص أنواع الاختناق: منفذ وحيد، تضييق مفاجئ، تقاطع مسارين، درج أو منعطف حاد، بوابة سعتها أقل من التدفق الوارد.","Check bottleneck types: single access, sudden narrowing, crossing flows, stairs or sharp turns, a gate slower than incoming flow.",0,0,""],
+    ["p2c3","لا نقاط فشل مفردة: لكل منطقة أكثر من منفذ.","No single points of failure: every zone has more than one route.",1,0,"LP10"],
+    ["p2c4","فصل مسارات الدخول عن مسارات الخروج.","Separate entry routes from exit routes.",0,0,"LP10"],
+    ["p2c5","عرض الممرات يتناسب مع معدل التدفق.","Corridor widths match the flow rate.",0,0,""],
+    ["p2c6","توزيع البوابات لتخفيف ضغط الذروة، وتحديد بوابات احتياطية.","Distribute gates to ease peak load; designate backup gates.",0,0,""],
+    ["p2c7","نقاط التفتيش في مساحات مفتوحة بعدد كافٍ من النقاط والمنظمين، لا على منحدر أو في ممر ضيق.","Checkpoints in open areas with enough lanes and stewards, not on a ramp or narrow corridor.",0,0,"SDF22"],
+    ["p2c8","فصل مادي بين الجماهير المتنافسة: بوابات ومسارات ومدرجات منفصلة مع منطقة عازلة.","Physical segregation of rival fans: separate gates, routes and stands with a buffer zone.",1,0,"HY85"],
+    ["p2c9","عزل المقاعد الخارجة عن الخدمة بحواجز ولوحات، وإيقاف بيع تذاكرها.","Close off out-of-service seats with barriers and signs; stop selling them.",0,0,""],
+    ["p2c10","لوحات إرشادية واضحة ومتعددة اللغات.","Clear multilingual wayfinding signs.",0,0,""],
+    ["p2c11","اختبار سيناريو إخلاء ضمن الزمن المستهدف قبل الفعالية.","Test an evacuation scenario within the target time before the event.",1,0,""],
+    ["p2c12","اقتراح تعديلين على الأقل لتقليل زمن الإخلاء.","Propose at least two changes that reduce evacuation time.",0,0,""]]}
+  ]},
+ {id:"p3", ar:"المخاطر والاستعداد للطوارئ", en:"Risk & emergency readiness", whenAr:"قبل الفعالية", whenEn:"Before the event",
+  goalAr:"مصفوفة مخاطر معتمدة، وخريطة تبعات تكشف نقطة الرافعة، وخطة طوارئ تتكيف مع المؤشرات.", goalEn:"An approved risk matrix, a consequence map that reveals the leverage point, and an emergency plan that adapts to indicators.",
+  tools:["risks","chain"],
+  groups:[
+   {ar:"تقييم المخاطر (5 خطوات)", en:"Risk assessment (5 steps)", items:[
+    ["p3a1","تحديد السياق: المنشأة، نوع الفعالية، فئات الجمهور، القيود التنظيمية.","Set the context: venue, event type, audience groups, regulatory limits.",0,0,""],
+    ["p3a2","حصر المخاطر (10 على الأقل) عبر الفئات الخمس: تشغيلية، بشرية، بنيوية، أمنية، بيئية.","List risks (at least 10) across five categories: operational, human, structural, security, environmental.",1,0,""],
+    ["p3a3","الدرجة = الاحتمالية × الأثر (1–5 لكل منهما، 1–25 للدرجة).","Score = likelihood × impact (1–5 each, 1–25 total).",0,0,""],
+    ["p3a4","الأولوية: أحمر 15–25، برتقالي 10–14، أصفر 5–9، أخضر 1–4.","Priority: red 15–25, orange 10–14, yellow 5–9, green 1–4.",0,0,""],
+    ["p3a5","لكل خطر أحمر أو برتقالي: ضابط وقائي، ضابط تصحيحي، ومالك (A) مربوط بـ RACI.","For each red/orange risk: a preventive control, a corrective control, and an owner (A) linked to RACI.",0,0,""],
+    ["p3a6","تغطية 90% على الأقل من فئات الخطر، واعتماد المصفوفة رسمياً.","Cover at least 90% of risk categories; approve the matrix formally.",0,0,""]]},
+   {ar:"خريطة التبعات ونقطة الرافعة", en:"Consequence map & leverage point", items:[
+    ["p3b1","رسم سلسلة التبعات لكل خطر أحمر: كل خطر عقدة، والسهم من المؤثِّر إلى المتأثِّر.","Map the consequence chain for each red risk: each risk is a node, arrows go from cause to effect.",0,0,""],
+    ["p3b2","تحديد 3 حلقات على الأقل: الضغط الإجرائي والبيئي، الشائعات والسلوك الجماعي، الاستجابة الأمنية الحادة.","Identify at least 3 loops: procedural & environmental pressure, rumours & collective behaviour, acute security response.",0,0,""],
+    ["p3b3","تحديد نقطة الرافعة: نسأل عند كل عقدة «هل أستطيع التدخل هنا؟» ونختار العقدة التي تتفرع منها أكثر الحلقات، مبكرة في السلسلة وضمن الصلاحية.","Find the leverage point: ask at each node \"can I intervene here?\" and pick the node that feeds the most loops, early in the chain and within authority.",1,0,"LP10"],
+    ["p3b4","بناء حلّين على الأقل عند نقطة الرافعة لخفض احتمالية الخطر.","Build at least two solutions at the leverage point to reduce likelihood.",0,0,""]]},
+   {ar:"خطة الطوارئ الديناميكية", en:"Dynamic emergency plan", items:[
+    ["p3c1","مسارات قرار مسبقة (إذا حدث كذا، نفعل كذا) مع بدائل جاهزة.","Pre-defined if–then decision paths with ready alternatives.",0,0,""],
+    ["p3c2","مؤشرات تفعيل لحظية معرّفة لكل مسار.","Real-time activation indicators defined for each path.",0,0,"PS12"],
+    ["p3c3","مصفوفة التحديث اللحظي: طفيف = مراقبة معززة، متوسط = تعديل ضمن الخطة، كبير = تفعيل البديل، سريع وحاد = تصعيد وإعادة تخطيط عبر EOC/ICS.","Real-time update matrix: minor = enhanced monitoring, moderate = adjust within plan, major = activate alternative, rapid & severe = escalate and re-plan via EOC/ICS.",1,0,"PS12"],
+    ["p3c4","بروتوكول إخلاء بأربع مراحل: الكشف والتقدير، القرار والتصعيد، التفعيل والتوجيه، التفريغ والتحقق.","Four-stage evacuation protocol: detect & assess, decide & escalate, activate & direct, clear & verify.",1,0,""],
+    ["p3c5","حدود الإخلاء: 8 دقائق إلى منطقة آمنة، 2.5 دقيقة للمناطق عالية الخطورة، ومسارات خالية 100%.","Evacuation limits: 8 min to a safe area, 2.5 min in high-risk zones, routes 100% clear.",0,0,""],
+    ["p3c6","صاحب قرار الإخلاء: الجزئي لمدير الحشود (A)، والشامل للقيادة الاستراتيجية أو ICS.","Evacuation owner: partial = crowd manager (A); full = strategic leadership or ICS.",0,0,""],
+    ["p3c7","تدريب الفرق ومحاكاة واحدة على الأقل مع متغيرات طارئة.","Train teams and run at least one simulation with injected variables.",0,0,""]]},
+   {ar:"جاهزية خطة الطوارئ", en:"Emergency plan readiness", items:[
+    ["p3d1","ضابط وقائي وتصحيحي لكل سيناريو.","Preventive and corrective control for each scenario.",0,0,""],
+    ["p3d2","زمن إخلاء مستهدف قابل للقياس.","Measurable target evacuation time.",0,0,""],
+    ["p3d3","حدود تصعيد ونقطة انتقال إلى ICS.","Escalation limits and ICS hand-over point.",0,0,""],
+    ["p3d4","أدوار وملّاك في RACI لكل إجراء.","Roles and owners in RACI for every action.",0,0,""],
+    ["p3d5","قابلية التحديث الديناميكي مختبرة مسبقاً.","Dynamic updating tested in advance.",0,0,""]]}
+  ]},
+ {id:"p4", ar:"الحماية والوصول والتواصل والتنسيق", en:"Safeguarding, access, communication & coordination", whenAr:"قبل الفعالية", whenEn:"Before the event",
+  goalAr:"فعالية آمنة لكل الفئات، برسالة موحدة وتنسيق بلا فجوات؛ الفجوة بين الجهات أخطر من ضعف جهة واحدة.", goalEn:"A safe event for every group, one message and gap-free coordination; gaps between agencies are worse than one weak agency.",
+  tools:[],
+  groups:[
+   {ar:"الحماية (Safeguarding)", en:"Safeguarding", items:[
+    ["p4a1","تعيين مسؤول حماية (A) معروف لكل الفرق.","Appoint a safeguarding lead (A) known to all teams.",1,0,""],
+    ["p4a2","سياسة حماية مكتوبة بعناصرها الأربعة: الالتزام، المعيار القابل للقياس (مثل الاستجابة للبلاغ ≤ 5 دقائق)، المالك، آلية المراجعة.","Written safeguarding policy with four parts: commitment, measurable standard (e.g. report response ≤ 5 min), owner, review mechanism.",0,0,""],
+    ["p4a3","بروتوكول بلاغات معلن: الاستقبال ← التقدير ← الاستجابة ← التصعيد والتوثيق السري.","Published reporting protocol: receive → assess → respond → escalate & document confidentially.",0,0,""],
+    ["p4a4","الأطفال: نقاط تجمّع، أساور تعريف، مسارات آمنة، وإجراء واضح للطفل التائه.","Children: meeting points, ID wristbands, safe routes, a clear lost-child procedure.",0,0,""],
+    ["p4a5","كبار السن: مقاعد، وصول ميسّر، أماكن راحة.","Older people: seating, easy access, rest areas.",0,0,""],
+    ["p4a6","الفئات الهشة: خصوصية ودعم نفسي عند الحاجة.","Vulnerable groups: privacy and psychological support when needed.",0,0,""],
+    ["p4a7","إجراءات وقائية واستجابة منظمة للتهديدات على نمط قانون مارتن (حماية الأماكن العامة 2025).","Preventive measures and organised threat response in the spirit of Martyn's Law (Protect Duty 2025).",0,1,""]]},
+   {ar:"تسهيل الوصول والوعي الثقافي", en:"Accessibility & cultural awareness", items:[
+    ["p4b1","الوصول المادي: منحدرات، مصاعد، مقاعد ومسارات مخصصة.","Physical access: ramps, lifts, dedicated seating and routes.",0,0,""],
+    ["p4b2","الوصول الحسي: إشارات بصرية وسمعية ولمسية، ولغة إشارة.","Sensory access: visual, audio and tactile cues, sign language.",0,0,""],
+    ["p4b3","الوصول المعلوماتي: معلومات ميسّرة بلغات متعددة، منها لغة جماهير الضيوف.","Information access: easy-read, multilingual information incl. visiting fans' language.",0,0,""],
+    ["p4b4","الوصول الخدمي: نقاط مساعدة ومرافقة معلنة، وأولوية بلا وصم أو عزل.","Service access: announced help points and escorts, priority without stigma or isolation.",0,0,""],
+    ["p4b5","لكل متطلب وصول: مالك ومعيار تحقق قبل الحدث.","Every access requirement has an owner and a pre-event verification standard.",0,0,""],
+    ["p4b6","تحليل تركيبة الجمهور وحساسياته الثقافية وتكييف التفتيش والتعامل.","Analyse audience mix and cultural sensitivities; adapt screening and conduct.",0,0,"SDF22"],
+    ["p4b7","تدريب الفرق على التعامل المحترم والعادل والمتسق.","Train staff in respectful, fair and consistent conduct.",0,0,""],
+    ["p4b8","تدخل لكل مصدر توتر: تنافس = فصل، ازدحام = إدارة انتظار وتواصل شفاف، سوء فهم = توضيح ووساطة، شعور بالظلم = إجراء عادل ومتسق.","An intervention per tension source: rivalry = segregation, crowding = queue management & transparency, misunderstanding = clarification & mediation, sense of unfairness = fair consistent procedure.",0,0,"HY85"],
+    ["p4b9","اختبار الوصول قبل الحدث وآلية تغذية راجعة من الفئات.","Test access before the event; collect feedback from user groups.",0,0,""]]},
+   {ar:"التواصل والاتصال الأزموي", en:"Communication & crisis messaging", items:[
+    ["p4c1","مصدر واحد موثوق للمعلومة، ومالك للرسالة الموحدة، والإعلام ينسّق قبل أي نشر.","One trusted source, an owner for the unified message; media coordinates before anything is published.",0,0,"SDF22"],
+    ["p4c2","3 قنوات اتصال على الأقل بالتوازي: إذاعة داخلية، شاشات، تطبيق/رسائل، منصات رسمية.","At least 3 parallel channels: PA, screens, app/SMS, official social accounts.",1,0,""],
+    ["p4c3","رسائل معدّة مسبقاً للسيناريوهات (تأخير الدخول، إغلاق بوابة، إخلاء جزئي، نفي شائعة) بكل اللغات المطلوبة.","Pre-written messages for scenarios (entry delay, gate closure, partial evacuation, rumour denial) in every required language.",0,0,""],
+    ["p4c4","مبادئ الرسالة: صدق وشفافية ضمن حدود الأمن، سرعة، اتساق، تعليمات قابلة للتنفيذ.","Message principles: honest and transparent within security limits, fast, consistent, actionable.",0,0,""],
+    ["p4c5","رصد الشائعات وتفنيدها بالحقائق، ورسائل دورية تستبق الفراغ.","Monitor and rebut rumours with facts; send periodic updates to pre-empt information gaps.",0,0,""],
+    ["p4c6","قناة اتصال احتياطية بين غرفة العمليات والأمن والميدان.","Backup radio/comms channel between ops room, security and field.",0,0,""]]},
+   {ar:"التنسيق مع أصحاب المصلحة", en:"Stakeholder coordination", items:[
+    ["p4d1","خريطة أصحاب مصلحة تغطي 5 جهات على الأقل مع نطاق قرار كل جهة: الأمنية (الإنفاذ)، السلامة والمنشأة (الاشتراطات والإخلاء)، التشغيل والتذاكر، الطوارئ الطبية، الإعلام.","Stakeholder map covering at least 5 agencies and their decision scope: security (enforcement), safety & venue (requirements & evacuation), operations & ticketing, medical, media.",1,0,"PS12"],
+    ["p4d2","اجتماعات تخطيط مشتركة قبل الحدث، يُعتمد فيها RACI وتُوحَّد القنوات.","Joint planning meetings before the event to approve RACI and unify channels.",0,0,""],
+    ["p4d3","بروتوكول لحل التعارض: الرجوع إلى RACI، ثم التصعيد إلى المالك (A)، ثم توحيد المعلومة عبر مركز العمليات.","Conflict-resolution protocol: refer to RACI, escalate to the owner (A), unify information via the ops centre.",0,0,""],
+    ["p4d4","محاضر قرار موثقة لكل اجتماع تنسيق.","Documented decision minutes for every coordination meeting.",0,0,""]]}
+  ]},
+ {id:"p5", ar:"يوم الفعالية وإدارة الأزمة", en:"Event day & crisis management", whenAr:"قبل/أثناء/بعد المباراة", whenEn:"Before/during/after the match",
+  goalAr:"ترى المؤشر مبكراً، وتقرر خلال 5 دقائق أو أقل ضمن صلاحيتك، وتصعّد للجهة الصحيحة في الوقت الصحيح.", goalEn:"See the indicator early, decide within 5 minutes inside your authority, escalate to the right party at the right time.",
+  tools:["day"],
+  groups:[
+   {ar:"قبل فتح البوابات", en:"Before gates open", items:[
+    ["p5a1","إحاطة تشغيلية لكل الجهات في VOC: السعة، المخاطر الحمراء، نقطة الرافعة، ملّاك القرارات، نقطة الانتقال إلى ICS.","Operational briefing in the VOC: capacity, red risks, leverage point, decision owners, ICS hand-over point.",1,0,""],
+    ["p5a2","فحص ميداني: مسارات الإخلاء والسلالم خالية 100%، المخارج تعمل، الفصل قائم، المقاعد الخارجة عن الخدمة معزولة.","Field check: evacuation routes and stairs 100% clear, exits working, segregation in place, out-of-service seats closed.",1,0,""],
+    ["p5a3","اختبار الأنظمة: البوابات، العد الإلكتروني، الكاميرات، الإذاعة الداخلية، اللاسلكي والقناة الاحتياطية.","Systems test: gates, electronic counting, CCTV, PA, radios and backup channel.",0,0,""],
+    ["p5a4","فتح البوابات مبكراً بما يتناسب مع سعة الدخول، وتوزيع الجماهير حسب التذكرة.","Open gates early enough for entry capacity; direct fans to gates by ticket.",0,0,"H89"]]},
+   {ar:"أثناء الفعالية: المراقبة والتنبؤ", en:"During: monitoring & prediction", items:[
+    ["p5b1","مراقبة لحظية من VOC للكثافة والعد الإلكتروني لمنع تجاوز السعة وتوقّع الاختناق.","Real-time VOC monitoring of density and counts to prevent overcapacity and anticipate bottlenecks.",0,0,""],
+    ["p5b2","مستويات الإنذار: أخضر روتيني، أصفر مراقبة معززة، برتقالي تدخل استباقي، أحمر تدخل فوري وموارد عاجلة.","Alert levels: green routine, yellow enhanced monitoring, orange pre-emptive action, red immediate action and urgent resources.",0,0,""],
+    ["p5b3","رصد مؤشرات الإنذار السلوكي المبكر.","Watch early behavioural warning signs.",0,0,"PS12"],
+    ["p5b4","مراقبة معدل العبور مقابل أعداد المنتظرين عند البوابات.","Monitor pass-through rate vs. people waiting at gates.",0,0,"H89"],
+    ["p5b5","تصنيف نمط الحشد قبل التدخل: تعبيري، اندفاعي، مؤشرات تحول عدائي، عدائي فعلي (إسناد الأمن بلا إنفاذ).","Classify crowd type before acting: expressive, surging, signs of hostility, actually hostile (support security, no enforcement).",0,0,""],
+    ["p5b6","تقييم موثوقية البيانات دون انتظار يقين كامل؛ التقنية أداة والقرار للمدير.","Judge data reliability without waiting for certainty; technology is a tool, the decision is the manager's.",0,0,""]]},
+   {ar:"القرار تحت الضغط (OODA ≤ 5 دقائق)", en:"Decision under pressure (OODA ≤ 5 min)", items:[
+    ["p5c1","الرصد: جمع المؤشرات من مركز العمليات وتقارير الميدان.","Observe: gather indicators from the ops centre and field reports.",0,0,""],
+    ["p5c2","التوجيه: ما نوع الأزمة؟ وما حدود صلاحيتي حسب RACI؟","Orient: what kind of crisis? What is my authority under RACI?",0,0,""],
+    ["p5c3","القرار: ضمن الصلاحية وموثق فوراً (الموقف، الخيارات، القرار والمبرر، الوقت والتصعيد).","Decide: within authority and logged immediately (situation, options, decision & rationale, time & escalation).",1,0,""],
+    ["p5c4","الفعل والتصعيد: التنفيذ مع رسالة متسقة، والتصعيد إلى ICS إذا أُعلن الحادث.","Act & escalate: execute with a consistent message; escalate to ICS if an incident is declared.",0,0,""]]},
+   {ar:"عند إعلان الحادث", en:"When an incident is declared", items:[
+    ["p5d1","تسليم القيادة الميدانية لقائد الحادث (ICS) دون ازدواجية في السلطة.","Hand field command to the Incident Commander (ICS) without dual authority.",1,0,"H89"],
+    ["p5d2","تفعيل EOC للدعم بالموارد دون التدخل في تكتيك الميدان.","Activate the EOC for resource support without interfering in field tactics.",0,0,""],
+    ["p5d3","VOC يصبح «عين الميدان» التي تنقل الصورة الحية للجميع.","The VOC becomes the \"eyes on the ground\" sharing the live picture.",0,0,""],
+    ["p5d4","دور مدير الحشود: إسناد بالمعلومات والموارد والتنسيق، لا إنفاذ.","Crowd manager's role: information, resources and coordination, not enforcement.",0,0,""],
+    ["p5d5","تفعيل بروتوكول الإخلاء ضمن الزمن والتحقق من اكتمال التفريغ.","Run the evacuation protocol within target time and verify clearance.",0,0,""],
+    ["p5d6","رسائل للجمهور عبر 3 قنوات على الأقل؛ الرسالة الأولى الخاطئة أعلى كلفة من صمت مدروس قصير.","Public messages through at least 3 channels; a wrong first message costs more than a short considered silence.",0,0,"SDF22"]]},
+   {ar:"الخروج بعد الفعالية", en:"Egress after the event", items:[
+    ["p5e1","خروج مفصول للجماهير المتنافسة بتوقيت أو مسارات مختلفة.","Separate egress for rival fans by timing or route.",0,0,"HY85"],
+    ["p5e2","مراقبة المحيط الخارجي ومناطق النقل بالتنسيق مع EOC والمرور.","Monitor the outer perimeter and transport hubs with the EOC and traffic police.",0,0,""],
+    ["p5e3","جمع سجل القرارات والبلاغات والرسائل المنشورة للمراجعة.","Collect the decision log, reports and published messages for review.",0,0,""]]}
+  ]},
+ {id:"p6", ar:"ما بعد الفعالية والتحسين المستمر", en:"Post-event review & improvement", whenAr:"خلال ≤ 10 أيام عمل", whenEn:"Within ≤ 10 working days",
+  goalAr:"إغلاق حلقة التعلّم عبر PDCA. الدرس الذي لا يُطبَّق ليس درساً، وما لا يُقاس لا يُحسَّن.", goalEn:"Close the learning loop with PDCA. A lesson not applied is not a lesson; what isn't measured isn't improved.",
+  tools:["review"],
+  groups:[
+   {ar:"مراجعة ما بعد الحدث", en:"Post-event review", items:[
+    ["p6a1","جمع البيانات: سجل القرارات، البلاغات، تقارير الجهات، بيانات العد والكثافة، الرسائل المنشورة.","Collect data: decision log, reports, agency reports, count/density data, published messages.",0,0,""],
+    ["p6a2","تحليل ما نجح وما أخفق ولماذا، والوصول إلى السبب الجذري لا العَرَض.","Analyse what worked, what failed and why; find root causes, not symptoms.",1,0,""],
+    ["p6a3","مراجعة تنسيق مشتركة مع كل الجهات، ومراجعة خاصة بالحماية.","Joint coordination review with all agencies, plus a safeguarding review.",0,0,""],
+    ["p6a4","التحقق من الالتزام بـ RACI: هل ظهر صف بلا مالك أو بمالكَين؟","Check RACI compliance: any row with no owner or two owners?",0,0,""]]},
+   {ar:"الدروس وخطة التحسين", en:"Lessons & improvement plan", items:[
+    ["p6b1","توثيق 5 دروس على الأقل: مكتوبة، تحدد السبب الجذري، قابلة للتطبيق، ومرتبطة بإجراء.","Document at least 5 lessons: written, root-cause based, actionable, linked to an action.",1,0,"H89"],
+    ["p6b2","لكل إجراء تحسين: مالك (A)، مؤشر قابل للقياس، ومهلة.","Every improvement action has an owner (A), a measurable KPI and a deadline.",0,0,""],
+    ["p6b3","إصدار خطة التحسين خلال 10 أيام عمل أو أقل.","Issue the improvement plan within 10 working days.",1,0,""],
+    ["p6b4","متابعة إغلاق كل إجراء، وتحديث الخطة والمخاطر وRACI للفعالية القادمة.","Track every action to closure; update the plan, risks and RACI for the next event.",0,0,""],
+    ["p6b5","نظام KPIs بأربعة أبعاد: السلامة، التدفق والسعة، التنسيق، التجربة والشمول؛ لكل مؤشر هدف ومالك.","KPI system across four dimensions: safety, flow & capacity, coordination, experience & inclusion; each with a target and owner.",0,0,""]]}
+  ]}
+];
+
+const DEFAULT_RISKS = [
+ ["سحق وتكدّس عند بوابات الدخول","Crush and crowding at entry gates","op","إصابات واختناق وقد تقع وفيات، تأخير الانطلاق","Injuries, asphyxia, possible deaths, delayed kick-off",5,4],
+ ["شغب جماهير ومواجهات بين المشجعين","Fan disorder and clashes","hum","إصابات، تلف، إيقاف المباراة وعقوبات","Injuries, damage, match stoppage and sanctions",3,5],
+ ["تعطّل نظام التذاكر أو البوابات الإلكترونية","Ticketing or e-gate failure","op","طوابير طويلة، محاولات دخول غير نظامية، تأخير","Long queues, unauthorised entry attempts, delays",4,3],
+ ["حريق أو دخان في أحد المدرجات","Fire or smoke in a stand","str","إخلاء طارئ، حروق واختناق، ذعر وتدافع","Emergency evacuation, burns, panic and surge",2,5],
+ ["اقتحام أرض الملعب","Pitch invasion","sec","تهديد اللاعبين والحكام، إيقاف المباراة","Threat to players and officials, match stoppage",3,3],
+ ["انقطاع التيار الكهربائي والإضاءة","Power and lighting failure","str","توقف المباراة، تعطل الكاميرات والإذاعة، ارتباك","Match stop, CCTV/PA down, confusion",2,4],
+ ["ارتفاع درجات الحرارة","High temperatures","env","إجهاد حراري وإغماء، ضغط على الإسعاف","Heat stress, fainting, pressure on medics",2,2],
+ ["تذاكر مزوّرة","Counterfeit tickets","sec","تكدّس عند التفتيش، تجاوز السعة","Crowding at checkpoints, overcapacity",3,4],
+ ["تهديد أمني متعمد","Deliberate security threat","sec","إخلاء، إصابات جماعية","Evacuation, mass casualties",1,5],
+ ["طفل تائه","Lost child","hum","خطر على الطفل، ضغط على الفرق","Risk to the child, staff pressure",3,3]
+];
+
+const DEFAULT_RACI = {
+ parties:[["مدير الحشود","Crowd manager"],["الجهة الأمنية","Security"],["السلامة والمنشأة","Safety & venue"],["التشغيل والتذاكر","Operations & ticketing"],["الطوارئ الطبية","Medical"]],
+ rows:[
+  [["اعتماد السعة الآمنة","Approve safe capacity"],["A","C","R","I","I"]],
+  [["إيقاف الدخول عند امتلاء قطاع","Stop entry when a sector is full"],["A","C","C","R","I"]],
+  [["إعادة توجيه التدفق","Re-route crowd flow"],["A","C","C","R","I"]],
+  [["التعامل مع الشغب","Handle disorder"],["C","A+R","I","I","I"]],
+  [["تفعيل الإخلاء الجزئي","Activate partial evacuation"],["A","R","R","I","C"]],
+  [["الإسناد الطبي للمصابين","Medical support for casualties"],["C","I","I","I","A+R"]]
+ ]};
+
+const DEFAULT_CHAIN = {
+ nodes:[
+  {id:"n1",ar:"عطل البوابات الإلكترونية (R1)",en:"E-gate failure (R1)",to:["n2"],scope:true},
+  {id:"n2",ar:"تباطؤ التدفق وتراكم الجمهور",en:"Flow slows, crowd builds up",to:["n3","n4"],scope:true},
+  {id:"n3",ar:"إجهاد حراري وتوتر (R4)",en:"Heat stress & tension (R4)",to:["n5"],scope:false},
+  {id:"n4",ar:"انتشار الشائعات (R8)",en:"Rumours spread (R8)",to:["n5"],scope:true},
+  {id:"n5",ar:"اندفاع وتدافع الحشد (R2)",en:"Surge and crush (R2)",to:["n6"],scope:false},
+  {id:"n6",ar:"اشتباكات وتدخل أمني اضطراري (R3)",en:"Clashes & forced security action (R3)",to:["n7"],scope:false},
+  {id:"n7",ar:"ضعف التنسيق وتفاقم الأزمة (R6)",en:"Coordination breaks down, crisis escalates (R6)",to:[],scope:false}],
+ loops:[
+  {ar:"الضغط الإجرائي والبيئي",en:"Procedural & environmental pressure",ids:["n2","n3","n5"]},
+  {ar:"الشائعات والسلوك الجماعي",en:"Rumours & collective behaviour",ids:["n2","n4","n5"]},
+  {ar:"الاستجابة الأمنية الحادة",en:"Acute security response",ids:["n5","n6","n7"]}],
+ leverage:"", solutions:""
+};
+
+const BEHAVIOUR_SIGNS = [
+ ["ارتفاع مفاجئ في الكثافة","Sudden density spike"],
+ ["تغيّر الصوت من حماس إلى غضب","Tone shifts from excitement to anger"],
+ ["حركة معاكسة أو دوامية","Counter-flow or swirling"],
+ ["تجمّع متنافسين قرب حدود الفصل","Rivals gathering at segregation line"],
+ ["اندفاع مفاجئ باتجاه واحد","Sudden one-way rush"],
+ ["قذف أشياء عبر الفاصل","Objects thrown across segregation"],
+ ["نزول متكرر إلى الملعب","Repeated pitch incursions"],
+ ["تكدّس عند نقطة تفتيش","Crowding at a checkpoint"]
+];
+
+const MESSAGES = [
+ ["تأخير الدخول","Entry delay","نعتذر عن التأخير عند البوابة {X}. يرجى التوجه إلى البوابة {Y} واتباع إرشادات المنظمين. المباراة لن تبدأ قبل دخول الجماهير.","We apologise for the delay at gate {X}. Please use gate {Y} and follow steward instructions. Kick-off will not start before fans are in."],
+ ["إغلاق بوابة","Gate closure","البوابة {X} مغلقة مؤقتاً لسلامتكم. أقرب بوابة مفتوحة: {Y}.","Gate {X} is temporarily closed for your safety. Nearest open gate: {Y}."],
+ ["إخلاء جزئي","Partial evacuation","حرصاً على سلامتكم، يرجى من جماهير المدرج {X} التوجه بهدوء إلى المخارج المشار إليها واتباع المنظمين. لا داعي للعجلة.","For your safety, fans in stand {X} please walk calmly to the marked exits and follow stewards. There is no need to rush."],
+ ["نفي شائعة","Rumour denial","تنبيه: ما يُتداول عن {X} غير صحيح. المصدر الرسمي الوحيد هو حسابات الفعالية وشاشات الملعب.","Notice: reports about {X} are not true. The only official source is the event accounts and stadium screens."]
+];
+
+const GLOSSARY = [
+ ["RACI","مصفوفة حوكمة القرار والمسؤوليات: R منفّذ، A مالك القرار (واحد فقط)، C يُستشار قبل القرار، I يُبلَّغ بعده.","Decision & responsibility matrix: R does the work, A owns the decision (only one), C consulted before, I informed after."],
+ ["VOC","مركز عمليات الملعب: غرفة تشغيلية دائمة في كل فعالية، داخل الملعب ومحيطه.","Venue Operations Centre: permanent operational room for every event, covering the venue and its surroundings."],
+ ["EOC","مركز عمليات الطوارئ: يُفعَّل عند الأزمات فقط، ينسّق موارد المدينة والقرارات السيادية.","Emergency Operations Centre: activated only in crises; coordinates city resources and sovereign decisions."],
+ ["ICS","نظام قيادة الحوادث: منهجية وهيكل تنظيمي (ليس مكاناً) يوحّد القيادة الميدانية فور وقوع الحادث.","Incident Command System: a method and structure (not a place) that unifies field command once an incident occurs."],
+ ["IC / ICP","قائد الحادث / مركز القيادة الميداني في موقع الحادث.","Incident Commander / Incident Command Post at the scene."],
+ ["نقطة الرافعة | Leverage point","النقطة التي إذا تدخلت عندها أوقفت أو قللت الأثر الناتج عن الحادثة.","The point where intervening stops or reduces the impact of the incident."],
+ ["Reinforcing loops","حلقات يغذي فيها كل خطر الذي يليه فتتضخم الأزمة.","Loops where each risk feeds the next and the crisis grows."],
+ ["OODA","رصد ← توجيه ← قرار ← فعل وتصعيد، خلال ≤ 5 دقائق.","Observe → Orient → Decide → Act & escalate, within ≤ 5 minutes."],
+ ["S / P","S إدارة السلامة، P الحالة المادية؛ عاملان بين 0 و1 يخفّضان السعة.","S safety management, P physical condition; factors between 0 and 1 that reduce capacity."],
+ ["الدليل الأخضر | Green Guide","المرجع البريطاني لسلامة الملاعب: 660 شخص/بوابة/ساعة حد أعلى، 66/82 شخص/م/د، 4–4.7 شخص/م².","UK Guide to Safety at Sports Grounds: 660 persons/gate/hour ceiling, 66/82 persons/m/min, 4–4.7 persons/m²."],
+ ["PDCA","خطّط، نفّذ، راجع، حسّن.","Plan, Do, Check, Act."],
+ ["قانون مارتن | Martyn's Law","قانون حماية الأماكن العامة 2025 (بريطانيا): إجراءات وقائية واستجابة منظمة للتهديدات الإرهابية.","UK Terrorism (Protection of Premises) Act 2025: preventive measures and organised response to terrorist threats."],
+ ["السعة الآمنة | Safe capacity","العدد الذي يُستوعب ويُخلى بأمان؛ المعتمدة = الأدنى بين القيود.","The number that can be held and evacuated safely; approved = the lowest constraint."]
+];
+
+const COMPARE = [
+ ["الماهية","Nature","غرفة تشغيلية داخل المنشأة","Operational room inside the venue","منشأة قيادة ودعم استراتيجي","Strategic command & support facility","منهجية وهيكل، ليس مكاناً","Method and structure, not a place"],
+ ["التفعيل","Activation","دائم في كل فعالية","Always, every event","عند الأزمات فقط","Only in crises","فوري عند الحادث","Immediately at an incident"],
+ ["النطاق","Scope","الملعب ومحيطه المباشر","Venue and immediate surroundings","المدينة والبنية المحيطة","City and wider infrastructure","موقع الحادث عبر ICP","Incident site via the ICP"],
+ ["نوع القرار","Decision type","تشغيلي وتكتيكي","Operational & tactical","استراتيجي وسيادي","Strategic & sovereign","تكتيكي ميداني","Tactical, field-level"],
+ ["السؤال المحوري","Key question","كيف تسير المباراة؟ هل التدفق طبيعي؟","How is the match going? Is flow normal?","ماذا يحتاج الميدان من موارد ودعم؟","What resources and support does the field need?","كيف ننفذ الإنقاذ أو الإخلاء الآن؟","How do we rescue or evacuate now?"]
+];
+</script>
+<script>
+"use strict";
+const UI={
+ title:["دليل مدير الحشود – قائمة التحقق لأي فعالية","Crowd Manager Guide – Event Checklist"],
+ newEv:["+ فعالية","+ Event"],dash:["الجاهزية","Readiness"],profile:["ملف الفعالية","Event profile"],ref:["المرجع","Reference"],day:["وضع يوم الفعالية","Event-day mode"],
+ name:["اسم الفعالية","Event name"],type:["النوع","Type"],date:["التاريخ والوقت","Date & time"],venue:["المنشأة","Venue"],expected:["الجماهير المتوقعة","Expected attendance"],
+ rival:["جماهير متنافسة؟","Rival fans?"],langs:["لغات الجمهور","Audience languages"],risk:["مستوى الخطورة","Risk level"],manager:["مدير الحشود","Crowd manager"],
+ types:[["مباراة","حفل/مهرجان","تجمع ديني","أخرى"],["Match","Concert/festival","Religious gathering","Other"]],
+ levels:[["منخفض","متوسط","مرتفع"],["Low","Medium","High"]],yes:["نعم","Yes"],no:["لا","No"],
+ owner:["المالك (A)","Owner (A)"],due:["المهلة","Due"],note:["ملاحظة","Note"],crit:["حرِج","Critical"],oos:["تحقّق من الجهة المختصة","Verify with the competent authority"],
+ ready:["جاهزة للاعتماد","Ready for approval"],notReady:["غير جاهزة","Not ready"],openCrit:["بنود حرجة مفتوحة","open critical items"],overall:["الإنجاز الكلي","Overall"],
+ needOwner:["البند يُحتسب منجزاً فقط عند تحديد المالك","An item counts as done only when it has an owner"],
+ goal:["الهدف","Goal"],when:["التوقيت","Timing"],
+ print:["طباعة / PDF","Print / PDF"],exp:["تصدير JSON","Export JSON"],imp:["استيراد JSON","Import JSON"],dup:["نسخ كقالب","Duplicate as template"],del:["حذف الفعالية","Delete event"],
+ sF:["عامل S (إدارة السلامة 0–1)","Factor S (safety management 0–1)"],pF:["عامل P (الحالة المادية 0–1)","Factor P (physical condition 0–1)"],
+ capT:["حاسبة السعة الآمنة","Safe capacity calculator"],built:["السعة الإنشائية","Built capacity"],oosSeats:["مقاعد خارج الخدمة","Seats out of service"],
+ gates:["عدد البوابات الدوّارة","Turnstiles"],gateRate:["معدل البوابة (شخص/ساعة، ≤660)","Gate rate (persons/hour, ≤660)"],exits:["المخارج","Exits"],
+ cnt:["العدد","Count"],width:["العرض (م)","Width (m)"],etype:["النوع","Type"],stairs:["درج/منحدر (66)","Stairs/ramp (66)"],level:["مستوٍ (82)","Level (82)"],
+ addExit:["+ مخرج","+ Exit"],evac:["زمن الإخلاء الطارئ (د)","Emergency evacuation time (min)"],sold:["التذاكر المباعة","Tickets sold"],
+ hold:["سعة الاستيعاب","Holding capacity"],entry:["سعة الدخول (/ساعة)","Entry capacity (/hour)"],exitC:["سعة الخروج (8 د)","Exit capacity (8 min)"],emerg:["سعة الإخلاء الطارئ","Emergency evacuation capacity"],
+ approved:["السعة المعتمدة","Approved capacity"],governing:["القيد الحاكم","Governing constraint"],fill:["وقت ملء المنشأة","Time to fill the venue"],hours:["ساعة","h"],
+ steps:["خطوات الحساب","Calculation steps"],overSold:["التذاكر المباعة تتجاوز السعة المعتمدة","Tickets sold exceed approved capacity"],
+ single:["تنبيه: مخرج واحد فقط = نقطة فشل مفردة","Warning: a single exit = single point of failure"],rateCap:["660 هو الحد الأعلى للبوابة","660 is the per-gate ceiling"],
+ riskT:["مصفوفة المخاطر","Risk matrix"],rName:["الخطر","Risk"],cat:["الفئة","Category"],cons:["التبعات","Consequences"],P:["الاحتمالية","Likelihood"],I:["الأثر","Impact"],
+ score:["الدرجة","Score"],prio:["الأولوية","Priority"],prev:["ضابط وقائي","Preventive"],corr:["ضابط تصحيحي","Corrective"],addRisk:["+ خطر","+ Risk"],
+ cats:{op:["تشغيلية","Operational"],hum:["بشرية","Human"],str:["بنيوية","Structural"],sec:["أمنية","Security"],env:["بيئية","Environmental"]},
+ pr:{red:["قصوى","Critical"],orange:["عالية","High"],yellow:["متوسطة","Medium"],green:["منخفضة","Low"]},
+ coverage:["تغطية الفئات","Category coverage"],missingCtl:["خطر أحمر/برتقالي ينقصه ضابط أو مالك","Red/orange risk missing a control or owner"],
+ chainT:["خريطة التبعات ونقطة الرافعة","Consequence map & leverage point"],node:["العقدة","Node"],leadsTo:["تؤدي إلى","Leads to"],inScope:["ضمن صلاحيتي؟","Within my authority?"],
+ addNode:["+ عقدة","+ Node"],loops:["الحلقات","Loops"],suggest:["الرافعة المقترحة","Suggested leverage point"],chosen:["نقطة الرافعة المعتمدة","Chosen leverage point"],
+ sols:["الحلول عند نقطة الرافعة (حلّان على الأقل)","Solutions at the leverage point (at least two)"],ask:["عند كل عقدة اسأل: هل أستطيع التدخل هنا؟","At each node ask: can I intervene here?"],
+ loopName:["اسم الحلقة","Loop name"],loopNodes:["عقد الحلقة","Loop nodes"],addLoop:["+ حلقة","+ Loop"],
+ raciT:["منشئ RACI","RACI builder"],decision:["القرار","Decision"],addRow:["+ قرار","+ Decision"],addParty:["+ جهة","+ Agency"],
+ eTwoA:["أكثر من A: ازدواجية سلطة","More than one A: dual authority"],eNoA:["لا يوجد A: فجوة مسؤولية","No A: responsibility gap"],wNoR:["لا يوجد R: لا منفّذ","No R: nobody executes"],wC:["أكثر من 3 C: تكدّس استشارات","More than 3 C: consultation overload"],
+ okRaci:["كل الصفوف سليمة","All rows valid"],errors:["أخطاء","errors"],warnings:["تحذيرات","warnings"],
+ alert:["مستوى الإنذار","Alert level"],alertsTxt:[["أخضر: مراقبة روتينية","أصفر: مراقبة معززة واستعداد","برتقالي: تدخل استباقي ومراقبة لصيقة","أحمر: تدخل فوري وتخصيص موارد عاجل"],["Green: routine monitoring","Yellow: enhanced monitoring, stand by","Orange: pre-emptive action, close watch","Red: immediate action, urgent resources"]],
+ owns:["يملك القرار الآن","Decision owner now"],normal:["الوضع الطبيعي: مدير الحشود يقود عبر VOC/EOC ويوحّد القرار التشغيلي","Normal: crowd manager leads via VOC/EOC"],
+ incident:["حادث معلن: القيادة الميدانية لـ ICS – المدير يُسند بالمعلومة والموارد والتنسيق، لا الإنفاذ","Incident declared: ICS commands the field – manager supports with information, resources, coordination; no enforcement"],
+ declare:["إعلان حادث","Declare incident"],endInc:["إنهاء الحادث","Stand down"],signs:["مؤشرات الإنذار السلوكي (اضغط عند الرصد)","Behavioural warning signs (tap when observed)"],
+ zone:["المنطقة","Zone"],obsLog:["سجل الرصد","Observation log"],dlog:["سجل القرارات (OODA ≤ 5 د)","Decision log (OODA ≤ 5 min)"],newDec:["قرار جديد","New decision"],
+ situation:["الموقف","Situation"],options:["الخيارات","Options"],decisionTxt:["القرار والمبرر","Decision & rationale"],toICS:["صُعّد إلى ICS","Escalated to ICS"],save:["حفظ","Save"],cancel:["إلغاء","Cancel"],
+ late:["متأخر","Late"],onTime:["ضمن 5 د","Within 5 min"],msgs:["رسائل جاهزة للجمهور","Ready public messages"],copy:["نسخ","Copy"],copied:["تم النسخ","Copied"],
+ ooda:["رصد ← توجيه ← قرار ← فعل وتصعيد","Observe → Orient → Decide → Act & escalate"],
+ reviewT:["مراجعة ما بعد الحدث","Post-event review"],lesson:["الدرس","Lesson"],root:["السبب الجذري","Root cause"],action:["إجراء التحسين","Improvement action"],kpi:["المؤشر","KPI"],
+ addLesson:["+ درس","+ Lesson"],min5:["مطلوب 5 دروس على الأقل","At least 5 lessons required"],dueWarn:["مهلة تتجاوز 10 أيام عمل من تاريخ الفعالية","Deadline exceeds 10 working days after the event"],
+ kpiT:["نظام المؤشرات (4 أبعاد)","KPI system (4 dimensions)"],dim:["البُعد","Dimension"],target:["الهدف","Target"],actual:["الفعلي","Actual"],addKpi:["+ مؤشر","+ KPI"],
+ dims:[["السلامة","التدفق والسعة","التنسيق","التجربة والشمول"],["Safety","Flow & capacity","Coordination","Experience & inclusion"]],
+ glossary:["المصطلحات","Glossary"],compare:["مقارنة VOC / EOC / ICS","VOC / EOC / ICS comparison"],cases:["دروس الكوارث الخمس","Five disaster lessons"],
+ rootC:["السبب الجذري","Root cause"],sig:["المؤشر المُغفَل","Missed early signal"],toolC:["الأداة لمنع التكرار","Prevention tool"],
+ pattern:["النمط المتكرر: فراغ في ملكية القرار + تصميم يسمح بتجاوز السعة + مؤشر لا يصل إلى صاحب القرار.","Recurring pattern: a gap in decision ownership + a design that allows overcapacity + a signal that never reaches the decision owner."],
+ golden:["القاعدة الذهبية: عند إعلان الحادث ينتقل القرار الميداني إلى نظام قيادة الحوادث دون ازدواجية في السلطة.","Golden rule: once an incident is declared, field command passes to the Incident Command System without dual authority."],
+ search:["بحث…","Search…"],del1:["حذف","Delete"],untitled:["فعالية جديدة","New event"],confirmDel:["اكتب «حذف» للتأكيد","Type DELETE to confirm"],
+ source:["المصدر: برنامج «إدارة الحشود في الفعاليات الرياضية – مسار مدير الحشود» (معهد إعداد القادة / وزارة الرياضة). البيانات تُحفظ في متصفحك فقط.","Source: \"Crowd Management in Sports Events – Crowd Manager track\" (LDI / Ministry of Sport). Data is stored only in your browser."],
+ csv:["تصدير CSV","Export CSV"]
+};
+let L=0; // 0 ar, 1 en
+const t=k=>Array.isArray(UI[k])?UI[k][L]:k;
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt=n=>isFinite(n)?Math.round(n).toLocaleString(L?"en-US":"ar-SA-u-nu-latn"):"—";
+const uid=()=>Math.random().toString(36).slice(2,9);
+const KEY="cmec.v1";
+let store={current:null,events:{},lang:0,theme:"light"};
+let tab="dash";
+function load(){try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.events)store=s}catch(e){}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(store))}catch(e){}}
+function blankEvent(){return{id:uid(),profile:{name:t("untitled"),type:0,date:"",venue:"",expected:"",rival:0,langs:"",risk:1,manager:""},items:{},
+ capacity:{built:"",oos:"",S:1,P:1,gates:"",rate:660,exits:[{count:"",width:"",type:66}],evac:8,sold:""},
+ risks:DEFAULT_RISKS.map(r=>({id:uid(),ar:r[0],en:r[1],cat:r[2],cAr:r[3],cEn:r[4],P:r[5],I:r[6],prev:"",corr:"",owner:""})),
+ chain:JSON.parse(JSON.stringify(DEFAULT_CHAIN)),
+ raci:{parties:DEFAULT_RACI.parties.map(p=>({ar:p[0],en:p[1]})),rows:DEFAULT_RACI.rows.map(r=>({ar:r[0][0],en:r[0][1],cells:[...r[1]]}))},
+ day:{alert:0,incident:null,obs:[],decisions:[]},
+ review:{lessons:[],kpis:[0,1,2,3].map(d=>({dim:d,name:"",target:"",actual:"",owner:""}))}}}
+const ev=()=>store.events[store.current];
+function ensure(){if(!store.current||!store.events[store.current]){const e=blankEvent();store.events[e.id]=e;store.current=e.id;save()}}
+const tx=o=>L?(o.en||o.ar):(o.ar||o.en);
+
+/* ---------- readiness ---------- */
+function stats(e){let tot=0,done=0,ct=0,cd=0;const per={};const open=[];
+ PHASES.forEach(ph=>{let a=0,b=0;ph.groups.forEach(g=>g.items.forEach(it=>{const s=e.items[it[0]]||{};const ok=s.done&&(s.owner||"").trim();a++;tot++;if(ok){b++;done++}
+  if(it[3]){ct++;if(ok)cd++;else open.push([ph.id,it])}}));per[ph.id]=[b,a]});
+ return{tot,done,ct,cd,per,open}}
+
+/* ---------- render shell ---------- */
+function shell(){document.documentElement.lang=L?"en":"ar";document.documentElement.dir=L?"ltr":"rtl";
+ document.documentElement.dataset.theme=store.theme;$("#t-title").textContent=t("title");$("#newEv").textContent=t("newEv");$("#langBtn").textContent=L?"العربية":"English";
+ document.title=t("title");
+ const sel=$("#eventSel");sel.innerHTML=Object.values(store.events).map(e=>`<option value="${e.id}" ${e.id===store.current?"selected":""}>${esc(e.profile.name)}</option>`).join("");
+ const tabs=[["dash",t("dash")],["profile",t("profile")],...PHASES.map((p,i)=>[p.id,(i+1)+". "+tx(p)]),["day",t("day")],["ref",t("ref")]];
+ $("#tabs").innerHTML=tabs.map(([k,n])=>`<button role="tab" aria-selected="${k===tab}" class="${k===tab?"on":""}" data-tab="${k}">${esc(n)}</button>`).join("");
+ $("#foot").textContent=t("source");render()}
+function render(){const m=$("#main");const e=ev();
+ if(tab==="dash")m.innerHTML=dash(e);else if(tab==="profile")m.innerHTML=profile(e);else if(tab==="day")m.innerHTML=dayMode(e);else if(tab==="ref")m.innerHTML=reference();
+ else{const ph=PHASES.find(p=>p.id===tab);m.innerHTML=phase(e,ph);ph.tools.forEach(tl=>{const host=document.getElementById("tool-"+tl);if(host)host.innerHTML=TOOLS[tl](e)})}
+ afterRender()}
+function afterRender(){if(tab==="p3")drawChain(ev())}
+
+/* ---------- dashboard ---------- */
+function dash(e){const s=stats(e);const pct=s.tot?Math.round(s.done*100/s.tot):0;const ready=s.cd===s.ct;
+ return `<section class="card"><h2>${esc(e.profile.name)}</h2><p class="muted small">${esc(e.profile.venue)} ${e.profile.date?"· "+esc(e.profile.date.replace("T"," ")):""}</p>
+ <div class="warn ${ready?"lvl-green":"lvl-red"}"><b>${ready?t("ready"):t("notReady")}</b>${ready?"":` – ${s.ct-s.cd} ${t("openCrit")}`}</div>
+ <div class="grid" style="margin-top:10px"><div class="kpi"><span class="muted small">${t("overall")}</span><b>${pct}%</b><div class="bar"><i style="width:${pct}%"></i></div></div>
+ <div class="kpi"><span class="muted small">${t("crit")}</span><b>${s.cd}/${s.ct}</b><div class="bar"><i style="width:${s.ct?s.cd*100/s.ct:0}%;background:var(--red)"></i></div></div>
+ <div class="kpi"><span class="muted small">${t("approved")}</span><b>${fmt(calc(e.capacity).approved)}</b></div></div>
+ <p class="small muted">${t("needOwner")}</p></section>
+ <section class="card"><h3>${t("dash")}</h3>${PHASES.map((p,i)=>{const[a,b]=s.per[p.id];const pc=b?Math.round(a*100/b):0;
+ return `<div style="margin:8px 0"><div class="row" style="justify-content:space-between"><a href="#" data-tab="${p.id}">${i+1}. ${esc(tx(p))}</a><span class="small">${a}/${b}</span></div><div class="bar"><i style="width:${pc}%"></i></div></div>`}).join("")}</section>
+ ${s.open.length?`<section class="card"><h3>${t("openCrit")}</h3><ul>${s.open.map(([pid,it])=>`<li><a href="#" data-tab="${pid}" data-jump="${it[0]}">${esc(L?it[2]:it[1])}</a></li>`).join("")}</ul></section>`:""}
+ <section class="card noprint"><div class="row"><button class="btn" data-act="print">${t("print")}</button><button class="btn" data-act="export">${t("exp")}</button>
+ <label class="btn">${t("imp")}<input type="file" accept="application/json" id="impFile" class="hide"></label><button class="btn" data-act="csv">${t("csv")}</button>
+ <button class="btn" data-act="dup">${t("dup")}</button><button class="btn" data-act="del" style="color:var(--red)">${t("del")}</button></div></section>`}
+
+/* ---------- profile ---------- */
+function profile(e){const p=e.profile;const f=(k,lab,type="text")=>`<label class="f">${t(lab)}<input type="${type}" data-prof="${k}" value="${esc(p[k])}"></label>`;
+ const s=(k,lab,opts)=>`<label class="f">${t(lab)}<select data-prof="${k}">${opts.map((o,i)=>`<option value="${i}" ${+p[k]===i?"selected":""}>${o}</option>`).join("")}</select></label>`;
+ return `<section class="card"><h2>${t("profile")}</h2><div class="grid">${f("name","name")}${s("type","type",UI.types[L])}${f("date","date","datetime-local")}${f("venue","venue")}${f("expected","expected","number")}
+ ${s("rival","rival",[t("no"),t("yes")])}${f("langs","langs")}${s("risk","risk",UI.levels[L])}${f("manager","manager")}</div></section>
+ <section class="card"><p>${t("golden")}</p></section>`}
+
+/* ---------- phase ---------- */
+function phase(e,ph){const s=stats(e);const[a,b]=s.per[ph.id];
+ return `<section class="card"><h2>${esc(tx(ph))}</h2><p><b>${t("goal")}:</b> ${esc(L?ph.goalEn:ph.goalAr)}<br><span class="muted small">${t("when")}: ${esc(L?ph.whenEn:ph.whenAr)} · ${a}/${b}</span></p>
+ <div class="bar"><i style="width:${b?a*100/b:0}%"></i></div>
+ ${ph.groups.map(g=>`<details class="grp" open><summary>${esc(tx(g))}</summary>${g.items.map(it=>itemRow(e,it)).join("")}</details>`).join("")}
+ ${ph.tools.map(tl=>`<div class="tool" id="tool-${tl}"></div>`).join("")}</section>`}
+function itemRow(e,it){const s=e.items[it[0]]||{};const done=s.done&&(s.owner||"").trim();const les=it[5]&&LESSONS[it[5]];
+ return `<div class="item ${s.done?"done":""}" id="it-${it[0]}"><input type="checkbox" aria-label="done" data-item="${it[0]}" data-k="done" ${s.done?"checked":""}>
+ <div><div class="txt">${esc(L?it[2]:it[1])} ${it[3]?`<span class="pill crit">${t("crit")}</span>`:""} ${it[4]?`<span class="pill oos">${t("oos")}</span>`:""}</div>
+ ${s.done&&!done?`<div class="small" style="color:var(--red)">${t("needOwner")}</div>`:""}
+ <div class="meta"><input placeholder="${t("owner")}" data-item="${it[0]}" data-k="owner" value="${esc(s.owner)}"><input type="date" aria-label="${t("due")}" data-item="${it[0]}" data-k="due" value="${esc(s.due)}"><input placeholder="${t("note")}" data-item="${it[0]}" data-k="note" value="${esc(s.note)}"></div>
+ ${les?`<details><summary class="small muted">ℹ️ ${esc(L?les.en:les.ar)}</summary><div class="lesson">${esc(L?les.lessonEn:les.lessonAr)}</div></details>`:""}</div></div>`}
+
+/* ---------- capacity ---------- */
+function calc(c){const n=v=>parseFloat(v)||0;const valid=Math.max(0,n(c.built)-n(c.oos));const hold=valid*n(c.S)*n(c.P);
+ const rate=Math.min(660,n(c.rate)||660);const entry=n(c.gates)*rate;
+ const flow=c.exits.reduce((s,x)=>s+n(x.count)*n(x.width)*n(x.type),0);const exit=flow*8;const emerg=flow*n(c.evac);
+ const list=[["hold",hold],["entry",entry],["exitC",exit],["emerg",emerg]].filter(x=>x[1]>0);
+ let gov=null,approved=NaN;if(list.length){gov=list.reduce((a,b)=>b[1]<a[1]?b:a);approved=gov[1]}
+ return{valid,hold,rate,entry,flow,exit,emerg,approved,gov:gov&&gov[0]}}
+const TOOLS={};
+TOOLS.capacity=e=>{const c=e.capacity,r=calc(c);const inp=(k,lab,step="any")=>`<label class="f">${t(lab)}<input type="number" step="${step}" min="0" data-cap="${k}" value="${esc(c[k])}"></label>`;
+ const tot=c.exits.reduce((s,x)=>s+(parseFloat(x.count)||0),0);
+ const cell=(k,v)=>`<div class="kpi ${r.gov===k?"gov":""}"><span class="small muted">${t(k)}</span><b>${fmt(v)}</b></div>`;
+ return `<h3>🧮 ${t("capT")}</h3><div class="grid">${inp("built","built")}${inp("oos","oosSeats")}${inp("S","sF")}${inp("P","pF")}${inp("gates","gates")}${inp("rate","gateRate")}${inp("evac","evac")}${inp("sold","sold")}</div>
+ <h3>${t("exits")}</h3><div class="scroll"><table><tr><th>${t("cnt")}</th><th>${t("width")}</th><th>${t("etype")}</th><th></th></tr>
+ ${c.exits.map((x,i)=>`<tr><td><input type="number" min="0" data-exit="${i}" data-k="count" value="${esc(x.count)}"></td><td><input type="number" min="0" step="0.1" data-exit="${i}" data-k="width" value="${esc(x.width)}"></td>
+ <td><select data-exit="${i}" data-k="type"><option value="66" ${+x.type===66?"selected":""}>${t("stairs")}</option><option value="82" ${+x.type===82?"selected":""}>${t("level")}</option></select></td><td><button class="btn" data-delexit="${i}" aria-label="${t("del1")}">✕</button></td></tr>`).join("")}</table></div>
+ <button class="btn" data-act="addExit">${t("addExit")}</button>
+ ${(+c.rate>660)?`<div class="warn lvl-orange">${t("rateCap")}</div>`:""}${tot===1?`<div class="warn lvl-red">${t("single")}</div>`:""}
+ <div class="grid" style="margin-top:12px">${cell("hold",r.hold)}${cell("entry",r.entry)}${cell("exitC",r.exit)}${cell("emerg",r.emerg)}
+ <div class="kpi" style="background:var(--accent-soft)"><span class="small">${t("approved")}</span><b>${fmt(r.approved)}</b><span class="small">${t("governing")}: ${r.gov?t(r.gov):"—"}</span></div></div>
+ ${(+c.sold>0&&r.approved&&+c.sold>r.approved)?`<div class="warn lvl-red">${t("overSold")} (${fmt(c.sold)} > ${fmt(r.approved)})</div>`:""}
+ ${r.entry&&r.approved?`<p class="small">${t("fill")}: ${(r.approved/r.entry).toFixed(2)} ${t("hours")}</p>`:""}
+ <details><summary>${t("steps")}</summary><ol class="small" dir="${L?"ltr":"rtl"}">
+ <li>${t("hold")} = (${fmt(c.built)} − ${fmt(c.oos||0)}) × ${c.S} × ${c.P} = <b>${fmt(r.hold)}</b></li>
+ <li>${t("entry")} = ${fmt(c.gates)} × ${r.rate} = <b>${fmt(r.entry)}</b></li>
+ <li>${t("exitC")} = Σ(${t("width")} × ${t("cnt")} × 66/82) × 8 = ${fmt(r.flow)} × 8 = <b>${fmt(r.exit)}</b></li>
+ <li>${t("emerg")} = ${fmt(r.flow)} × ${c.evac} = <b>${fmt(r.emerg)}</b></li>
+ <li>${t("approved")} = min = <b>${fmt(r.approved)}</b> (${r.gov?t(r.gov):"—"})</li></ol></details>`};
+
+/* ---------- risks ---------- */
+const prio=s=>s>=15?"red":s>=10?"orange":s>=5?"yellow":"green";
+TOOLS.risks=e=>{const rs=e.risks;const cats=Object.keys(UI.cats);const covered=new Set(rs.map(r=>r.cat));const cov=Math.round(covered.size*100/cats.length);
+ const miss=rs.filter(r=>["red","orange"].includes(prio(r.P*r.I))&&(!r.prev.trim()||!r.corr.trim()||!r.owner.trim()));
+ const heat=[];for(let p=5;p>=1;p--){heat.push(`<div class="ax">${p}</div>`);for(let i=1;i<=5;i++){const ids=rs.map((r,k)=>(+r.P===p&&+r.I===i)?k+1:null).filter(Boolean);heat.push(`<div class="lvl-${prio(p*i)}" title="${p}×${i}=${p*i}">${ids.join(",")||p*i}</div>`)}}
+ heat.push(`<div class="ax"></div>`);for(let i=1;i<=5;i++)heat.push(`<div class="ax">${i}</div>`);
+ return `<h3>⚠️ ${t("riskT")}</h3><p class="small">${t("score")} = ${t("P")} × ${t("I")} · <span class="pill lvl-red">15–25</span> <span class="pill lvl-orange">10–14</span> <span class="pill lvl-yellow">5–9</span> <span class="pill lvl-green">1–4</span></p>
+ <div class="scroll"><table><tr><th>#</th><th>${t("rName")}</th><th>${t("cat")}</th><th>${t("cons")}</th><th>${t("P")}</th><th>${t("I")}</th><th>${t("score")}</th><th>${t("prev")}</th><th>${t("corr")}</th><th>${t("owner")}</th><th></th></tr>
+ ${rs.map((r,k)=>{const sc=r.P*r.I,pv=prio(sc);const num=(f)=>`<select data-risk="${k}" data-k="${f}">${[1,2,3,4,5].map(v=>`<option ${+r[f]===v?"selected":""}>${v}</option>`).join("")}</select>`;
+ return `<tr><td>${k+1}</td><td><input data-risk="${k}" data-k="${L?"en":"ar"}" value="${esc(tx(r))}"></td><td><select data-risk="${k}" data-k="cat">${cats.map(c=>`<option value="${c}" ${r.cat===c?"selected":""}>${UI.cats[c][L]}</option>`).join("")}</select></td>
+ <td><input data-risk="${k}" data-k="${L?"cEn":"cAr"}" value="${esc(L?(r.cEn||r.cAr):(r.cAr||r.cEn))}"></td><td>${num("P")}</td><td>${num("I")}</td><td><span class="pill lvl-${pv}">${sc} ${UI.pr[pv][L]}</span></td>
+ <td><input data-risk="${k}" data-k="prev" value="${esc(r.prev)}"></td><td><input data-risk="${k}" data-k="corr" value="${esc(r.corr)}"></td><td><input data-risk="${k}" data-k="owner" value="${esc(r.owner)}"></td>
+ <td><button class="btn" data-delrisk="${k}" aria-label="${t("del1")}">✕</button></td></tr>`}).join("")}</table></div>
+ <button class="btn" data-act="addRisk">${t("addRisk")}</button>
+ <div class="row" style="margin-top:12px;align-items:flex-start;gap:20px"><div><div class="small muted">${t("P")} ↑ / ${t("I")} →</div><div class="heat">${heat.join("")}</div></div>
+ <div style="flex:1;min-width:220px"><p>${t("coverage")}: <b>${cov}%</b> ${cov>=90?"✅":"⚠️"}</p>${miss.length?`<div class="warn lvl-orange">${t("missingCtl")}: ${miss.map(r=>rs.indexOf(r)+1).join(", ")}</div>`:""}</div></div>`};
+
+/* ---------- chain ---------- */
+function suggestLev(c){let best=null,score=-1;c.nodes.forEach(n=>{if(!n.scope)return;const out=n.to.length;const inLoops=c.loops.filter(l=>l.ids.includes(n.id)).length;
+ const down=reach(c,n.id).size;const s=out*10+inLoops*3+down;if(s>score){score=s;best=n}});return best}
+function reach(c,id,seen=new Set()){const n=c.nodes.find(x=>x.id===id);if(!n)return seen;n.to.forEach(x=>{if(!seen.has(x)){seen.add(x);reach(c,x,seen)}});return seen}
+TOOLS.chain=e=>{const c=e.chain;const sug=suggestLev(c);const lev=c.leverage||(sug&&sug.id)||"";
+ return `<h3>🔗 ${t("chainT")}</h3><p class="small muted">${t("ask")}</p><div class="scroll"><svg id="chainSvg" role="img" aria-label="${t("chainT")}" width="100%"></svg></div>
+ <div class="scroll"><table><tr><th>${t("node")}</th><th>${t("leadsTo")}</th><th>${t("inScope")}</th><th></th></tr>
+ ${c.nodes.map((n,k)=>`<tr><td><input data-node="${k}" data-k="${L?"en":"ar"}" value="${esc(tx(n))}"></td>
+ <td><select multiple size="3" data-node="${k}" data-k="to">${c.nodes.filter(x=>x.id!==n.id).map(x=>`<option value="${x.id}" ${n.to.includes(x.id)?"selected":""}>${esc(tx(x))}</option>`).join("")}</select></td>
+ <td><select data-node="${k}" data-k="scope"><option value="1" ${n.scope?"selected":""}>${t("yes")}</option><option value="0" ${!n.scope?"selected":""}>${t("no")}</option></select></td><td><button class="btn" data-delnode="${k}">✕</button></td></tr>`).join("")}</table></div>
+ <button class="btn" data-act="addNode">${t("addNode")}</button>
+ <h3>${t("loops")}</h3>${c.loops.map((l,k)=>`<div class="row" style="margin-bottom:6px"><input style="max-width:260px" data-loop="${k}" data-k="${L?"en":"ar"}" value="${esc(tx(l))}" aria-label="${t("loopName")}">
+ <select multiple size="3" data-loop="${k}" data-k="ids" aria-label="${t("loopNodes")}" style="max-width:360px">${c.nodes.map(x=>`<option value="${x.id}" ${l.ids.includes(x.id)?"selected":""}>${esc(tx(x))}</option>`).join("")}</select><button class="btn" data-delloop="${k}">✕</button></div>`).join("")}
+ <button class="btn" data-act="addLoop">${t("addLoop")}</button>
+ <div class="grid" style="margin-top:12px"><div class="kpi"><span class="small muted">${t("suggest")}</span><b style="font-size:16px">${sug?esc(tx(sug)):"—"}</b></div>
+ <label class="f">${t("chosen")}<select data-chain="leverage"><option value="">—</option>${c.nodes.map(x=>`<option value="${x.id}" ${lev===x.id?"selected":""}>${esc(tx(x))}</option>`).join("")}</select></label></div>
+ <label class="f" style="margin-top:8px">${t("sols")}<textarea data-chain="solutions">${esc(c.solutions)}</textarea></label>`};
+function drawChain(e){const svg=document.getElementById("chainSvg");if(!svg)return;const c=e.chain;const lev=c.leverage||(suggestLev(c)||{}).id;
+ // layered layout by longest path depth
+ const depth={};const roots=c.nodes.filter(n=>!c.nodes.some(m=>m.to.includes(n.id)));const q=(roots.length?roots:c.nodes.slice(0,1)).map(n=>[n.id,0]);
+ let guard=0;while(q.length&&guard++<500){const[id,d]=q.shift();if(depth[id]!==undefined&&depth[id]>=d)continue;depth[id]=d;const n=c.nodes.find(x=>x.id===id);if(n&&d<20)n.to.forEach(x=>q.push([x,d+1]))}
+ c.nodes.forEach(n=>{if(depth[n.id]===undefined)depth[n.id]=0});
+ const layers={};c.nodes.forEach(n=>(layers[depth[n.id]]=layers[depth[n.id]]||[]).push(n));
+ const W=Math.max(560,svg.parentNode.clientWidth-4),bw=Math.min(230,W/2.4),bh=44,gy=34;const nl=Object.keys(layers).length;const H=nl*(bh+gy)+20;
+ svg.setAttribute("viewBox",`0 0 ${W} ${H}`);svg.setAttribute("height",H);const pos={};
+ Object.entries(layers).forEach(([d,arr])=>{arr.forEach((n,i)=>{const x=(W/(arr.length+1))*(i+1);pos[n.id]={x,y:10+d*(bh+gy)}})});
+ const css=getComputedStyle(document.documentElement);const ink=css.getPropertyValue("--ink"),line=css.getPropertyValue("--muted"),acc=css.getPropertyValue("--accent"),card=css.getPropertyValue("--card");
+ let out=`<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="${line}"/></marker></defs>`;
+ c.nodes.forEach(n=>n.to.forEach(tid=>{const a=pos[n.id],b=pos[tid];if(!a||!b)return;out+=`<path d="M${a.x} ${a.y+bh} C ${a.x} ${a.y+bh+gy/2}, ${b.x} ${b.y-gy/2}, ${b.x} ${b.y-2}" fill="none" stroke="${line}" stroke-width="1.3" marker-end="url(#ar)"/>`}));
+ c.nodes.forEach(n=>{const p=pos[n.id];const isL=n.id===lev;const label=tx(n);const short=label.length>34?label.slice(0,33)+"…":label;
+  out+=`<g><rect x="${p.x-bw/2}" y="${p.y}" width="${bw}" height="${bh}" rx="8" fill="${isL?acc:card}" fill-opacity="${isL?0.18:1}" stroke="${isL?acc:line}" stroke-width="${isL?2.5:1}"/>
+  <text x="${p.x}" y="${p.y+bh/2+5}" text-anchor="middle" font-size="12.5" fill="${ink}" font-weight="${isL?700:500}">${esc(short)}</text><title>${esc(label)}</title></g>`});
+ svg.innerHTML=out}
+
+/* ---------- RACI ---------- */
+function raciCheck(row){const c=row.cells;const A=c.filter(x=>x==="A"||x==="A+R").length,R=c.filter(x=>x==="R"||x==="A+R").length,C=c.filter(x=>x==="C").length;
+ const errs=[],warns=[];if(A>1)errs.push(t("eTwoA"));if(A===0)errs.push(t("eNoA"));if(R===0)warns.push(t("wNoR"));if(C>3)warns.push(t("wC"));return{errs,warns}}
+TOOLS.raci=e=>{const r=e.raci;let E=0,W=0;const checks=r.rows.map(x=>{const k=raciCheck(x);E+=k.errs.length;W+=k.warns.length;return k});
+ const opts=["","R","A","C","I","A+R"];
+ return `<h3>🧩 ${t("raciT")}</h3><p class="small">R ${L?"Responsible":"المنفّذ"} · A ${L?"Accountable (one only)":"مالك القرار (واحد فقط)"} · C ${L?"Consulted before":"يُستشار قبل"} · I ${L?"Informed after":"يُبلَّغ بعد"}</p>
+ <div class="warn ${E?"lvl-red":W?"lvl-orange":"lvl-green"}">${E||W?`${E} ${t("errors")} · ${W} ${t("warnings")}`:t("okRaci")}</div>
+ <div class="scroll"><table><tr><th>${t("decision")}</th>${r.parties.map((p,j)=>`<th><input data-party="${j}" value="${esc(tx(p))}" aria-label="party"></th>`).join("")}<th></th></tr>
+ ${r.rows.map((row,i)=>`<tr><td><input data-rrow="${i}" value="${esc(tx(row))}">${[...checks[i].errs.map(x=>`<div class="small" style="color:var(--red)">${x}</div>`),...checks[i].warns.map(x=>`<div class="small" style="color:var(--orange)">${x}</div>`)].join("")}</td>
+ ${row.cells.map((v,j)=>`<td><select data-cell="${i},${j}" aria-label="RACI">${opts.map(o=>`<option ${o===v?"selected":""}>${o}</option>`).join("")}</select></td>`).join("")}<td><button class="btn" data-delrow="${i}">✕</button></td></tr>`).join("")}</table></div>
+ <div class="row"><button class="btn" data-act="addRow">${t("addRow")}</button><button class="btn" data-act="addParty">${t("addParty")}</button></div>`};
+
+/* ---------- Day mode ---------- */
+let timerInt=null,draft=null;
+function dayMode(e){const d=e.day;const cols=["green","yellow","orange","red"];
+ return `<section class="card"><h2>${t("day")}</h2><h3>${t("owns")}</h3>
+ <div class="owner-card ${d.incident?"lvl-red":"lvl-green"}">${d.incident?t("incident")+" ("+new Date(d.incident).toLocaleTimeString()+")":t("normal")}</div>
+ <div class="row" style="margin-top:8px"><button class="btn big ${d.incident?"":"pri"}" data-act="incident">${d.incident?t("endInc"):t("declare")}</button></div></section>
+ <section class="card"><h3>${t("alert")}</h3><div class="alerts">${cols.map((c,i)=>`<button class="lvl-${c} ${d.alert===i?"on":""}" data-alert="${i}">${UI.alertsTxt[L][i].split(":")[0]}</button>`).join("")}</div>
+ <p><b>${UI.alertsTxt[L][d.alert]}</b></p></section>
+ <section class="card"><h3>${t("signs")}</h3><input id="obsZone" placeholder="${t("zone")}" style="max-width:240px;margin-bottom:8px">
+ <div class="grid">${BEHAVIOUR_SIGNS.map((s,i)=>`<button class="btn" data-sign="${i}">${esc(s[L])}</button>`).join("")}</div>
+ ${d.obs.length?`<h3>${t("obsLog")}</h3><table>${d.obs.slice().reverse().slice(0,30).map(o=>`<tr><td class="small">${new Date(o.t).toLocaleTimeString()}</td><td>${esc(BEHAVIOUR_SIGNS[o.s][L])}</td><td>${esc(o.z)}</td></tr>`).join("")}</table>`:""}</section>
+ <section class="card"><h3>${t("dlog")}</h3><p class="small muted">${t("ooda")}</p>
+ ${draft?`<div class="tool"><div class="timer" id="timer">05:00</div><div class="grid"><label class="f">${t("situation")}<textarea id="dS">${esc(draft.s)}</textarea></label><label class="f">${t("options")}<textarea id="dO">${esc(draft.o)}</textarea></label>
+ <label class="f">${t("decisionTxt")}<textarea id="dD">${esc(draft.d)}</textarea></label><label class="f">${t("owner")}<input id="dW" value="${esc(draft.w)}"></label></div>
+ <label class="row" style="margin-top:6px"><input type="checkbox" id="dI" style="width:auto" ${draft.i?"checked":""}> ${t("toICS")}</label>
+ <div class="row" style="margin-top:8px"><button class="btn pri" data-act="saveDec">${t("save")}</button><button class="btn" data-act="cancelDec">${t("cancel")}</button></div></div>`
+ :`<button class="btn big pri" data-act="newDec">${t("newDec")}</button>`}
+ ${d.decisions.length?`<div class="scroll"><table style="margin-top:10px"><tr><th>⏱</th><th>${t("situation")}</th><th>${t("options")}</th><th>${t("decisionTxt")}</th><th>${t("owner")}</th><th>ICS</th></tr>
+ ${d.decisions.slice().reverse().map(x=>{const sec=Math.round((x.end-x.start)/1000);return `<tr><td class="small">${new Date(x.start).toLocaleTimeString()}<br><span class="${sec>300?"late":""}">${Math.floor(sec/60)}:${String(sec%60).padStart(2,"0")} ${sec>300?t("late"):t("onTime")}</span></td><td>${esc(x.s)}</td><td>${esc(x.o)}</td><td>${esc(x.d)}</td><td>${esc(x.w)}</td><td>${x.i?"✔":""}</td></tr>`}).join("")}</table></div>`:""}</section>
+ <section class="card"><h3>${t("msgs")}</h3>${MESSAGES.map((m,i)=>`<div style="margin-bottom:10px"><b>${esc(m[L])}</b><div class="lesson" id="msg${i}">${esc(m[2+L])}</div><div class="row small"><button class="btn" data-copy="${i}">${t("copy")}</button>${L?"":`<button class="btn" data-copyen="${i}">${t("copy")} EN</button>`}</div></div>`).join("")}</section>`}
+function tick(){const el=document.getElementById("timer");if(!el||!draft)return;const left=300-Math.floor((Date.now()-draft.start)/1000);const a=Math.abs(left);el.textContent=(left<0?"+":"")+String(Math.floor(a/60)).padStart(2,"0")+":"+String(a%60).padStart(2,"0");el.classList.toggle("late",left<0)}
+
+/* ---------- Review ---------- */
+TOOLS.review=e=>{const rv=e.review;const evDate=e.profile.date?new Date(e.profile.date):null;
+ const wd=(d)=>{if(!evDate||!d)return 0;let n=0;const x=new Date(evDate);x.setHours(0,0,0,0);const end=new Date(d);while(x<end){x.setDate(x.getDate()+1);const w=x.getDay();if(w!==5&&w!==6)n++}return n};
+ const f=(i,k,ph)=>`<input data-les="${i}" data-k="${k}" placeholder="${ph}" value="${esc(rv.lessons[i][k])}">`;
+ return `<h3>📘 ${t("reviewT")}</h3>${rv.lessons.length<5?`<div class="warn lvl-orange">${t("min5")} (${rv.lessons.length}/5)</div>`:""}
+ <div class="scroll"><table><tr><th>${t("lesson")}</th><th>${t("root")}</th><th>${t("action")}</th><th>${t("owner")}</th><th>${t("kpi")}</th><th>${t("due")}</th><th></th></tr>
+ ${rv.lessons.map((l,i)=>`<tr><td>${f(i,"lesson","")}</td><td>${f(i,"root","")}</td><td>${f(i,"action","")}</td><td>${f(i,"owner","")}</td><td>${f(i,"kpi","")}</td>
+ <td><input type="date" data-les="${i}" data-k="due" value="${esc(l.due)}">${wd(l.due)>10?`<div class="small" style="color:var(--red)">${t("dueWarn")}</div>`:""}</td><td><button class="btn" data-delles="${i}">✕</button></td></tr>`).join("")}</table></div>
+ <button class="btn" data-act="addLesson">${t("addLesson")}</button>
+ <h3>📊 ${t("kpiT")}</h3><div class="scroll"><table><tr><th>${t("dim")}</th><th>${t("kpi")}</th><th>${t("target")}</th><th>${t("actual")}</th><th>${t("owner")}</th><th></th></tr>
+ ${rv.kpis.map((k,i)=>`<tr><td><select data-kpi="${i}" data-k="dim">${UI.dims[L].map((d,j)=>`<option value="${j}" ${+k.dim===j?"selected":""}>${d}</option>`).join("")}</select></td>
+ ${["name","target","actual","owner"].map(x=>`<td><input data-kpi="${i}" data-k="${x}" value="${esc(k[x])}"></td>`).join("")}<td><button class="btn" data-delkpi="${i}">✕</button></td></tr>`).join("")}</table></div>
+ <button class="btn" data-act="addKpi">${t("addKpi")}</button>`};
+TOOLS.day=()=>`<p><a href="#" data-tab="day" class="btn big pri" style="display:inline-block;text-decoration:none">${t("day")} →</a></p>`;
+
+/* ---------- Reference ---------- */
+function reference(){return `<section class="card"><h2>${t("ref")}</h2><input id="gSearch" placeholder="${t("search")}" style="max-width:320px"><h3>${t("glossary")}</h3>
+ <div id="gloss">${GLOSSARY.map(g=>`<div class="gl" style="padding:8px 0;border-bottom:1px dashed var(--line)"><b>${esc(g[0])}</b><div>${esc(g[1+L])}</div></div>`).join("")}</div></section>
+ <section class="card"><h3>${t("compare")}</h3><div class="scroll"><table><tr><th></th><th>VOC</th><th>EOC</th><th>ICS</th></tr>${COMPARE.map(r=>`<tr><th>${esc(r[L])}</th><td>${esc(r[2+L])}</td><td>${esc(r[4+L])}</td><td>${esc(r[6+L])}</td></tr>`).join("")}</table></div></section>
+ <section class="card"><h3>${t("cases")}</h3><div class="grid">${Object.values(LESSONS).map(c=>`<div class="kpi"><b style="font-size:16px">${esc(L?c.en:c.ar)}</b><span class="small"><b>${t("rootC")}:</b> ${esc(L?c.rootEn:c.rootAr)}</span>
+ <span class="small"><b>${t("sig")}:</b> ${esc(L?c.sigEn:c.sigAr)}</span><span class="small"><b>${t("toolC")}:</b> ${esc(L?c.toolEn:c.toolAr)}</span><span class="small muted">${esc(L?c.lessonEn:c.lessonAr)}</span></div>`).join("")}</div>
+ <p class="warn lvl-orange">${t("pattern")}</p></section>`}
+
+/* ---------- events ---------- */
+document.addEventListener("click",ev_=>{const b=ev_.target.closest("[data-tab],[data-act],[data-alert],[data-sign],[data-copy],[data-copyen],[data-delexit],[data-delrisk],[data-delnode],[data-delloop],[data-delrow],[data-delles],[data-delkpi]");if(!b)return;
+ const e=ev();const ds=b.dataset;
+ if(ds.tab){ev_.preventDefault();tab=ds.tab;shell();if(ds.jump){const el=document.getElementById("it-"+ds.jump);if(el)el.scrollIntoView({block:"center"})}window.scrollTo&&!ds.jump&&window.scrollTo(0,0);return}
+ if(ds.delexit!==undefined){e.capacity.exits.splice(+ds.delexit,1);if(!e.capacity.exits.length)e.capacity.exits.push({count:"",width:"",type:66})}
+ else if(ds.delrisk!==undefined)e.risks.splice(+ds.delrisk,1);
+ else if(ds.delnode!==undefined){const id=e.chain.nodes[+ds.delnode].id;e.chain.nodes.splice(+ds.delnode,1);e.chain.nodes.forEach(n=>n.to=n.to.filter(x=>x!==id));e.chain.loops.forEach(l=>l.ids=l.ids.filter(x=>x!==id));if(e.chain.leverage===id)e.chain.leverage=""}
+ else if(ds.delloop!==undefined)e.chain.loops.splice(+ds.delloop,1);
+ else if(ds.delrow!==undefined)e.raci.rows.splice(+ds.delrow,1);
+ else if(ds.delles!==undefined)e.review.lessons.splice(+ds.delles,1);
+ else if(ds.delkpi!==undefined)e.review.kpis.splice(+ds.delkpi,1);
+ else if(ds.alert!==undefined)e.day.alert=+ds.alert;
+ else if(ds.sign!==undefined){e.day.obs.push({t:Date.now(),s:+ds.sign,z:($("#obsZone")||{}).value||""})}
+ else if(ds.copy!==undefined||ds.copyen!==undefined){const i=+(ds.copy??ds.copyen);const txt=MESSAGES[i][ds.copyen!==undefined?3:2+L];try{navigator.clipboard.writeText(txt);b.textContent=t("copied")}catch(x){}return}
+ else if(ds.act)return act(ds.act,e,b);
+ save();render()});
+function act(a,e){
+ if(a==="print"){window.print();return}
+ if(a==="export"){download(`${e.profile.name||"event"}.json`,JSON.stringify(e,null,2),"application/json");return}
+ if(a==="csv"){const rows=[["#","risk","category","P","I","score","preventive","corrective","owner"],...e.risks.map((r,k)=>[k+1,tx(r),UI.cats[r.cat][L],r.P,r.I,r.P*r.I,r.prev,r.corr,r.owner]),[],
+  ["decision",...e.raci.parties.map(tx)],...e.raci.rows.map(r=>[tx(r),...r.cells]),[],["time","situation","options","decision","owner","ICS"],...e.day.decisions.map(d=>[new Date(d.start).toISOString(),d.s,d.o,d.d,d.w,d.i?1:0])];
+  download(`${e.profile.name||"event"}.csv`,"﻿"+rows.map(r=>r.map(c=>`"${String(c??"").replace(/"/g,'""')}"`).join(",")).join("\n"),"text/csv");return}
+ if(a==="dup"){const n=JSON.parse(JSON.stringify(e));n.id=uid();n.profile.name+=" (copy)";n.items={};Object.keys(e.items).forEach(k=>n.items[k]={owner:e.items[k].owner||"",due:"",note:"",done:false});n.day={alert:0,incident:null,obs:[],decisions:[]};n.review.lessons=[];store.events[n.id]=n;store.current=n.id}
+ if(a==="del"){const v=window.prompt?prompt(t("confirmDel")):null;if(v&&(v.trim()==="حذف"||v.trim().toUpperCase()==="DELETE")){delete store.events[e.id];store.current=Object.keys(store.events)[0]||null;ensure()}else return}
+ if(a==="addExit")e.capacity.exits.push({count:"",width:"",type:66});
+ if(a==="addRisk")e.risks.push({id:uid(),ar:"",en:"",cat:"op",cAr:"",cEn:"",P:3,I:3,prev:"",corr:"",owner:""});
+ if(a==="addNode")e.chain.nodes.push({id:uid(),ar:"",en:"",to:[],scope:true});
+ if(a==="addLoop")e.chain.loops.push({ar:"",en:"",ids:[]});
+ if(a==="addRow")e.raci.rows.push({ar:"",en:"",cells:e.raci.parties.map(()=>"")});
+ if(a==="addParty"){e.raci.parties.push({ar:"جهة",en:"Agency"});e.raci.rows.forEach(r=>r.cells.push(""))}
+ if(a==="addLesson")e.review.lessons.push({lesson:"",root:"",action:"",owner:"",kpi:"",due:""});
+ if(a==="addKpi")e.review.kpis.push({dim:0,name:"",target:"",actual:"",owner:""});
+ if(a==="incident")e.day.incident=e.day.incident?null:Date.now();
+ if(a==="newDec"){draft={start:Date.now(),s:"",o:"",d:"",w:e.profile.manager||"",i:!!e.day.incident};clearInterval(timerInt);timerInt=setInterval(tick,1000)}
+ if(a==="saveDec"&&draft){e.day.decisions.push({start:draft.start,end:Date.now(),s:$("#dS").value,o:$("#dO").value,d:$("#dD").value,w:$("#dW").value,i:$("#dI").checked});draft=null;clearInterval(timerInt)}
+ if(a==="cancelDec"){draft=null;clearInterval(timerInt)}
+ save();shell();if(draft)tick()}
+function download(name,data,type){const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([data],{type}));a.download=name.replace(/[^\w؀-ۿ .-]/g,"_");document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},100)}
+
+document.addEventListener("input",x=>{const el=x.target,d=el.dataset,e=ev();if(!e)return;let rer=false;
+ if(d.item){const s=e.items[d.item]=e.items[d.item]||{};s[d.k]=el.type==="checkbox"?el.checked:el.value;if(el.type==="checkbox")rer=true}
+ else if(d.prof!==undefined){e.profile[d.prof]=el.tagName==="SELECT"?+el.value:el.value;if(d.prof==="name")$("#eventSel").selectedOptions[0].textContent=el.value}
+ else if(d.cap){e.capacity[d.cap]=el.value;rer="cap"}
+ else if(d.exit!==undefined){e.capacity.exits[+d.exit][d.k]=d.k==="type"?+el.value:el.value;rer="cap"}
+ else if(d.risk!==undefined){const r=e.risks[+d.risk];r[d.k]=["P","I"].includes(d.k)?+el.value:el.value;if(["P","I","cat"].includes(d.k))rer="risks"}
+ else if(d.node!==undefined){const n=e.chain.nodes[+d.node];if(d.k==="to")n.to=[...el.selectedOptions].map(o=>o.value);else if(d.k==="scope")n.scope=el.value==="1";else n[d.k]=el.value;rer="chain-soft"}
+ else if(d.loop!==undefined){const l=e.chain.loops[+d.loop];if(d.k==="ids")l.ids=[...el.selectedOptions].map(o=>o.value);else l[d.k]=el.value;rer="chain-soft"}
+ else if(d.chain){e.chain[d.chain]=el.value;if(d.chain==="leverage")rer="chain-soft"}
+ else if(d.party!==undefined){e.raci.parties[+d.party][L?"en":"ar"]=el.value}
+ else if(d.rrow!==undefined){e.raci.rows[+d.rrow][L?"en":"ar"]=el.value}
+ else if(d.cell){const[i,j]=d.cell.split(",").map(Number);e.raci.rows[i].cells[j]=el.value;rer="raci"}
+ else if(d.les!==undefined){e.review.lessons[+d.les][d.k]=el.value;if(d.k==="due")rer="review"}
+ else if(d.kpi!==undefined){e.review.kpis[+d.kpi][d.k]=d.k==="dim"?+el.value:el.value}
+ else if(el.id==="gSearch"){const q=el.value.toLowerCase();document.querySelectorAll(".gl").forEach(g=>g.classList.toggle("hide",!g.textContent.toLowerCase().includes(q)));return}
+ else return;
+ save();
+ if(rer===true)render();
+ else if(rer==="chain-soft"){drawChain(e)}
+ else if(typeof rer==="string"){const host=document.getElementById("tool-"+rer);if(host&&x.type==="change"||host&&el.tagName==="SELECT"){refreshTool(rer)}else if(host){clearTimeout(window._rt);window._rt=setTimeout(()=>refreshTool(rer),500)}}});
+document.addEventListener("change",x=>{const d=x.target.dataset;if(d.cap||d.exit!==undefined)refreshTool("capacity");if(d.node!==undefined||d.loop!==undefined||d.chain)refreshTool("chain")});
+function refreshTool(name){const host=document.getElementById("tool-"+name);if(!host)return;const a=document.activeElement;const sel=a&&a.dataset?Object.entries(a.dataset).map(([k,v])=>`[data-${k.replace(/[A-Z]/g,m=>"-"+m.toLowerCase())}="${v}"]`).join(""):"";
+ const pos=a&&a.selectionStart;host.innerHTML=TOOLS[name](ev());if(name==="chain")drawChain(ev());if(sel){const n=host.querySelector(sel);if(n){n.focus();try{if(pos!=null)n.setSelectionRange(pos,pos)}catch(e){}}}}
+$("#eventSel").addEventListener("change",x=>{store.current=x.target.value;save();shell()});
+$("#newEv").addEventListener("click",()=>{const e=blankEvent();store.events[e.id]=e;store.current=e.id;tab="profile";save();shell()});
+$("#langBtn").addEventListener("click",()=>{L=1-L;store.lang=L;save();shell()});
+$("#themeBtn").addEventListener("click",()=>{store.theme=store.theme==="dark"?"light":"dark";save();shell()});
+document.addEventListener("change",x=>{if(x.target.id!=="impFile")return;const f=x.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{const e=JSON.parse(r.result);if(!e.profile||!e.items)throw 0;e.id=uid();store.events[e.id]=e;store.current=e.id;save();shell()}catch(err){alert("Invalid file")}};r.readAsText(f)});
+window.addEventListener("resize",()=>{if(tab==="p3")drawChain(ev())});
+load();L=store.lang||0;{const q=new URLSearchParams(location.search).get('lang');if(q==='en')L=1;if(q==='ar')L=0;}ensure();shell();
+</script>
+</body>
+</html>
