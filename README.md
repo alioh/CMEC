@@ -14,6 +14,7 @@
 - **مراجعة ما بعد الحدث:** الدروس المستفادة ومؤشرات الأداء.
 - **إدارة الفعاليات:** فتح وتعديل اسم وتفاصيل كل فعالية، نسخ، حذف، نسخة احتياطية، ومشاركة الفعالية كاملة برابط أو ملف يستوردها الطرف الآخر.
 - **قسم مرجعي:** المصطلحات، مقارنة VOC/EOC/ICS، ودروس الكوارث الخمس.
+- **دراسات حالة مفصّلة** (هيلزبره، هيسل، لوف باريد، بورسعيد، ستاد دو فرانس): الحقائق، التسلسل الزمني، الأسباب، الربط بمفاهيم البرنامج، بنود القائمة المرتبطة، فيديوهات ومصادر. كل بند في القائمة يحمل شارة تفتح حالته، ولكل حالة رابط مباشر مثل `#case=H89`.
 
 ## الاستخدام
 افتح `index.html` في المتصفح. لا يحتاج خادماً ولا تسجيل دخول. البيانات تُحفظ في متصفحك فقط، ويمكن تصديرها بصيغة JSON أو CSV أو طباعتها PDF.
@@ -21,7 +22,7 @@
 
 ---
 
-## English
+
 An interactive single-page tool that helps crowd managers build and track the plan for any sports or public event, from pre-event governance to post-event improvement. Content is based on the *Crowd Management in Sports Events – Crowd Manager track* programme.
 
 **Includes:**
@@ -34,6 +35,7 @@ An interactive single-page tool that helps crowd managers build and track the pl
 - A post-event review with lessons learned and KPIs.
 - An events manager: open, rename, edit, duplicate, delete, back up, and share a full event by link or file for someone else to import.
 - A reference glossary.
+- Detailed case studies (Hillsborough, Heysel, Love Parade, Port Said, Stade de France): facts, timeline, causes, course concepts, related checklist items, videos and sources. Checklist items carry a badge that opens their case; each case has a direct link such as `#case=H89`.
 
 **Use:** open `index.html` in a browser. No server and no login are needed. Data stays in your browser's local storage, and you can export it as JSON or CSV or print it to PDF. Switch language from the header, or link directly with `?lang=en` or `?lang=ar`.
 

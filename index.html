@@ -100,6 +100,28 @@ details.grp:not([open])>summary::after{transform:rotate(90deg)}
 .meta{display:grid;grid-template-columns:1.2fr .9fr 1.4fr;gap:8px;margin-top:8px}
 .meta input{min-height:36px;padding:6px 10px;font-size:13.5px}
 .lesson{font-size:13.5px;background:var(--primary-soft);border-radius:10px;padding:8px 12px;margin-top:6px;color:var(--ink2)}
+.lbadge{display:inline-flex;align-items:center;gap:4px;margin-top:8px;font:inherit;font-size:12px;font-weight:600;color:var(--primary2);background:var(--primary-soft);border:1px solid transparent;border-radius:999px;padding:3px 10px;cursor:pointer}
+.lbadge:hover{border-color:var(--primary2)}
+.btn.sm{padding:6px 12px;font-size:13px;margin-top:10px}
+.casep h3{margin:22px 0 10px;font-size:17px}
+.casep .lead{font-size:15.5px;line-height:1.9;margin:0}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:0}
+.facts>div{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.facts dt{font-size:12px;color:var(--muted);margin-bottom:3px}.facts dd{margin:0;font-weight:600;font-size:14.5px}
+.tl{list-style:none;margin:0;padding:0;border-inline-start:3px solid var(--primary-soft)}
+.tl li{position:relative;padding:6px 16px 12px;display:grid;gap:2px}
+.tl li::before{content:"";position:absolute;inset-inline-start:-8px;top:11px;width:13px;height:13px;border-radius:50%;background:var(--primary2);border:3px solid var(--surface)}
+.tl b{font-size:13px;color:var(--primary2)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media(max-width:800px){.grid2{grid-template-columns:1fr}}
+.clist{margin:0;padding-inline-start:20px}.clist li{margin:6px 0;line-height:1.75}
+.clist li::marker{color:var(--red)}.clist.ok li::marker{color:var(--green)}
+.rel{list-style:none;margin:0;padding:0;display:grid;gap:6px}.rel a{display:block;padding:8px 10px;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:var(--ink)}.rel a:hover{border-color:var(--primary2)}
+.vids{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.vid{display:flex;gap:12px;align-items:center;padding:12px;border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--ink);background:var(--bg)}
+.vid:hover{border-color:#c00}.vid .play{flex:none;width:40px;height:40px;border-radius:10px;background:#d61f1f;color:#fff;display:grid;place-items:center;font-size:15px}
+.vid b{display:block;font-size:14px}.vid small{display:block;color:var(--muted);font-size:11.5px;direction:ltr;text-align:start;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:220px}
+.srcs{margin:0;padding-inline-start:20px}.srcs li{margin:6px 0}
 details.why summary{cursor:pointer;font-size:12.5px;color:var(--primary2);margin-top:6px}
 .tool{border:1px solid var(--line);border-radius:var(--radius);padding:16px;margin-top:16px;background:var(--surface2)}
 .tool>.card-h h3{margin:0;font-size:17px}
@@ -501,6 +523,104 @@ const COMPARE = [
  ["نوع القرار","Decision type","تشغيلي وتكتيكي","Operational & tactical","استراتيجي وسيادي","Strategic & sovereign","تكتيكي ميداني","Tactical, field-level"],
  ["السؤال المحوري","Key question","كيف تسير المباراة؟ هل التدفق طبيعي؟","How is the match going? Is flow normal?","ماذا يحتاج الميدان من موارد ودعم؟","What resources and support does the field need?","كيف ننفذ الإنقاذ أو الإخلاء الآن؟","How do we rescue or evacuate now?"]
 ];
+
+/* Detailed case studies. Facts verified against the listed sources (Dec 2026). */
+const YT=q=>"https://www.youtube.com/results?search_query="+encodeURIComponent(q);
+const CASES = {
+ H89:{
+  facts:[["التاريخ","Date","15 أبريل 1989","15 April 1989"],["المكان","Place","ملعب هيلزبره – شيفيلد، إنجلترا","Hillsborough Stadium – Sheffield, England"],
+   ["الفعالية","Event","نصف نهائي كأس الاتحاد الإنجليزي: ليفربول × نوتنغهام فورست","FA Cup semi-final: Liverpool v Nottingham Forest"],
+   ["الحضور","Attendance","نحو 54 ألف (تقديري)","About 54,000 (estimated)"],["الوفيات","Deaths","97","97"],["الإصابات","Injuries","766","766"],
+   ["نوع الحادثة","Type","تكدّس وسحق في الحظائر الوسطى (3 و4)","Crush in the central pens (3 and 4)"]],
+  sumAr:"تجمّع آلاف المشجعين أمام بوابات الدخول في طرف ليبينغز لين قبيل البداية، وبدل ضبط التدفق فُتحت بوابة خروج (C) فدخل نحو ألفي مشجع خلال دقائق واتجهوا عبر النفق المركزي إلى حظيرتين ممتلئتين أصلاً، دون أن يُغلق النفق. انتهى ذلك بأسوأ كارثة رياضية في تاريخ بريطانيا، ثم بسنوات من التضليل حتى برّأت التحقيقات الجماهير بالكامل.",
+  sumEn:"Thousands of fans built up outside the Leppings Lane turnstiles before kick-off. Instead of controlling the flow, an exit gate (C) was opened; about 2,000 fans entered within minutes and walked down the central tunnel into two pens that were already full, while the tunnel stayed open. It became Britain's deadliest sporting disaster, followed by years of cover-up until later inquiries fully cleared the fans.",
+  timeline:[["14:30–14:50","تكدّس متزايد أمام البوابات الدوّارة مع اقتراب البداية.","Growing crush at the turnstiles as kick-off approaches."],
+   ["14:52","قائد العمليات يأمر بفتح بوابة الخروج C لتخفيف الضغط في الخارج.","Match commander orders exit Gate C opened to relieve pressure outside."],
+   ["14:52–14:57","نحو 2,000 مشجع يدخلون ويتجهون للنفق المركزي؛ لم يُغلق النفق ولم يُحوَّل التدفق للحظائر الجانبية.","About 2,000 fans enter and head for the central tunnel; it is not closed and flow is not diverted to side pens."],
+   ["15:00–15:06","بدء المباراة ثم إيقافها؛ السحق في الحظيرتين 3 و4 والحواجز تنهار.","Kick-off, then the match is stopped; crush in pens 3 and 4, a barrier gives way."],
+   ["بعد 15:06","استجابة إسعافية بطيئة؛ لم تُعلن حادثة كبرى في الوقت المناسب.","Slow emergency response; a major incident was not declared in time."],
+   ["1989–1990","تقرير تايلور: السبب الرئيسي فشل السيطرة الشرطية؛ توصية بالملاعب ذات المقاعد.","Taylor Report: main cause was failure of police control; recommends all-seater stadia."],
+   ["2012","اللجنة المستقلة تكشف تعديل إفادات الشرطة لتحميل الجماهير المسؤولية.","Independent Panel reveals police statements were altered to blame fans."],
+   ["2016","هيئة المحلّفين: قتل غير مشروع، وسلوك الجماهير لم يسهم في الكارثة.","Inquest jury: unlawful killing; fan behaviour did not contribute."],
+   ["2025","هيئة سلوك الشرطة (IOPC): 12 ضابطاً كانت ستُوجَّه لهم تهم سوء سلوك جسيم لو بقوا في الخدمة.","IOPC: 12 officers would have faced gross-misconduct cases had they still been serving."]],
+  causesAr:["لا يوجد مالك واضح ومسؤول لقرار السعة في كل حظيرة؛ الحظائر تُملأ دون عدّ.","فتح بوابة الخروج دون إجراء مرافق (إغلاق النفق وتوجيه التدفق).","عدد البوابات الدوّارة لا يتناسب مع معدّل الوصول، فتراكم المنتظرون.","فشل في إعلان حادثة كبرى وضعف التنسيق بين الشرطة والإسعاف.","ثقافة إلقاء اللوم على الجماهير بدل الاعتراف بالخطأ."],
+  causesEn:["No clear owner for the capacity of each pen; pens filled without counting.","Exit gate opened without the companion action (closing the tunnel, directing flow).","Turnstile capacity did not match the arrival rate, so the queue kept growing.","Failure to declare a major incident; weak police–ambulance coordination.","A culture of blaming fans instead of owning the error."],
+  courseAr:["السعة الآمنة: معدّل الدخول قيد حاكم؛ إذا كان المنتظرون أكثر مما تعبره البوابات قبل البداية فالقرار تأجيل أو تحويل، لا فتح بوابة.","RACI: قرار «فتح البوابة» و«إغلاق النفق» يجب أن يكون لهما مالك (A) واحد مُسمّى مسبقاً.","نقطة الرافعة: مراقبة امتلاء كل حظيرة لحظياً وربطها بقرار إغلاق المدخل."],
+  courseEn:["Safe capacity: the entry rate is a governing constraint; if more people are waiting than the gates can pass before kick-off, the decision is to delay or divert, not to open a gate.","RACI: 'open the gate' and 'close the tunnel' need one named Accountable owner in advance.","Leverage point: real-time fill monitoring of each pen tied to a close-the-access decision."],
+  videos:[["وثائقي عن الكارثة","Documentary on the disaster","Hillsborough disaster documentary"],["تقرير اللجنة المستقلة 2012","2012 Independent Panel report","Hillsborough Independent Panel report 2012"],["حكم التحقيقات 2016","2016 inquest verdict","Hillsborough inquests verdict 2016 unlawfully killed"]],
+  sources:[["IOPC – From the Hillsborough disaster to the new investigations","https://www.policeconduct.gov.uk/node/10748"],["UK Government – Findings of the Hillsborough inquests (2016)","https://www.gov.uk/government/speeches/determinations-and-findings-of-the-hillsborough-inquests"],["Britannica – Hillsborough disaster","https://www.britannica.com/event/Hillsborough-disaster"],["Wikipedia – Hillsborough disaster","https://en.wikipedia.org/wiki/Hillsborough_disaster"]]},
+ HY85:{
+  facts:[["التاريخ","Date","29 مايو 1985","29 May 1985"],["المكان","Place","ملعب هيسل – بروكسل، بلجيكا","Heysel Stadium – Brussels, Belgium"],
+   ["الفعالية","Event","نهائي كأس أوروبا: ليفربول × يوفنتوس","European Cup final: Liverpool v Juventus"],["الحضور","Attendance","نحو 58 ألف","About 58,000"],
+   ["الوفيات","Deaths","39 (أغلبهم مشجعو يوفنتوس)","39 (mostly Juventus fans)"],["الإصابات","Injuries","نحو 600","About 600"],["نوع الحادثة","Type","هجوم جماهيري ثم انهيار جدار احتواء","Fan charge, then a retaining-wall collapse"]],
+  sumAr:"قبل النهائي اخترق مشجعو ليفربول سياجاً واهياً يفصلهم عن قسم مجاور فيه مشجعو يوفنتوس، فاندفع هؤلاء هرباً نحو جدار احتواء متهالك انهار تحت الضغط. الملعب كان قديماً ورديء الصيانة وسبق أن أخفق في عمليات تفتيش، ومع ذلك اعتُمد لاستضافة أكبر مباراة أندية في أوروبا.",
+  sumEn:"Before the final, Liverpool fans breached a flimsy fence separating them from an adjacent section holding Juventus fans, who fled towards a decaying retaining wall that collapsed under the pressure. The stadium was old, poorly maintained and had failed earlier inspections, yet it was approved to host Europe's biggest club match.",
+  timeline:[["قبل الفعالية","Before","ملعب من العشرينات بحالة سيئة: مدرجات وقوف، أسوار من شبك رقيق، جدران متآكلة.","1920s stadium in poor repair: standing terraces, thin wire fences, crumbling walls."],
+   ["قبل البداية","Pre-match","مناوشات وقذف أشياء عبر الفصل بين الجماهير.","Skirmishes and objects thrown across the segregation line."],
+   ["نحو ساعة قبل البداية","~1h before KO","مشجعو ليفربول يخترقون السياج ويندفعون نحو القسم المجاور.","Liverpool fans breach the fence and charge the adjacent section."],
+   ["دقائق","Minutes","الهاربون يُحشرون على جدار الاحتواء فينهار؛ 39 وفاة.","Those fleeing are pressed against the retaining wall, which collapses; 39 die."],
+   ["مساء اليوم","Same evening","لُعبت المباراة رغم الكارثة لأسباب تتعلق بالنظام العام.","The match was played anyway for public-order reasons."],
+   ["2 يونيو 1985","2 June 1985","يويفا يحظر الأندية الإنجليزية 5 سنوات وليفربول 6.","UEFA bans English clubs for 5 years, Liverpool for 6."]],
+  causesAr:["اعتماد منشأة غير صالحة إنشائياً لحدث عالي المخاطر.","فصل ضعيف بين جماهير متنافسة (سياج شبكي) وقسم مجاور غير مضبوط.","إشارات مبكرة (قذف أشياء) دون تدخل استباقي.","قرارات شرطية سابقة سمحت بدخول جماهير مشاغبة بدل التعامل معها."],
+  causesEn:["A structurally unfit venue approved for a high-risk event.","Weak segregation of rival fans (wire fence) and an uncontrolled adjacent section.","Early signals (objects thrown) without proactive intervention.","Earlier police decisions admitted disorderly fans instead of dealing with them."],
+  courseAr:["قائمة البنية: لا اعتماد لمنشأة لم تجتز التفتيش؛ الجدران والحواجز جزء من حساب السعة.","الفصل: منطقة عازلة فعلية + بيع تذاكر يمنع اختلاط الجماهير المتنافسة.","مؤشرات السلوك: قذف الأشياء عبر الفصل مؤشر تصعيد يستلزم إجراءً فورياً."],
+  courseEn:["Structure checklist: never approve a venue that failed inspection; walls and barriers are part of the capacity calculation.","Segregation: a real buffer zone + ticketing that prevents rival fans mixing.","Behaviour indicators: objects thrown across segregation are an escalation signal requiring immediate action."],
+  videos:[["وثائقي عن كارثة هيسل","Heysel disaster documentary","Heysel stadium disaster 1985 documentary"],["أرشيف التغطية الإخبارية","News archive coverage","Heysel 1985 news archive"]],
+  sources:[["Britannica – Heysel Stadium disaster","https://www.britannica.com/event/Heysel-Stadium-Disaster"],["UEFA – Football mourns Heysel victims","https://www.uefa.com/uefachampionsleague/news/0253-0d7b1e29a07a-96de9655acd4-1000--1984-85-football-mourns-heysel-victims/"],["Wikipedia – Heysel Stadium disaster","https://en.wikipedia.org/wiki/Heysel_Stadium_disaster"]]},
+ LP10:{
+  facts:[["التاريخ","Date","24 يوليو 2010","24 July 2010"],["المكان","Place","دويسبورغ، ألمانيا (ساحة شحن سابقة)","Duisburg, Germany (former freight yard)"],
+   ["الفعالية","Event","مهرجان لوف باريد للموسيقى","Love Parade music festival"],["الحضور","Attendance","متنازع عليه: المنظّم أعلن 1.4 مليون والشرطة قدّرت نحو 400 ألف","Disputed: organiser claimed 1.4m, police estimated ~400,000"],
+   ["الوفيات","Deaths","21","21"],["الإصابات","Injuries","652 (تختلف الأرقام بين المصادر: 500+)","652 (sources vary: 500+)"],["نوع الحادثة","Type","اضطراب حشد (crowd turbulence) على منحدر الدخول","Crowd turbulence on the access ramp"]],
+  sumAr:"كان الوصول إلى ساحة المهرجان عبر أنفاق تنتهي بمنحدر واحد يُستخدم للدخول والخروج معاً. مع تدفق الزوار في الاتجاهين وإيقاف الحركة عند أطراف المنحدر، ارتفعت الكثافة حتى تحوّل الحشد إلى كتلة متموّجة، فتساقط الناس فوق بعضهم. الدراسات العلمية لاحقاً نفت أن السبب «ذعر» وأثبتت أنه فشل منظومي ناتج عن تراكم عوامل.",
+  sumEn:"The festival area was reached through tunnels ending in a single ramp used for both entry and exit. With flows in both directions and movement held at the ramp ends, density rose until the crowd became a rippling mass and people fell on each other. Later scientific analysis rejected 'panic' as the cause and showed a systemic failure built from interacting factors.",
+  timeline:[["التخطيط","Planning","اختيار موقع بمنفذ رئيسي واحد عبر أنفاق ومنحدر؛ نسخة 2009 أُلغيت لمخاوف أمنية.","Site chosen with one main access via tunnels and a ramp; the 2009 edition had been cancelled over safety concerns."],
+   ["بعد الظهر","Afternoon","تدفق دخول وخروج متعاكس على المنحدر نفسه.","Opposing entry and exit flows on the same ramp."],
+   ["منتصف العصر","Mid-afternoon","قطع الحركة عند أطراف المنحدر يرفع الكثافة؛ بعض الناس يحاولون الهروب عبر درج ضيق.","Holding movement at the ramp ends raises density; some try to escape up a narrow stairway."],
+   ["الذروة","Peak","«زلزال حشد»: أمواج ضغط تُسقط الناس ككرات الدومينو؛ 21 وفاة اختناقاً.","'Crowd quake': pressure waves topple people like dominoes; 21 die of suffocation."],
+   ["2011","2011","مستشار الشرطة يقرّ بأنه لم يعلم بالازدحام الحرج على المنحدر إلا بعد فوات الأوان.","Police adviser admits he was unaware of critical ramp crowding until too late."],
+   ["2017–2020","2017–2020","محاكمة 10 متهمين (موظفو بلدية ومنظّمون) انتهت دون إدانة.","Trial of 10 (city staff and organisers) ended without convictions."]],
+  causesAr:["نقطة فشل مفردة: منفذ واحد للدخول والخروج.","تدفقات متعاكسة دون فصل اتجاهات.","غياب صورة لحظية للكثافة لدى غرفة القيادة.","تدخلات تشغيلية (إيقاف الحركة) رفعت الكثافة بدل خفضها.","أرقام حضور متضخمة تخفي الحجم الحقيقي للمخاطر."],
+  causesEn:["Single point of failure: one route for entry and exit.","Opposing flows without directional separation.","No real-time density picture in the control room.","Operational interventions (holding movement) raised density instead of lowering it.","Inflated attendance figures obscuring the real risk."],
+  courseAr:["تصميم التدفق: يُزال المنفذ الوحيد في مرحلة التصميم، ولا يُعالج يوم الحدث.","عتبات الإنذار: كثافة/معدّل تدفق محددة مسبقاً تُطلق قرار إغلاق أو تحويل تلقائياً.","حلقات التعزيز: إيقاف الحركة ← كثافة أعلى ← تباطؤ ← إيقاف أكثر؛ الرافعة قبل بدء الحلقة."],
+  courseEn:["Flow design: a single access route is removed at design stage, not fixed on the day.","Alert thresholds: preset density/flow values that trigger close or divert decisions automatically.","Reinforcing loops: holding flow → higher density → slower movement → more holding; act on the leverage point before the loop starts."],
+  videos:[["تحليل «اضطراب الحشد» – هيلبينغ","'Crowd turbulence' analysis – Helbing","Love Parade Duisburg 2010 crowd turbulence Helbing"],["إعادة بناء الأحداث (توثيق)","Reconstruction / documentation","Loveparade 2010 Dokumentation Rampe"],["ما هو سحق الحشود؟","What is a crowd crush?","crowd crush explained crowd dynamics"]],
+  sources:[["Helbing & Mukerji (2012) – Crowd disasters as systemic failures, EPJ Data Science","https://link.springer.com/article/10.1140/epjds7"],["arXiv preprint 1206.5856","https://arxiv.org/abs/1206.5856"],["Zhao et al. (2020) – Assessing crowd management strategies for the Love Parade (simulation)","https://par.nsf.gov/servlets/purl/10197972"],["Wikipedia – Love Parade disaster","https://en.wikipedia.org/wiki/Love_Parade_disaster"]]},
+ PS12:{
+  facts:[["التاريخ","Date","1 فبراير 2012","1 February 2012"],["المكان","Place","استاد بورسعيد، مصر","Port Said Stadium, Egypt"],
+   ["الفعالية","Event","الدوري المصري: المصري × الأهلي (3–1)","Egyptian Premier League: Al-Masry v Al-Ahly (3–1)"],["الحضور","Attendance","نحو 13 ألف من جماهير المصري و1,200 من جماهير الأهلي","About 13,000 Al-Masry and 1,200 Al-Ahly fans"],
+   ["الوفيات","Deaths","74 (72 من مشجعي الأهلي)","74 (72 Al-Ahly fans)"],["الإصابات","Injuries","500+","500+"],["نوع الحادثة","Type","اقتحام وعنف جماهيري مع انحباس داخل المدرج","Pitch invasion and violence with fans trapped in the stand"]],
+  sumAr:"بعد صافرة النهاية اقتحم آلاف من جماهير الفريق المضيف الملعب ومدرج الضيوف، مستخدمين أسلحة بيضاء وحجارة وألعاباً نارية. كانت هناك مؤشرات مسبقة (تهديدات علنية قبل المباراة وقذف ونزول متكرر خلال اللعب)، لكن الخطة لم تُفعَّل، وانحبس كثير من مشجعي الضيوف لأن بوابات المدرج لم تُفتح، فمات بعضهم سحقاً.",
+  sumEn:"After the final whistle, thousands of home fans invaded the pitch and the away stand with knives, stones and fireworks. Warning signs existed (public threats before the match, projectiles and repeated incursions during play), but the plan was not activated, and many away fans were trapped because the stand's gates were not opened, so some died in the crush.",
+  timeline:[["قبل المباراة بيومين","2 days before","مجموعة ألتراس محلية تنشر محتوى يهدد جماهير الضيوف.","A local ultras group posts content threatening away fans."],
+   ["أثناء المباراة","During play","قذف زجاجات وألعاب نارية ونزول جماهير إلى أرض الملعب أكثر من مرة.","Bottles and fireworks thrown; fans enter the pitch more than once."],
+   ["صافرة النهاية","Final whistle","اقتحام جماعي للملعب ومطاردة اللاعبين ثم الهجوم على مدرج الضيوف.","Mass pitch invasion, players chased, then the away stand attacked."],
+   ["الدقائق التالية","Following minutes","بوابات مدرج الضيوف مغلقة؛ انحباس وسحق ووفيات؛ قوات الأمن عاجزة.","Away-stand gates stay shut; people trapped and crushed; security overwhelmed."],
+   ["بعدها","Aftermath","إلغاء الدوري، ومباريات بلا جمهور لسنوات؛ 73 متهماً و47 إدانة.","League cancelled; matches behind closed doors for years; 73 charged, 47 convicted."]],
+  causesAr:["مؤشرات خطر معلنة دون تحديث لتقييم المخاطر أو للخطة.","عدم تفعيل الإجراءات عند أول نزول للملعب.","بوابات مغلقة في مدرج الضيوف = مخارج طوارئ غير متاحة.","فجوة تنسيق بين الأمن والنادي والجهات الأخرى؛ لا مالك واضح لقرار التدخل.","فارق عددي كبير بين الجماهير دون فصل فعّال."],
+  causesEn:["Public risk indicators without updating the risk assessment or plan.","No activation of measures at the first pitch incursion.","Locked away-stand gates = emergency exits unavailable.","Coordination gap between security, club and other agencies; no clear owner of the intervention decision.","Large numerical imbalance between fan groups without effective segregation."],
+  courseAr:["مصفوفة تحديث المخاطر: كل مؤشر جديد (تهديد، قذف) يرفع الاحتمالية فوراً ويغيّر الإجراء.","RACI: قرار «إيقاف المباراة» و«فتح البوابات» له مالك واحد معروف لكل الجهات.","السعة في الطوارئ: المخارج المغلقة تُحسب صفراً؛ حساب الإخلاء بلا مخارج متاحة لا قيمة له."],
+  courseEn:["Risk update matrix: every new indicator (threat, projectiles) raises likelihood at once and changes the action.","RACI: 'stop the match' and 'open the gates' have one owner known to all agencies.","Emergency capacity: locked exits count as zero; an evacuation calculation with unavailable exits is meaningless."],
+  videos:[["وثائقي عن أحداث استاد بورسعيد","Port Said stadium documentary","مذبحة استاد بورسعيد 2012 وثائقي"],["التغطية الإخبارية","News coverage","Port Said stadium disaster 2012"]],
+  sources:[["Al Jazeera – Scores killed in Egypt football violence (2012)","https://www.aljazeera.com/news/2012/2/1/scores-killed-in-egypt-football-violence"],["Al Jazeera – Retrial ordered over Egypt football disaster (2014)","https://www.aljazeera.com/sports/2014/2/6/retrial-ordered-over-egypt-football-disaster"],["Wikipedia – Port Said Stadium riot","https://en.wikipedia.org/wiki/Port_Said_Stadium_riot"]]},
+ SDF22:{
+  facts:[["التاريخ","Date","28 مايو 2022","28 May 2022"],["المكان","Place","ستاد دو فرانس – سان دوني، باريس","Stade de France – Saint-Denis, Paris"],
+   ["الفعالية","Event","نهائي دوري أبطال أوروبا: ليفربول × ريال مدريد","Champions League final: Liverpool v Real Madrid"],["السعة","Capacity","75 ألف","75,000"],
+   ["الوفيات","Deaths","لا وفيات («شبه كارثة»)","None ('near miss')"],["التأخير","Delay","نحو 36 دقيقة لبدء المباراة","About 36 minutes to kick-off"],["نوع الحادثة","Type","اختناقات خطرة عند نقاط التفتيش واستخدام الغاز","Dangerous crushes at checkpoints and use of tear gas"]],
+  sumAr:"إضراب في أحد خطّي القطار حوّل آلاف المشجعين إلى محطة واحدة، ومنها إلى مسار ضيق ينتهي بنقطة فحص أولي استُخدمت أيضاً لفحص التذاكر فانسدّت. تكوّنت اختناقات خطرة، وأطلقت الشرطة الغاز المسيل للدموع ورذاذ الفلفل على جماهير محشورة، بينما أُعلن في الملعب أن التأخير سببه «تأخر وصول الجماهير». المراجعة المستقلة حمّلت يويفا «المسؤولية الأساسية» وقالت إنه من اللافت أن أحداً لم يمت.",
+  sumEn:"A strike on one of two rail lines sent thousands of fans to a single station, then along a narrow route to a pre-screening point that was also used to check tickets and became blocked. Dangerous crushes formed, police used tear gas and pepper spray on packed fans, and the stadium announced the delay was due to 'late arrival of fans'. The independent review found UEFA bore 'primary responsibility' and said it was remarkable no one died.",
+  timeline:[["قبل الحدث","Before","لم يُجرَ تقييم مخاطر خاص بالملعب؛ الخطة مبنية على نهائي كأس فرنسا.","No venue-specific risk assessment; plan based on the French Cup final."],
+   ["يوم الحدث","Match day","إضراب خط RER B يحوّل الجماهير إلى خط RER D ومحطة واحدة.","RER B strike diverts fans to RER D and a single station."],
+   ["قبل البداية بساعات","Hours before","مسار ضيق ونقطة فحص أولي تفحص التذاكر أيضاً → انسداد وتكدّس.","Narrow route; pre-screening also checks tickets → blockage and crowding."],
+   ["قرب البداية","Near KO","تذاكر مزوّرة ودخول غير مشروع يزيدان الضغط؛ الشرطة تطلق الغاز.","Fake tickets and forced entry add pressure; police fire tear gas."],
+   ["البداية","Kick-off","تأخير نحو 36 دقيقة ورسالة رسمية تلوم «تأخر الجماهير».","Delay of ~36 minutes and an official message blaming 'late fans'."],
+   ["فبراير 2023","Feb 2023","المراجعة المستقلة (برانداو رودريغز): يويفا مسؤول أساساً، والجماهير غير ملومة.","Independent review (Brandão Rodrigues): UEFA primarily responsible; fans not to blame."]],
+  causesAr:["لا جهة واحدة تشرف على المسار كاملاً من المحطة إلى المقعد.","غياب تقييم مخاطر خاص بالموقع والحدث.","تغيير مفاجئ في النقل دون إعادة حساب سعة المسار ونقاط التفتيش.","دمج فحص التذاكر مع الفحص الأمني في نقطة ضيقة.","رسالة أولى خاطئة ألقت اللوم على الجماهير، وتطبيق أمني لا يراعي سلامة الحشود."],
+  causesEn:["No single body overseeing the whole route from station to seat.","No site- and event-specific risk assessment.","Sudden transport change without recalculating route and checkpoint capacity.","Ticket checks merged with security screening at a narrow point.","A wrong first message blaming fans, and policing that ignored crowd safety."],
+  courseAr:["السعة الخارجية: معدّل عبور نقاط التفتيش قيد حاكم مثل البوابات؛ أي تغيير في النقل يعيد الحساب.","خطة الاتصال: رسالة أولى دقيقة ومتفق عليها مسبقاً أفضل من رسالة سريعة خاطئة.","الحوكمة: إشراف موحّد (VOC/EOC) يغطي المحيط الخارجي وليس الملعب فقط."],
+  courseEn:["External capacity: checkpoint throughput is a governing constraint like gates; any transport change triggers recalculation.","Communication plan: an accurate, pre-agreed first message beats a fast wrong one.","Governance: unified oversight (VOC/EOC) covering the outer perimeter, not just the stadium."],
+  videos:[["شرح نتائج المراجعة المستقلة","Independent review findings explained","UEFA independent review Stade de France 2022 final report"],["ماذا حدث في نهائي باريس","What happened at the Paris final","Champions League final 2022 Stade de France chaos explained"]],
+  sources:[["UEFA – Champions League Final 2022: independent review report","https://www.uefa.com/news-media/news/027e-174e2ba0479b-1d2e46569fa4-1000--uefa-champions-league-final-2022-independent-review-report"],["Sénat (France) – Rapport sur les événements du Stade de France","https://www.senat.fr/rap/r21-776/r21-77610.html"],["ESPN – UEFA put fans at risk, report finds","https://global.espn.com/football/story/_/id/37636334/uefa-put-liverpool-real-madrid-fans-risk-2022-champions-league-final-report-finds"]]}
+};
 </script>
 <script>"use strict";
 /* ================= UI strings ================= */
@@ -551,6 +671,7 @@ const UI={
  kpiT:["نظام المؤشرات (4 أبعاد)","KPI system (4 dimensions)"],dim:["البُعد","Dimension"],target:["الهدف","Target"],actual:["الفعلي","Actual"],addKpi:["+ مؤشر","+ KPI"],
  dims:[["السلامة","التدفق والسعة","التنسيق","التجربة والشمول"],["Safety","Flow & capacity","Coordination","Experience & inclusion"]],
  glossary:["المصطلحات","Glossary"],compare:["مقارنة VOC / EOC / ICS","VOC / EOC / ICS comparison"],cases:["دروس الكوارث الخمس","Five disaster lessons"],
+ readCase:["اقرأ الحالة كاملة","Read full case"],backRef:["العودة للمرجع","Back to reference"],facts:["الحقائق الأساسية","Key facts"],whatHap:["ماذا حدث","What happened"],timeline:["التسلسل الزمني","Timeline"],causes:["الأسباب","Causes"],courseLink:["الربط بمفاهيم البرنامج","Link to course concepts"],relItems:["بنود القائمة المرتبطة","Related checklist items"],videos:["فيديوهات تعليمية ومرجعية","Educational & reference videos"],ytNote:["الروابط تفتح نتائج بحث يوتيوب محدّثة؛ اختر المصادر الموثوقة (قنوات إخبارية، جهات رسمية، جامعات).","Links open live YouTube search results; prefer trusted channels (news outlets, official bodies, universities)."],sources:["المصادر","Sources"],caseLbl:["دراسة حالة","Case study"],shareCase:["مشاركة رابط الحالة","Share case link"],caseNote:["الملخص مبني على المصادر المذكورة أدناه؛ عند الاستشهاد الرسمي ارجع للتقرير الأصلي.","Summary based on the sources below; for formal citation, refer to the original report."],
  rootC:["السبب الجذري","Root cause"],sig:["المؤشر المُغفَل","Missed early signal"],toolC:["الأداة لمنع التكرار","Prevention tool"],
  pattern:["النمط المتكرر: فراغ في ملكية القرار + تصميم يسمح بتجاوز السعة + مؤشر لا يصل إلى صاحب القرار.","Recurring pattern: a gap in decision ownership + a design that allows overcapacity + a signal that never reaches the decision owner."],
  golden:["القاعدة الذهبية: عند إعلان الحادث ينتقل القرار الميداني إلى نظام قيادة الحوادث دون ازدواجية في السلطة.","Golden rule: once an incident is declared, field command passes to the Incident Command System without dual authority."],
@@ -612,12 +733,12 @@ function shell(){const h=document.documentElement;h.lang=L?"en":"ar";h.dir=L?"lt
  nav();$("#foot").innerHTML=`${esc(t("source"))}<br>${esc(t("credit"))} <a href="https://alioh.com" target="_blank" rel="noopener">alioh.com</a>`;render()}
 function nav(){const s=stats(ev());
  $("#steps").innerHTML=NAV().map(([k,n,ic],i)=>{const per=s.per[k];const full=per&&per[0]===per[1];
-  return (k==="day"||k==="dash"?"<hr>":"")+`<li><button class="${k===tab?"on":""}" data-tab="${k}"><span class="num ${full?"full":""}">${full?"✓":ic}</span><span class="lbl">${esc(n)}${per?`<br><span class="pc">${per[0]}/${per[1]}</span>`:""}</span></button></li>`}).join("");
+  return (k==="day"||k==="dash"?"<hr>":"")+`<li><button class="${k===tab||(k==="ref"&&tab.startsWith("case:"))?"on":""}" data-tab="${k}"><span class="num ${full?"full":""}">${full?"✓":ic}</span><span class="lbl">${esc(n)}${per?`<br><span class="pc">${per[0]}/${per[1]}</span>`:""}</span></button></li>`}).join("");
  $("#chips").innerHTML=NAV().map(([k,n,ic])=>`<button class="${k===tab?"on":""}" data-tab="${k}">${/\d/.test(ic)?ic+". ":""}${esc(n)}</button>`).join("");
  const on=$("#chips .on");if(on)on.scrollIntoView({inline:"center",block:"nearest"})}
 function shareBtn(kind,label){return `<button class="btn share noprint" data-share="${kind}">⤴ ${label||t("share")}</button>`}
 function render(){const m=$("#main");const e=ev();
- if(tab==="events")m.innerHTML=eventsPage();else if(tab==="dash")m.innerHTML=dash(e);else if(tab==="profile")m.innerHTML=profile(e);else if(tab==="day")m.innerHTML=dayMode(e);else if(tab==="ref")m.innerHTML=reference();
+ if(tab==="events")m.innerHTML=eventsPage();else if(tab==="dash")m.innerHTML=dash(e);else if(tab==="profile")m.innerHTML=profile(e);else if(tab==="day")m.innerHTML=dayMode(e);else if(tab==="ref")m.innerHTML=reference();else if(tab.startsWith("case:"))m.innerHTML=casePage(tab.slice(5));
  else{const ph=PHASES.find(p=>p.id===tab);m.innerHTML=phase(e,ph);ph.tools.forEach(tl=>{const host=document.getElementById("tool-"+tl);if(host)host.innerHTML=TOOLS[tl](e)})}
  if(tab==="p3")drawChain(e)}
 
@@ -660,7 +781,7 @@ function itemRow(e,it){const s=e.items[it[0]]||{};const done=s.done&&(s.owner||"
  <div><div class="txt">${esc(L?it[2]:it[1])} ${it[3]?`<span class="pill crit">${t("crit")}</span>`:""} ${it[4]?`<span class="pill oos">${t("oos")}</span>`:""}</div>
  ${s.done&&!done?`<div class="small" style="color:var(--red)">${t("needOwner")}</div>`:""}
  <div class="meta"><input placeholder="${t("owner")}" aria-label="${t("owner")}" data-item="${it[0]}" data-k="owner" value="${esc(s.owner)}"><input type="date" aria-label="${t("due")}" data-item="${it[0]}" data-k="due" value="${esc(s.due)}"><input placeholder="${t("note")}" aria-label="${t("note")}" data-item="${it[0]}" data-k="note" value="${esc(s.note)}"></div>
- ${les?`<details class="why"><summary>ℹ ${esc(L?les.en:les.ar)}</summary><div class="lesson">${esc(L?les.lessonEn:les.lessonAr)}</div></details>`:""}</div></div>`}
+ ${les?`<button class="lbadge noprint" data-case="${it[5]}" title="${t("readCase")}">📌 ${esc(L?les.en:les.ar)}</button>`:""}</div></div>`}
 
 /* ================= tools ================= */
 const TOOLS={};
@@ -774,10 +895,28 @@ function tick(){const el=document.getElementById("timer");if(!el||!draft)return;
 function reference(){return `<section class="card"><h2>${t("ref")}</h2><input id="gSearch" placeholder="${t("search")}" style="max-width:340px;margin:8px 0"><h3>${t("glossary")}</h3>
  <div>${GLOSSARY.map(g=>`<div class="gl" style="padding:10px 0;border-top:1px solid var(--line)"><b>${esc(g[0])}</b><div class="muted">${esc(g[1+L])}</div></div>`).join("")}</div></section>
  <section class="card"><h3 style="margin-top:0">${t("compare")}</h3><div class="scroll"><table><tr><th></th><th>VOC</th><th>EOC</th><th>ICS</th></tr>${COMPARE.map(r=>`<tr><th>${esc(r[L])}</th><td>${esc(r[2+L])}</td><td>${esc(r[4+L])}</td><td>${esc(r[6+L])}</td></tr>`).join("")}</table></div></section>
- <section class="card"><h3 style="margin-top:0">${t("cases")}</h3><div class="cases">${Object.values(LESSONS).map(c=>`<article class="case"><h4>${esc(L?c.en:c.ar)}</h4>
+ <section class="card"><h3 style="margin-top:0">${t("cases")}</h3><div class="cases">${Object.entries(LESSONS).map(([k,c])=>`<article class="case" id="case-${k}"><h4>${esc(L?c.en:c.ar)}</h4>
  <dl><dt>${t("rootC")}</dt><dd>${esc(L?c.rootEn:c.rootAr)}</dd><dt>${t("sig")}</dt><dd>${esc(L?c.sigEn:c.sigAr)}</dd><dt>${t("toolC")}</dt><dd>${esc(L?c.toolEn:c.toolAr)}</dd></dl>
- <p>${esc(L?c.lessonEn:c.lessonAr)}</p></article>`).join("")}</div>
+ <p>${esc(L?c.lessonEn:c.lessonAr)}</p><button class="btn pri sm" data-case="${k}">${t("readCase")} ${L?"→":"←"}</button></article>`).join("")}</div>
  <div class="banner lvl-orange" style="margin-top:12px">${t("pattern")}</div></section>${nextPrev()}`}
+
+function casePage(k){const c=CASES[k],le=LESSONS[k];if(!c)return reference();const A=(ar,en)=>esc(L?en:ar);
+ const rel=[];PHASES.forEach((p,i)=>p.groups.forEach(g=>g.items.forEach(it=>{if(it[5]===k)rel.push([p,i,it])})));
+ return `<section class="card casep"><div class="card-h"><div><div class="eyebrow">${t("caseLbl")}</div><h2>${esc(L?le.en:le.ar)}</h2></div>
+ <div class="row noprint"><button class="btn" data-tab="ref">${L?"←":"→"} ${t("backRef")}</button><button class="btn" data-copylink="${k}">🔗 ${t("shareCase")}</button></div></div>
+ <div class="banner lvl-orange"><b>${A(le.lessonAr,le.lessonEn)}</b></div>
+ <h3>${t("facts")}</h3><dl class="facts">${c.facts.map(f=>`<div><dt>${A(f[0],f[1])}</dt><dd>${A(f[2],f[3])}</dd></div>`).join("")}</dl>
+ <h3>${t("whatHap")}</h3><p class="lead">${A(c.sumAr,c.sumEn)}</p>
+ <h3>${t("timeline")}</h3><ol class="tl">${c.timeline.map(x=>`<li><b><bdi>${esc(x[0])}</bdi></b><span>${A(x[1],x[2])}</span></li>`).join("")}</ol>
+ <div class="grid2"><div><h3>${t("causes")}</h3><ul class="clist">${(L?c.causesEn:c.causesAr).map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>
+ <div><h3>${t("courseLink")}</h3><ul class="clist ok">${(L?c.courseEn:c.courseAr).map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div></div>
+ <dl class="facts" style="margin-top:6px"><div><dt>${t("rootC")}</dt><dd>${A(le.rootAr,le.rootEn)}</dd></div><div><dt>${t("sig")}</dt><dd>${A(le.sigAr,le.sigEn)}</dd></div><div><dt>${t("toolC")}</dt><dd>${A(le.toolAr,le.toolEn)}</dd></div></dl>
+ ${rel.length?`<h3>${t("relItems")} (${rel.length})</h3><ul class="rel">${rel.map(([p,i,it])=>`<li><a href="#" data-tab="${p.id}" data-jump="${it[0]}"><span class="pill oos">${i+1}. ${esc(tx(p))}</span> ${esc(L?it[2]:it[1])}</a></li>`).join("")}</ul>`:""}
+ <h3>${t("videos")}</h3><div class="vids">${c.videos.map(v=>`<a class="vid" href="${YT(v[2])}" target="_blank" rel="noopener"><span class="play">▶</span><span><b>${A(v[0],v[1])}</b><small>YouTube · ${esc(v[2])}</small></span></a>`).join("")}</div>
+ <p class="small muted">${t("ytNote")}</p>
+ <h3>${t("sources")}</h3><ol class="srcs">${c.sources.map(x=>`<li><a href="${x[1]}" target="_blank" rel="noopener"><bdi dir="ltr">${esc(x[0])}</bdi></a></li>`).join("")}</ol>
+ <p class="small muted">${t("caseNote")}</p></section>
+ <div class="nextprev noprint">${(()=>{const ks=Object.keys(CASES),j=ks.indexOf(k),p=ks[j-1],n=ks[j+1];return (p?`<button class="btn" data-case="${p}">${L?"←":"→"} ${esc(L?LESSONS[p].en:LESSONS[p].ar)}</button>`:"<span></span>")+(n?`<button class="btn pri" data-case="${n}">${esc(L?LESSONS[n].en:LESSONS[n].ar)} ${L?"→":"←"}</button>`:"")})()}</div>`}
 
 /* ================= share: report specs ================= */
 function specHeader(e,title){return{title,event:e.profile.name,meta:[e.profile.venue,e.profile.date&&e.profile.date.replace("T"," ")].filter(Boolean).join(" · ")}}
@@ -927,6 +1066,8 @@ async function doShare(kind){const s=shareState;if(!s)return;
 
 /* ================= events ================= */
 document.addEventListener("click",ev_=>{
+ const cs=ev_.target.closest("[data-case]");if(cs){ev_.preventDefault();tab="case:"+cs.dataset.case;nav();render();window.scrollTo(0,0);return}
+ const cl=ev_.target.closest("[data-copylink]");if(cl){const u=baseURL()+(L?"?lang=en":"")+"#case="+cl.dataset.copylink;if(navigator.share)navigator.share({title:document.title,url:u}).catch(()=>{});else navigator.clipboard.writeText(u).then(()=>toast("✓ "+u));return}
  const sh=ev_.target.closest("[data-share]");if(sh){openShare(sh.dataset.share);return}
  const sx=ev_.target.closest("[data-sh]");if(sx){doShare(sx.dataset.sh);return}
  if(ev_.target.closest("[data-close]")||ev_.target.id==="modal"){$("#modal").classList.add("hide");$("#modal").innerHTML="";shareState=null;return}
@@ -1070,7 +1211,8 @@ function incomingBox(e){const s=stats(e);const exists=!!store.events[e.id];
  ${exists?`<button class="btn" id="inRep">${t("replace")}</button>`:""}<button class="btn pri" id="inNew">${t("addNew")}</button></div>`);
  $("#inNew").onclick=()=>{addEvent(e,false);closeModal();tab="dash";shell();toast(t("imported"))};
  if(exists)$("#inRep").onclick=()=>{const keep=e.id;store.events[keep]=normalize(e);store.current=keep;save();closeModal();tab="dash";shell();toast(t("imported"))}}
-async function checkHash(){const m=location.hash.match(/^#share=(.+)$/);if(!m)return;history.replaceState(null,"",location.pathname+location.search);
+async function checkHash(){const cm=location.hash.match(/^#case=(\w+)$/);if(cm&&CASES[cm[1]]){tab="case:"+cm[1];nav();render();return}
+ const m=location.hash.match(/^#share=(.+)$/);if(!m)return;history.replaceState(null,"",location.pathname+location.search);
  try{const e=await unpack(m[1]);if(!validEvent(e))throw 0;incomingBox(e)}catch(x){toast(t("badLink"))}}
 function importFiles(files){let n=0;const jobs=[...files].map(f=>f.text().then(txt=>{const d=JSON.parse(txt);
   if(d&&d.cmec&&d.type==="backup"&&Array.isArray(d.events)){d.events.filter(validEvent).forEach(ev=>{addEvent(ev,true);n++})}
