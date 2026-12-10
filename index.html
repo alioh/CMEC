@@ -34,12 +34,14 @@
  --bg:#f3f5f8;--surface:#ffffff;--surface2:#f8fafc;--ink:#0f172a;--ink2:#334155;--muted:#64748b;--line:#e2e8f0;
  --primary:#0f3d63;--primary2:#1d5f95;--primary-soft:#e8f0f8;--onprimary:#ffffff;
  --ok:#0f8a5f;--ok-bg:#e6f6ef;--red:#c2312b;--red-bg:#fdeceb;--orange:#c2620a;--orange-bg:#fff1e3;--yellow:#a37a00;--yellow-bg:#fff8db;--green:#1f7a3a;--green-bg:#e9f6ec;
+ --ph1:#1d5f95;--ph2:#0e7c7e;--ph3:#c2620a;--ph4:#6d3fc9;--ph5:#c2312b;--ph6:#1f7a3a;--accent:#0e7c7e;--accent-soft:#e3f4f3;--gold:#b7791f;--gold-soft:#fdf3e1;--crit-bg:#c2312b;--crit-ink:#fff;
  --radius:14px;--shadow:0 1px 2px rgba(15,23,42,.05),0 2px 8px rgba(15,23,42,.04);
  --font:"IBM Plex Sans Arabic",system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif}
 [data-theme=dark]{
  --bg:#0b1220;--surface:#111a2b;--surface2:#0f1726;--ink:#e6edf7;--ink2:#c3cfdf;--muted:#8a9ab0;--line:#223047;
  --primary:#7fb4e6;--primary2:#9cc6ee;--primary-soft:#16263d;--onprimary:#0b1220;
  --ok:#3fcf95;--ok-bg:#113026;--red:#ff7b72;--red-bg:#3a1717;--orange:#ffa657;--orange-bg:#3a2611;--yellow:#e3c14d;--yellow-bg:#332c10;--green:#56d364;--green-bg:#12301b;
+ --ph1:#7fb4e6;--ph2:#4fd1c5;--ph3:#ffa657;--ph4:#b794f6;--ph5:#ff7b72;--ph6:#56d364;--accent:#4fd1c5;--accent-soft:#12302f;--gold:#f0b95a;--gold-soft:#33270f;--crit-bg:#d9413a;--crit-ink:#fff;
  --shadow:none}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -59,8 +61,8 @@ a.brand{text-decoration:none;color:var(--ink)}a.brand:hover b{color:var(--primar
 .brand b{display:block;font-size:15px;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .brand small{display:block;color:var(--muted);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .tb-actions{display:flex;gap:6px;align-items:center}
-.tb-actions select{max-width:200px}
-.iconbtn{border:1px solid var(--line);background:var(--surface);border-radius:10px;height:38px;min-width:38px;padding:0 10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px;white-space:nowrap}
+.tb-actions select{width:200px;min-width:0;flex:none;height:38px;border:1px solid var(--line);border-radius:10px;background:var(--surface);padding:0 8px}
+.iconbtn{flex:none;border:1px solid var(--line);background:var(--surface);border-radius:10px;height:38px;min-width:38px;padding:0 10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px;white-space:nowrap}
 .iconbtn:hover{background:var(--surface2)}
 /* ---------- layout ---------- */
 .layout{max-width:1280px;margin:0 auto;display:grid;grid-template-columns:270px 1fr;gap:20px;padding:18px 16px}
@@ -111,7 +113,15 @@ textarea{min-height:70px;resize:vertical}
 .bar{height:8px;background:var(--line);border-radius:6px;overflow:hidden}.bar>i{display:block;height:100%;background:var(--primary2);border-radius:6px}
 .bar.okb>i{background:var(--ok)}.bar.redb>i{background:var(--red)}
 .pill{display:inline-flex;align-items:center;padding:1px 9px;border-radius:20px;font-size:12px;font-weight:600;line-height:1.7;white-space:nowrap}
-.crit{background:var(--red-bg);color:var(--red)}.oos{background:var(--primary-soft);color:var(--primary2)}
+.pill.crit{background:var(--crit-bg);color:var(--crit-ink);font-weight:700;box-shadow:0 1px 2px rgba(194,49,43,.25)}.oos{background:var(--gold-soft);color:var(--gold)}
+.item.critItem{border-inline-start:4px solid var(--crit-bg);padding-inline-start:10px;background:linear-gradient(to left,var(--red-bg),transparent 40%)}[dir=ltr] .item.critItem{background:linear-gradient(to right,var(--red-bg),transparent 40%)}
+.phcard{border-top:4px solid var(--ph,var(--primary2))}.phcard h2{color:var(--ph,var(--ink))}
+.phrow .bar>i{background:var(--ph,var(--primary2))}.phrow a{color:var(--ph)}.phrow .bar.okb>i{background:var(--ok)}
+.steps li button[style] .num{border-color:var(--ph);color:var(--ph)}.steps li button[style].on{background:color-mix(in srgb,var(--ph) 12%,transparent);color:var(--ph)}
+.chips button[style].on{background:var(--ph);border-color:var(--ph)}
+.eyebrow{color:var(--accent)!important}
+.gsec h4{color:var(--accent)!important}.gwhat b{color:var(--ph,var(--primary2))!important}.gwhy b{color:var(--gold)!important}
+.case h4{color:var(--gold)!important}
 .lvl-red{background:var(--red-bg);color:var(--red)}.lvl-orange{background:var(--orange-bg);color:var(--orange)}.lvl-yellow{background:var(--yellow-bg);color:var(--yellow)}.lvl-green{background:var(--green-bg);color:var(--green)}
 .banner{padding:12px 14px;border-radius:12px;font-size:14px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 .kpi{display:flex;flex-direction:column;gap:4px;padding:14px;border-radius:12px;background:var(--surface2);border:1px solid var(--line);min-width:0}
@@ -234,7 +244,7 @@ svg text{font-family:var(--font)}
  .topbar .in{padding:8px 10px;flex-wrap:wrap}
  .brand small{display:none}
  .tb-actions{width:100%}
- .tb-actions select{flex:1;max-width:none}
+ .tb-actions select{flex:1;width:auto;max-width:none}
  .chips{top:102px}
  .card{padding:14px;border-radius:12px}
  .meta{grid-template-columns:1fr 1fr}.meta input:last-child{grid-column:1/-1}
@@ -979,8 +989,8 @@ function refMenu(){return `<ul class="submenu"><li><button data-refsec="glossary
 function nav(){const s=stats(ev());
  $("#steps").innerHTML=NAV().map(([k,n,ic],i)=>{const per=s.per[k];const full=per&&per[0]===per[1];
   const isRef=k==="ref",isG=k==="guide",on=k===tab||(isRef&&tab.startsWith("case:"));
-  return (k==="day"||k==="dash"?"<hr>":"")+`<li><button class="${on?"on":""}" ${isRef?`data-reftoggle="1" aria-expanded="${refOpen}"`:isG?`data-gtoggle="1" aria-expanded="${guideOpen}"`:`data-tab="${k}"`}><span class="num ${full?"full":""}">${full?"✓":ic}</span><span class="lbl">${esc(n)}${per?`<br><span class="pc">${per[0]}/${per[1]}</span>`:""}</span>${isRef||isG?`<span class="caret ${(isRef?refOpen:guideOpen)?"open":""}">▾</span>`:""}</button>${isRef&&refOpen?refMenu():""}${isG&&guideOpen?guideMenu():""}</li>`}).join("");
- const inRef=tab==="ref"||tab.startsWith("case:");$("#chips").innerHTML=NAV().map(([k,n,ic])=>`<button class="${k===tab||(k==="ref"&&inRef)?"on":""}" data-tab="${k}">${/\d/.test(ic)?ic+". ":""}${esc(n)}</button>`).join("")+(tab==="guide"?PHASES.map((p,i)=>`<button class="sub" data-guide="${p.id}-0">${i+1}. ${esc(tx(p))}</button>`).join(""):"")+(inRef?Object.keys(LESSONS).map(k=>`<button class="sub ${tab==="case:"+k?"on":""}" data-case="${k}">📌 ${esc(L?LESSONS[k].en:LESSONS[k].ar)}</button>`).join(""):"");
+  return (k==="day"||k==="dash"?"<hr>":"")+`<li><button class="${on?"on":""}" ${/^p\d$/.test(k)?`style="--ph:var(--ph${k.slice(1)})"`:""} ${isRef?`data-reftoggle="1" aria-expanded="${refOpen}"`:isG?`data-gtoggle="1" aria-expanded="${guideOpen}"`:`data-tab="${k}"`}><span class="num ${full?"full":""}">${full?"✓":ic}</span><span class="lbl">${esc(n)}${per?`<br><span class="pc">${per[0]}/${per[1]}</span>`:""}</span>${isRef||isG?`<span class="caret ${(isRef?refOpen:guideOpen)?"open":""}">▾</span>`:""}</button>${isRef&&refOpen?refMenu():""}${isG&&guideOpen?guideMenu():""}</li>`}).join("");
+ const inRef=tab==="ref"||tab.startsWith("case:");$("#chips").innerHTML=NAV().map(([k,n,ic])=>`<button class="${k===tab||(k==="ref"&&inRef)?"on":""}" ${/^p\d$/.test(k)?`style="--ph:var(--ph${k.slice(1)})"`:""} data-tab="${k}">${/\d/.test(ic)?ic+". ":""}${esc(n)}</button>`).join("")+(tab==="guide"?PHASES.map((p,i)=>`<button class="sub" data-guide="${p.id}-0">${i+1}. ${esc(tx(p))}</button>`).join(""):"")+(inRef?Object.keys(LESSONS).map(k=>`<button class="sub ${tab==="case:"+k?"on":""}" data-case="${k}">📌 ${esc(L?LESSONS[k].en:LESSONS[k].ar)}</button>`).join(""):"");
  const on=$("#chips .on");if(on)on.scrollIntoView({inline:"center",block:"nearest"})}
 function shareBtn(kind,label){return `<button class="btn share noprint" data-share="${kind}">⤴ ${label||t("share")}</button>`}
 function render(){const m=$("#main");const e=ev();
@@ -999,7 +1009,7 @@ function dash(e){const s=stats(e);const pct=s.tot?Math.round(s.done*100/s.tot):0
  <div class="kpi hero"><span class="k">${t("approved")}</span><b>${fmt(c.approved)}</b><span class="small">${c.gov?t("governing")+": "+t(c.gov):""}</span></div></div>
  <p class="small muted" style="margin:10px 0 0">${t("needOwner")}</p></section>
  <section class="card"><h3 style="margin-top:0">${t("dash")}</h3>${PHASES.map((p,i)=>{const[a,b]=s.per[p.id];const pc=b?Math.round(a*100/b):0;
- return `<div style="margin:12px 0"><div class="row" style="justify-content:space-between"><a href="#" data-tab="${p.id}">${i+1}. ${esc(tx(p))}</a><span class="small muted"><bdi dir="ltr">${a}/${b} · ${pc}%</bdi></span></div><div class="bar ${pc===100?"okb":""}"><i style="width:${pc}%"></i></div></div>`}).join("")}</section>
+ return `<div class="phrow" style="margin:12px 0;--ph:var(--ph${i+1})"><div class="row" style="justify-content:space-between"><a href="#" data-tab="${p.id}">${i+1}. ${esc(tx(p))}</a><span class="small muted"><bdi dir="ltr">${a}/${b} · ${pc}%</bdi></span></div><div class="bar ${pc===100?"okb":""}"><i style="width:${pc}%"></i></div></div>`}).join("")}</section>
  ${s.open.length?`<section class="card"><h3 style="margin-top:0">${t("openCrit")} (${s.open.length})</h3><ul style="margin:0;padding-inline-start:20px">${s.open.map(([pid,it])=>`<li style="margin:6px 0"><a href="#" data-tab="${pid}" data-jump="${it[0]}">${esc(L?it[2]:it[1])}</a></li>`).join("")}</ul></section>`:""}
  <section class="card noprint"><h3 style="margin-top:0">${t("tools")}</h3><div class="row"><button class="btn" data-act="print">${t("print")}</button><button class="btn" data-act="export">${t("exp")}</button>
  <button class="btn" data-tab="events">▤ ${t("events")}</button><button class="btn" data-act="csv">${t("csv")}</button>
@@ -1016,7 +1026,7 @@ function nextPrev(){const ks=NAV().map(x=>x[0]);const i=ks.indexOf(tab);const p=
 
 /* ================= phase ================= */
 function phase(e,ph){const s=stats(e);const[a,b]=s.per[ph.id];const idx=PHASES.indexOf(ph)+1;
- return `<section class="card"><div class="card-h"><div><div class="eyebrow">${t("when")}: ${esc(L?ph.whenEn:ph.whenAr)}</div><h2>${idx}. ${esc(tx(ph))}</h2></div>${shareBtn("phase:"+ph.id,t("phaseSum"))}</div>
+ return `<section class="card phcard" style="--ph:var(--ph${PHASES.indexOf(ph)+1})"><div class="card-h"><div><div class="eyebrow">${t("when")}: ${esc(L?ph.whenEn:ph.whenAr)}</div><h2>${idx}. ${esc(tx(ph))}</h2></div>${shareBtn("phase:"+ph.id,t("phaseSum"))}</div>
  <p style="margin:0 0 10px"><b>${t("goal")}:</b> ${esc(L?ph.goalEn:ph.goalAr)}</p>
  <div class="row" style="justify-content:space-between"><span class="small muted">${a}/${b}</span></div><div class="bar ${a===b?"okb":""}"><i style="width:${b?a*100/b:0}%"></i></div>
  ${ph.groups.map(g=>{const n=g.items.filter(it=>{const x=e.items[it[0]]||{};return x.done&&(x.owner||"").trim()}).length;
@@ -1024,8 +1034,8 @@ function phase(e,ph){const s=stats(e);const[a,b]=s.per[ph.id];const idx=PHASES.i
  ${ph.tools.map(tl=>`<div class="tool" id="tool-${tl}"></div>`).join("")}</section>${nextPrev()}`}
 const ITEM_G={};PHASES.forEach(p=>p.groups.forEach((g,gi)=>g.items.forEach(it=>ITEM_G[it[0]]=p.id+"-"+gi)));
 function itemRow(e,it){const s=e.items[it[0]]||{};const done=s.done&&(s.owner||"").trim();const les=it[5]&&LESSONS[it[5]];
- return `<div class="item ${done?"done":""}" id="it-${it[0]}"><input type="checkbox" aria-label="done" data-item="${it[0]}" data-k="done" ${s.done?"checked":""}>
- <div><div class="txt">${esc(L?it[2]:it[1])} ${it[3]?`<span class="pill crit">${t("crit")}</span>`:""} ${it[4]?`<span class="pill oos">${t("oos")}</span>`:""}</div>
+ return `<div class="item ${done?"done":""} ${it[3]&&!done?"critItem":""}" id="it-${it[0]}"><input type="checkbox" aria-label="done" data-item="${it[0]}" data-k="done" ${s.done?"checked":""}>
+ <div><div class="txt">${esc(L?it[2]:it[1])} ${it[3]?`<span class="pill crit">⚠ ${t("crit")}</span>`:""} ${it[4]?`<span class="pill oos">${t("oos")}</span>`:""}</div>
  ${s.done&&!done?`<div class="small" style="color:var(--red)">${t("needOwner")}</div>`:""}
  <div class="meta"><input placeholder="${t("owner")}" aria-label="${t("owner")}" data-item="${it[0]}" data-k="owner" value="${esc(s.owner)}"><input type="date" aria-label="${t("due")}" data-item="${it[0]}" data-k="due" value="${esc(s.due)}"><input placeholder="${t("note")}" aria-label="${t("note")}" data-item="${it[0]}" data-k="note" value="${esc(s.note)}"></div>
  <div class="itlinks noprint"><button class="lbadge gbadge" data-guide="${ITEM_G[it[0]]}">؟ ${t("explain")}</button>${les?`<button class="lbadge " data-case="${it[5]}" title="${t("readCase")}">📌 ${esc(L?les.en:les.ar)}</button>`:""}</div></div></div>`}
@@ -1168,12 +1178,12 @@ function casePage(k){const c=CASES[k],le=LESSONS[k];if(!c)return reference();con
 function guidePage(){const G=k=>GUIDE[k]&&GUIDE[k][L?"en":"ar"];
  return `<section class="card"><h2 style="margin-top:0">${t("guide")}</h2>${(L?GUIDE_INTRO.en:GUIDE_INTRO.ar).map(p=>`<p>${esc(p)}</p>`).join("")}
  <h3>${t("gToc")}</h3><ol class="gtoc">${PHASES.map((p,i)=>`<li><a href="#" data-guide="${p.id}-0">${i+1}. ${esc(tx(p))}</a><span>${p.groups.map((g,gi)=>`<a href="#" data-guide="${p.id}-${gi}">${esc(tx(g))}</a>`).join(" · ")}</span></li>`).join("")}</ol></section>
- ${PHASES.map((p,i)=>`<section class="card"><div class="card-h"><div><div class="eyebrow">${t("when")}: ${esc(L?p.whenEn:p.whenAr)}</div><h2 id="gp-${p.id}">${i+1}. ${esc(tx(p))}</h2></div><button class="btn navb" data-tab="${p.id}">${t("gOpen")} ${L?"→":"←"}</button></div>
+ ${PHASES.map((p,i)=>`<section class="card phcard" style="--ph:var(--ph${i+1})"><div class="card-h"><div><div class="eyebrow">${t("when")}: ${esc(L?p.whenEn:p.whenAr)}</div><h2 id="gp-${p.id}">${i+1}. ${esc(tx(p))}</h2></div><button class="btn navb" data-tab="${p.id}">${t("gOpen")} ${L?"→":"←"}</button></div>
  <p class="muted" style="margin-top:0"><b>${t("goal")}:</b> ${esc(L?p.goalEn:p.goalAr)}</p>
  ${p.groups.map((g,gi)=>{const k=p.id+"-"+gi,d=G(k);if(!d)return"";return `<article class="gsec" id="g-${k}"><h3>${esc(tx(g))}</h3>
   <div class="gwhat"><b>${t("gWhat")}</b> ${esc(d.what)}</div><div class="gwhy"><b>${t("gWhy")}</b> ${esc(d.why)}</div>
   <div class="grid2"><div><h4>${t("gHow")}</h4><ul class="clist ok">${d.how.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div><div><h4>${t("gMist")}</h4><ul class="clist">${d.mistakes.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div></div>
-  <details class="why"><summary>${t("gItems")} (${g.items.length})</summary><ul class="rel">${g.items.map(it=>`<li><a href="#" data-tab="${p.id}" data-jump="${it[0]}">${it[3]?`<span class="pill crit">${t("crit")}</span> `:""}${esc(L?it[2]:it[1])}</a></li>`).join("")}</ul></details></article>`}).join("")}</section>`).join("")}${nextPrev()}`}
+  <details class="why"><summary>${t("gItems")} (${g.items.length})</summary><ul class="rel">${g.items.map(it=>`<li><a href="#" data-tab="${p.id}" data-jump="${it[0]}">${it[3]?`<span class="pill crit">⚠ ${t("crit")}</span> `:""}${esc(L?it[2]:it[1])}</a></li>`).join("")}</ul></details></article>`}).join("")}</section>`).join("")}${nextPrev()}`}
 
 /* ================= share: report specs ================= */
 function specHeader(e,title){return{title,event:e.profile.name,meta:[e.profile.venue,e.profile.date&&e.profile.date.replace("T"," ")].filter(Boolean).join(" · ")}}
