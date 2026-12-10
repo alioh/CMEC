@@ -34,14 +34,14 @@
  --bg:#f3f5f8;--surface:#ffffff;--surface2:#f8fafc;--ink:#0f172a;--ink2:#334155;--muted:#64748b;--line:#e2e8f0;
  --primary:#0f3d63;--primary2:#1d5f95;--primary-soft:#e8f0f8;--onprimary:#ffffff;
  --ok:#0f8a5f;--ok-bg:#e6f6ef;--red:#c2312b;--red-bg:#fdeceb;--orange:#c2620a;--orange-bg:#fff1e3;--yellow:#a37a00;--yellow-bg:#fff8db;--green:#1f7a3a;--green-bg:#e9f6ec;
- --ph1:#1d5f95;--ph2:#0e7c7e;--ph3:#c2620a;--ph4:#6d3fc9;--ph5:#c2312b;--ph6:#1f7a3a;--accent:#0e7c7e;--accent-soft:#e3f4f3;--gold:#b7791f;--gold-soft:#fdf3e1;--crit-bg:#c2312b;--crit-ink:#fff;
+ --ph1:#1d5f95;--ph2:#0e7c7e;--ph3:#c2620a;--ph4:#6d3fc9;--ph5:#c2312b;--ph6:#1f7a3a;--ph7:#b5236b;--accent:#0e7c7e;--accent-soft:#e3f4f3;--gold:#b7791f;--gold-soft:#fdf3e1;--crit-bg:#c2312b;--crit-ink:#fff;
  --radius:14px;--shadow:0 1px 2px rgba(15,23,42,.05),0 2px 8px rgba(15,23,42,.04);
  --font:"IBM Plex Sans Arabic",system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif}
 [data-theme=dark]{
  --bg:#0b1220;--surface:#111a2b;--surface2:#0f1726;--ink:#e6edf7;--ink2:#c3cfdf;--muted:#8a9ab0;--line:#223047;
  --primary:#7fb4e6;--primary2:#9cc6ee;--primary-soft:#16263d;--onprimary:#0b1220;
  --ok:#3fcf95;--ok-bg:#113026;--red:#ff7b72;--red-bg:#3a1717;--orange:#ffa657;--orange-bg:#3a2611;--yellow:#e3c14d;--yellow-bg:#332c10;--green:#56d364;--green-bg:#12301b;
- --ph1:#7fb4e6;--ph2:#4fd1c5;--ph3:#ffa657;--ph4:#b794f6;--ph5:#ff7b72;--ph6:#56d364;--accent:#4fd1c5;--accent-soft:#12302f;--gold:#f0b95a;--gold-soft:#33270f;--crit-bg:#d9413a;--crit-ink:#fff;
+ --ph1:#7fb4e6;--ph2:#4fd1c5;--ph3:#ffa657;--ph4:#b794f6;--ph5:#ff7b72;--ph6:#56d364;--ph7:#f778ba;--accent:#4fd1c5;--accent-soft:#12302f;--gold:#f0b95a;--gold-soft:#33270f;--crit-bg:#d9413a;--crit-ink:#fff;
  --shadow:none}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -1021,11 +1021,11 @@ function nav(){const s=stats(ev());
  const item=(k,n,ic,sub)=>{const per=s.per[k];const full=per&&per[0]===per[1];const isRef=k==="ref",isG=k==="guide",isD=k==="dash";
   const on=k===tab||(isRef&&tab.startsWith("case:"))||(isD&&inCL&&!clOpen);const open=isRef?refOpen:isG?guideOpen:clOpen;
   const act=isRef?`data-reftoggle="1" aria-expanded="${refOpen}"`:isG?`data-gtoggle="1" aria-expanded="${guideOpen}"`:isD?`data-cltoggle="1" aria-expanded="${clOpen}"`:`data-tab="${k}"`;
-  return `<li><button class="${on?"on":""}" ${/^p\d$/.test(k)?`style="--ph:var(--ph${k.slice(1)})"`:""} ${act}><span class="num ${full?"full":""}">${full?"✓":ic}</span><span class="lbl">${esc(n)}${per?`<br><span class="pc">${per[0]}/${per[1]}</span>`:""}</span>${isRef||isG||isD?`<span class="caret ${open?"open":""}">▾</span>`:""}</button>${sub||""}</li>`};
+  return `<li><button class="${on?"on":""}" ${/^p\d$/.test(k)?`style="--ph:var(--ph${k.slice(1)})"`:k==="day"?`style="--ph:var(--ph7)"`:""} ${act}><span class="num ${full?"full":""}">${full?"✓":ic}</span><span class="lbl">${esc(n)}${per?`<br><span class="pc">${per[0]}/${per[1]}</span>`:""}</span>${isRef||isG||isD?`<span class="caret ${open?"open":""}">▾</span>`:""}</button>${sub||""}</li>`};
  const nv=NAV(),get=k=>nv.find(x=>x[0]===k);
  const clSub=clOpen?`<ul class="submenu clsub"><li><button data-tab="dash" class="${tab==="dash"?"on":""}">◎ ${t("overview")}</button></li>${CL.map(k=>{const[kk,n,ic]=get(k);return item(kk,n,ic)}).join("")}</ul>`:"";
  $("#steps").innerHTML=nv.filter(x=>!CL.includes(x[0])).map(([k,n,ic])=>(k==="guide"||k==="dash"?"<hr>":"")+item(k,n,ic,k==="dash"?clSub:k==="ref"&&refOpen?refMenu():k==="guide"&&guideOpen?guideMenu():"")).join("");
- const inRef=tab==="ref"||tab.startsWith("case:");$("#chips").innerHTML=NAV().map(([k,n,ic])=>`<button class="${k===tab||(k==="ref"&&inRef)?"on":""}" ${/^p\d$/.test(k)?`style="--ph:var(--ph${k.slice(1)})"`:""} data-tab="${k}">${/\d/.test(ic)?ic+". ":""}${esc(n)}</button>`).join("")+(tab==="guide"?PHASES.map((p,i)=>`<button class="sub" data-guide="${p.id}-0">${i+1}. ${esc(tx(p))}</button>`).join(""):"")+(inRef?Object.keys(LESSONS).map(k=>`<button class="sub ${tab==="case:"+k?"on":""}" data-case="${k}">📌 ${esc(L?LESSONS[k].en:LESSONS[k].ar)}</button>`).join(""):"");
+ const inRef=tab==="ref"||tab.startsWith("case:");$("#chips").innerHTML=NAV().map(([k,n,ic])=>`<button class="${k===tab||(k==="ref"&&inRef)?"on":""}" ${/^p\d$/.test(k)?`style="--ph:var(--ph${k.slice(1)})"`:k==="day"?`style="--ph:var(--ph7)"`:""} data-tab="${k}">${/\d/.test(ic)?ic+". ":""}${esc(n)}</button>`).join("")+(tab==="guide"?PHASES.map((p,i)=>`<button class="sub" data-guide="${p.id}-0">${i+1}. ${esc(tx(p))}</button>`).join(""):"")+(inRef?Object.keys(LESSONS).map(k=>`<button class="sub ${tab==="case:"+k?"on":""}" data-case="${k}">📌 ${esc(L?LESSONS[k].en:LESSONS[k].ar)}</button>`).join(""):"");
  const on=$("#chips .on");if(on)on.scrollIntoView({inline:"center",block:"nearest"})}
 function shareBtn(kind,label){return `<button class="btn share noprint" data-share="${kind}">⤴ ${label||t("share")}</button>`}
 function render(){const m=$("#main");const e=ev();
@@ -1159,12 +1159,12 @@ TOOLS.review=e=>{const rv=e.review;const wd=(d)=>{const ed=e.profile.date?new Da
  ${rv.kpis.map((k,i)=>`<tr><td data-l="${t("dim")}"><select data-kpi="${i}" data-k="dim">${UI.dims[L].map((d,j)=>`<option value="${j}" ${+k.dim===j?"selected":""}>${d}</option>`).join("")}</select></td>
  ${["name","target","actual","owner"].map(x=>`<td data-l="${t(x==="name"?"kpi":x)}"><input data-kpi="${i}" data-k="${x}" value="${esc(k[x])}"></td>`).join("")}<td class="act"><button class="btn x" data-delkpi="${i}">✕</button></td></tr>`).join("")}</table>
  <button class="btn" data-act="addKpi" style="margin-top:8px">${t("addKpi")}</button>`};
-TOOLS.day=()=>`<div class="row"><button class="btn big pri" data-tab="day">⚑ ${t("day")}</button>${shareBtn("day")}</div>`;
+TOOLS.day=()=>`<div class="row"><button class="btn big pri" data-tab="day" style="background:var(--ph7);border-color:var(--ph7)">⚑ ${t("day")}</button>${shareBtn("day")}</div>`;
 
 /* ================= day mode ================= */
 let timerInt=null,draft=null;
 function dayMode(e){const d=e.day;const cols=["green","yellow","orange","red"];
- return `<section class="card"><div class="card-h"><h2>⚑ ${t("day")}</h2>${shareBtn("day")}</div><div class="eyebrow">${t("owns")}</div>
+ return `<section class="card phcard" style="--ph:var(--ph7)"><div class="card-h"><h2>⚑ ${t("day")}</h2>${shareBtn("day")}</div><div class="eyebrow">${t("owns")}</div>
  <div class="owner-card ${d.incident?"lvl-red":"lvl-green"}" style="margin-top:6px">${d.incident?t("incident")+" ("+new Date(d.incident).toLocaleTimeString()+")":t("normal")}</div>
  <div class="row" style="margin-top:10px"><button class="btn big ${d.incident?"":"pri"}" data-act="incident">${d.incident?t("endInc"):"⚠ "+t("declare")}</button></div></section>
  <section class="card"><h3 style="margin-top:0">${t("alert")}</h3><div class="alerts">${cols.map((c,i)=>`<button class="lvl-${c} ${d.alert===i?"on":""}" data-alert="${i}">${UI.alertsTxt[L][i].split(":")[0]}</button>`).join("")}</div>
@@ -1231,7 +1231,7 @@ function homePage(){const e=ev(),s=stats(e),pct=s.tot?Math.round(s.done*100/s.to
  ${card("📌","--ph3",t("hCases"),t("hCasesD"),'data-refsec="cases"',t("hCases"))}
  ${card("☰","--ph4",t("hRef"),t("hRefD"),'data-refsec="glossary"',t("hRef"))}
  ${card("▦","--ph6",t("hCap"),t("hCapD"),'data-tab="p2" data-jump-tool="capacity"',t("hCap"))}
- ${card("⚑","--ph5",t("hDay"),t("hDayD"),'data-tab="day"',t("hDay"))}
+ ${card("⚑","--ph7",t("hDay"),t("hDayD"),'data-tab="day"',t("hDay"))}
  </div></section>
  <section class="card"><h2>${t("hHow")}</h2><ol class="hsteps"><li>${t("hS1")}</li><li>${t("hS2")}</li><li>${t("hS3")}</li></ol><p class="small muted" style="margin:10px 0 0">🔒 ${t("hPriv")}</p></section>`}
 
