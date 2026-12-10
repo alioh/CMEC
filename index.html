@@ -892,7 +892,7 @@ const GUIDE = {
 /* ================= UI strings ================= */
 const UI={
  title:["دليل مدير الحشود","Crowd Manager Guide"],sub:["قائمة التحقق وخطة العمل لأي فعالية","Checklist & action plan for any event"],
- newEv:["الفعاليات","Events"],dash:["القائمة المرجعية","Checklist"],profile:["ملف الفعالية","Event profile"],ref:["المرجع","Reference"],day:["يوم الفعالية","Event day"],
+ newEv:["الفعاليات","Events"],dash:["قائمة التحقق","Checklist"],profile:["ملف الفعالية","Event profile"],ref:["المرجع","Reference"],day:["يوم الفعالية","Event day"],
  name:["اسم الفعالية","Event name"],type:["النوع","Type"],date:["التاريخ والوقت","Date & time"],venue:["المنشأة","Venue"],expected:["الجماهير المتوقعة","Expected attendance"],
  rival:["جماهير متنافسة؟","Rival fans?"],langs:["لغات الجمهور","Audience languages"],risk:["مستوى الخطورة","Risk level"],manager:["مدير الحشود","Crowd manager"],
  types:[["مباراة","حفل/مهرجان","تجمع ديني","أخرى"],["Match","Concert/festival","Religious gathering","Other"]],
@@ -1017,14 +1017,14 @@ let refOpen=false,guideOpen=false,clOpen=false,clAuto=true;
 function guideMenu(){return `<ul class="submenu">${PHASES.map((p,i)=>`<li><button data-guide="${p.id}-0">${i+1}. ${esc(tx(p))}</button></li>`).join("")}</ul>`}
 function refMenu(){return `<ul class="submenu"><li><button data-refsec="glossary">${t("glossary")}</button></li><li><button data-refsec="compare">${t("compare")}</button></li><li><button data-refsec="cases">${t("cases")}</button><ul class="submenu cases-sub">${Object.keys(LESSONS).map(k=>`<li><button data-case="${k}" class="${tab==="case:"+k?"on":""}">📌 ${esc(L?LESSONS[k].en:LESSONS[k].ar)}</button></li>`).join("")}</ul></li></ul>`}
 function nav(){const s=stats(ev());
- const CL=["profile",...PHASES.map(p=>p.id)],inCL=tab==="dash"||CL.includes(tab);if(inCL&&clAuto){clOpen=true;clAuto=false}
+ const CL=["profile",...PHASES.map(p=>p.id),"day"],inCL=tab==="dash"||CL.includes(tab);if(inCL&&clAuto){clOpen=true;clAuto=false}
  const item=(k,n,ic,sub)=>{const per=s.per[k];const full=per&&per[0]===per[1];const isRef=k==="ref",isG=k==="guide",isD=k==="dash";
   const on=k===tab||(isRef&&tab.startsWith("case:"))||(isD&&inCL&&!clOpen);const open=isRef?refOpen:isG?guideOpen:clOpen;
   const act=isRef?`data-reftoggle="1" aria-expanded="${refOpen}"`:isG?`data-gtoggle="1" aria-expanded="${guideOpen}"`:isD?`data-cltoggle="1" aria-expanded="${clOpen}"`:`data-tab="${k}"`;
   return `<li><button class="${on?"on":""}" ${/^p\d$/.test(k)?`style="--ph:var(--ph${k.slice(1)})"`:""} ${act}><span class="num ${full?"full":""}">${full?"✓":ic}</span><span class="lbl">${esc(n)}${per?`<br><span class="pc">${per[0]}/${per[1]}</span>`:""}</span>${isRef||isG||isD?`<span class="caret ${open?"open":""}">▾</span>`:""}</button>${sub||""}</li>`};
  const nv=NAV(),get=k=>nv.find(x=>x[0]===k);
  const clSub=clOpen?`<ul class="submenu clsub"><li><button data-tab="dash" class="${tab==="dash"?"on":""}">◎ ${t("overview")}</button></li>${CL.map(k=>{const[kk,n,ic]=get(k);return item(kk,n,ic)}).join("")}</ul>`:"";
- $("#steps").innerHTML=nv.filter(x=>!CL.includes(x[0])).map(([k,n,ic])=>(k==="day"||k==="dash"?"<hr>":"")+item(k,n,ic,k==="dash"?clSub:k==="ref"&&refOpen?refMenu():k==="guide"&&guideOpen?guideMenu():"")).join("");
+ $("#steps").innerHTML=nv.filter(x=>!CL.includes(x[0])).map(([k,n,ic])=>(k==="guide"||k==="dash"?"<hr>":"")+item(k,n,ic,k==="dash"?clSub:k==="ref"&&refOpen?refMenu():k==="guide"&&guideOpen?guideMenu():"")).join("");
  const inRef=tab==="ref"||tab.startsWith("case:");$("#chips").innerHTML=NAV().map(([k,n,ic])=>`<button class="${k===tab||(k==="ref"&&inRef)?"on":""}" ${/^p\d$/.test(k)?`style="--ph:var(--ph${k.slice(1)})"`:""} data-tab="${k}">${/\d/.test(ic)?ic+". ":""}${esc(n)}</button>`).join("")+(tab==="guide"?PHASES.map((p,i)=>`<button class="sub" data-guide="${p.id}-0">${i+1}. ${esc(tx(p))}</button>`).join(""):"")+(inRef?Object.keys(LESSONS).map(k=>`<button class="sub ${tab==="case:"+k?"on":""}" data-case="${k}">📌 ${esc(L?LESSONS[k].en:LESSONS[k].ar)}</button>`).join(""):"");
  const on=$("#chips .on");if(on)on.scrollIntoView({inline:"center",block:"nearest"})}
 function shareBtn(kind,label){return `<button class="btn share noprint" data-share="${kind}">⤴ ${label||t("share")}</button>`}
@@ -1384,7 +1384,7 @@ async function doShare(kind){const s=shareState;if(!s)return;
 /* ================= events ================= */
 document.addEventListener("click",ev_=>{
  const ts=ev_.target.closest("[data-tlscroll]");if(ts){const tl=document.querySelector(".tl");if(tl)tl.scrollBy({left:(+ts.dataset.tlscroll)*(L?1:-1)*440,behavior:"smooth"});return}
- const ct=ev_.target.closest("[data-cltoggle]");if(ct){const CL=["dash","profile",...PHASES.map(p=>p.id)];if(CL.includes(tab))clOpen=!clOpen;else{clOpen=true;tab="dash";render();window.scrollTo(0,0)}clAuto=false;nav();return}
+ const ct=ev_.target.closest("[data-cltoggle]");if(ct){const CL=["dash","profile",...PHASES.map(p=>p.id),"day"];if(CL.includes(tab))clOpen=!clOpen;else{clOpen=true;tab="dash";render();window.scrollTo(0,0)}clAuto=false;nav();return}
  const gt=ev_.target.closest("[data-gtoggle]");if(gt){if(tab==="guide")guideOpen=!guideOpen;else{guideOpen=true;tab="guide";render();window.scrollTo(0,0)}nav();return}
  const rt=ev_.target.closest("[data-reftoggle]");if(rt){if(tab==="ref"||tab.startsWith("case:"))refOpen=!refOpen;else{refOpen=true;tab="ref";render();window.scrollTo(0,0)}nav();return}
  const rs=ev_.target.closest("[data-refsec]");if(rs){tab="ref";refOpen=true;nav();render();const el=document.getElementById("ref-"+rs.dataset.refsec);if(el)el.scrollIntoView({block:"start"});return}
