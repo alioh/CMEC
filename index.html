@@ -108,6 +108,9 @@ h2{font-size:21px;margin:0 0 4px;line-height:1.35}h3{font-size:16px;margin:18px 
 .hcard b{font-size:16px}.hcard span:not(.hic){font-size:13.5px;color:var(--ink2);line-height:1.75;flex:1}.hcard em{font-style:normal;font-size:13px;font-weight:600;color:var(--ph)}
 .hsteps{margin:8px 0 0;padding-inline-start:22px}.hsteps li{margin:8px 0;line-height:1.8}
 @media(max-width:700px){.hero{padding:20px 16px}.hero h1{font-size:22px}}
+.qc-row{border-top:1px solid var(--line);padding:10px 0}.qc-dec{font-weight:600;margin-bottom:6px}
+.qc-p{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;padding:4px 0}.qc-btns{display:inline-flex;gap:6px;margin-inline-start:auto}
+.btn.sm2{padding:5px 12px;font-size:13px;min-height:32px;text-decoration:none}.btn.callb{background:var(--ok);border-color:var(--ok);color:#fff}.btn.ghost{color:var(--muted)}
 .grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
 label.f{display:flex;flex-direction:column;gap:5px;font-size:13px;color:var(--muted);font-weight:500}
 input,select,textarea{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:9px 11px;width:100%;min-height:40px}
@@ -937,7 +940,7 @@ const UI={
  kpiT:["نظام المؤشرات (4 أبعاد)","KPI system (4 dimensions)"],dim:["البُعد","Dimension"],target:["الهدف","Target"],actual:["الفعلي","Actual"],addKpi:["+ مؤشر","+ KPI"],
  dims:[["السلامة","التدفق والسعة","التنسيق","التجربة والشمول"],["Safety","Flow & capacity","Coordination","Experience & inclusion"]],
  glossary:["المصطلحات","Glossary"],compare:["مقارنة VOC / EOC / ICS","VOC / EOC / ICS comparison"],cases:["دروس الكوارث الخمس","Five disaster lessons"],
- guide:["المحتوى التعليمي","Learning content"],gWhat:["ما هو؟","What is it?"],gWhy:["لماذا يهم؟","Why it matters"],gHow:["كيف تنفّذه","How to do it"],gMist:["أخطاء شائعة","Common mistakes"],gItems:["البنود في القائمة","Checklist items"],gOpen:["افتح المرحلة","Open phase"],explain:["شرح","Explain"],gToc:["المحتويات","Contents"],home:["الرئيسية","Home"],overview:["نظرة عامة على الجاهزية","Readiness overview"],
+ guide:["المحتوى التعليمي","Learning content"],gWhat:["ما هو؟","What is it?"],gWhy:["لماذا يهم؟","Why it matters"],gHow:["كيف تنفّذه","How to do it"],gMist:["أخطاء شائعة","Common mistakes"],gItems:["البنود في القائمة","Checklist items"],gOpen:["افتح المرحلة","Open phase"],explain:["شرح","Explain"],gToc:["المحتويات","Contents"],home:["الرئيسية","Home"],contacts:["بيانات التواصل","Contact details"],person:["الشخص المسؤول","Contact person"],phone:["رقم الجوال","Mobile number"],call:["اتصال","Call"],qc:["تواصل سريع حسب RACI","Quick contact by RACI"],qcHint:["لكل قرار: مالك القرار (A) والمنفّذ (R) مع أزرار الاتصال المباشر. أضف الأرقام من مصفوفة RACI في المرحلة 1.","For each decision: the owner (A) and doer (R) with direct-call buttons. Add numbers in the RACI matrix in phase 1."],addPhone:["أضف الرقم","Add number"],allParties:["كل الجهات","All agencies"],cHint:["أضف اسم المسؤول ورقم الجوال لكل جهة لتظهر أزرار الاتصال والواتساب في يوم الفعالية.","Add a contact person and mobile number for each agency to get call and WhatsApp buttons on event day."],overview:["نظرة عامة على الجاهزية","Readiness overview"],
  hTitle:["دليل عملي لمدير الحشود في أي فعالية","A practical guide for the crowd manager at any event"],
  hLead:["أداة مجانية لإدارة الحشود في أي فعالية: مباراة، حفل، مهرجان، معرض، أو تجمع عام. تساعدك على التعلّم، ثم على بناء خطة عمل كاملة لفعاليتك ومتابعتها حتى يوم الحدث وما بعده. أصل المحتوى برنامج «إدارة الحشود في الفعاليات الرياضية – مسار مدير الحشود»، ومبادئه تنطبق على كل أنواع الفعاليات.","A free crowd management tool for any event: a match, concert, festival, exhibition or public gathering. It helps you learn, then build a full action plan for your event and follow it through to event day and beyond. The content comes from the 'Crowd Management in Sports Events – Crowd Manager track' programme, and its principles apply to every type of event."],
  hWhat:["ماذا يمكنك أن تفعل هنا؟","What can you do here?"],
@@ -1147,7 +1150,10 @@ TOOLS.raci=e=>{const r=e.raci;let E=0,W=0;const checks=r.rows.map(x=>{const k=ra
  <div class="scroll" style="margin-top:10px"><table class="raci"><tr><th>${t("decision")}</th>${r.parties.map((p,j)=>`<th><input data-party="${j}" value="${esc(tx(p))}" aria-label="party" style="min-width:110px"></th>`).join("")}<th></th></tr>
  ${r.rows.map((row,i)=>`<tr><td><input data-rrow="${i}" value="${esc(tx(row))}">${[...checks[i].errs.map(x=>`<div class="small" style="color:var(--red)">${x}</div>`),...checks[i].warns.map(x=>`<div class="small" style="color:var(--orange)">${x}</div>`)].join("")}</td>
  ${row.cells.map((v,j)=>`<td><select data-cell="${i},${j}" data-v="${v}" aria-label="RACI">${opts.map(o=>`<option ${o===v?"selected":""}>${o}</option>`).join("")}</select></td>`).join("")}<td><button class="btn x" data-delrow="${i}">✕</button></td></tr>`).join("")}</table></div>
- <div class="row" style="margin-top:8px"><button class="btn" data-act="addRow">${t("addRow")}</button><button class="btn" data-act="addParty">${t("addParty")}</button></div>`};
+ <div class="row" style="margin-top:8px"><button class="btn" data-act="addRow">${t("addRow")}</button><button class="btn" data-act="addParty">${t("addParty")}</button></div>
+ <h4 style="margin:16px 0 4px">📞 ${t("contacts")}</h4><p class="small muted" style="margin:0 0 8px">${t("cHint")}</p>
+ <div class="scroll"><table class="stack"><tr class="hd"><th>${L?"Agency":"الجهة"}</th><th>${t("person")}</th><th>${t("phone")}</th><th></th></tr>
+ ${r.parties.map((p,j)=>`<tr><td data-l="${L?"Agency":"الجهة"}"><b>${esc(tx(p))}</b></td><td data-l="${t("person")}"><input data-pc="${j}" data-k="person" value="${esc(p.person||"")}"></td><td data-l="${t("phone")}"><input type="tel" dir="ltr" inputmode="tel" placeholder="05xxxxxxxx" data-pc="${j}" data-k="phone" value="${esc(p.phone||"")}"></td><td class="qc-btns">${p.phone?contactBtns(p):""}</td></tr>`).join("")}</table></div>`};
 TOOLS.review=e=>{const rv=e.review;const wd=(d)=>{const ed=e.profile.date?new Date(e.profile.date):null;if(!ed||!d)return 0;let n=0;const x=new Date(ed);x.setHours(0,0,0,0);const end=new Date(d);while(x<end){x.setDate(x.getDate()+1);const w=x.getDay();if(w!==5&&w!==6)n++}return n};
  const f=(i,k)=>`<input data-les="${i}" data-k="${k}" value="${esc(rv.lessons[i][k])}">`;
  return toolHead("📘",t("reviewT"),"review")+`${rv.lessons.length<5?`<div class="banner lvl-orange">${t("min5")} (${rv.lessons.length}/5)</div>`:""}
@@ -1163,10 +1169,21 @@ TOOLS.day=()=>`<div class="row"><button class="btn big pri" data-tab="day" style
 
 /* ================= day mode ================= */
 let timerInt=null,draft=null;
+function waNum(p){let d=String(p||"").replace(/[^\d+]/g,"");if(d.startsWith("+"))d=d.slice(1);else if(d.startsWith("00"))d=d.slice(2);else if(/^05\d{8}$/.test(d))d="966"+d.slice(1);else if(/^5\d{8}$/.test(d))d="966"+d;return d}
+function telNum(p){return String(p||"").replace(/[^\d+]/g,"")}
+function contactBtns(p){if(!p||!(p.phone||"").trim())return `<button class="btn sm2 ghost" data-tab="p1" data-jump-tool="raci">＋ ${t("addPhone")}</button>`;
+ return `<a class="btn sm2 callb" href="tel:${esc(telNum(p.phone))}">📞 ${t("call")}</a><a class="btn sm2 wa" href="https://wa.me/${esc(waNum(p.phone))}" target="_blank" rel="noopener">WhatsApp</a>`}
+function partyLabel(p){return `<b>${esc(tx(p))}</b>${p.person?` <span class="muted">· ${esc(p.person)}</span>`:""}${p.phone?` <bdi dir="ltr" class="small muted">${esc(p.phone)}</bdi>`:""}`}
+function quickContact(e){const r=e.raci;
+ const rows=r.rows.map(row=>{const owners=[];row.cells.forEach((v,j)=>{if(v==="A"||v==="A+R")owners.unshift([v,r.parties[j]]);else if(v==="R")owners.push([v,r.parties[j]])});
+  return `<div class="qc-row"><div class="qc-dec">${esc(tx(row))}</div>${owners.length?owners.map(([v,p])=>`<div class="qc-p"><span class="pill ${v.startsWith("A")?"crit":"oos"}">${v}</span> ${partyLabel(p)}<span class="qc-btns">${contactBtns(p)}</span></div>`).join(""):`<div class="small muted">—</div>`}</div>`}).join("");
+ return `<section class="card qc"><h3 style="margin-top:0">📞 ${t("qc")}</h3><p class="small muted" style="margin-top:0">${t("qcHint")}</p>${rows}
+ <details class="why"><summary>${t("allParties")} (${r.parties.length})</summary>${r.parties.map(p=>`<div class="qc-p">${partyLabel(p)}<span class="qc-btns">${contactBtns(p)}</span></div>`).join("")}</details></section>`}
 function dayMode(e){const d=e.day;const cols=["green","yellow","orange","red"];
  return `<section class="card phcard" style="--ph:var(--ph7)"><div class="card-h"><h2>⚑ ${t("day")}</h2>${shareBtn("day")}</div><div class="eyebrow">${t("owns")}</div>
  <div class="owner-card ${d.incident?"lvl-red":"lvl-green"}" style="margin-top:6px">${d.incident?t("incident")+" ("+new Date(d.incident).toLocaleTimeString()+")":t("normal")}</div>
  <div class="row" style="margin-top:10px"><button class="btn big ${d.incident?"":"pri"}" data-act="incident">${d.incident?t("endInc"):"⚠ "+t("declare")}</button></div></section>
+ ${quickContact(e)}
  <section class="card"><h3 style="margin-top:0">${t("alert")}</h3><div class="alerts">${cols.map((c,i)=>`<button class="lvl-${c} ${d.alert===i?"on":""}" data-alert="${i}">${UI.alertsTxt[L][i].split(":")[0]}</button>`).join("")}</div>
  <p style="margin-bottom:0"><b>${UI.alertsTxt[L][d.alert]}</b></p></section>
  <section class="card"><h3 style="margin-top:0">${t("signs")}</h3><input id="obsZone" placeholder="${t("zone")}" style="max-width:260px;margin-bottom:10px">
@@ -1445,6 +1462,7 @@ document.addEventListener("input",x=>{const el=x.target,d=el.dataset,e=ev();if(!
  if(d.node!==undefined){const n=e.chain.nodes[+d.node];if(d.k==="to")n.to=[...el.selectedOptions].map(o=>o.value);else if(d.k==="scope")n.scope=el.value==="1";else n[d.k]=el.value;save();drawChain(e);if(el.tagName==="SELECT")refreshTool("chain");return}
  if(d.loop!==undefined){const l=e.chain.loops[+d.loop];if(d.k==="ids")l.ids=[...el.selectedOptions].map(o=>o.value);else l[d.k]=el.value;save();drawChain(e);return}
  if(d.chain){e.chain[d.chain]=el.value;save();if(d.chain==="leverage")drawChain(e);return}
+ if(d.pc!==undefined){e.raci.parties[+d.pc][d.k]=el.value;save();return}
  if(d.party!==undefined){e.raci.parties[+d.party][L?"en":"ar"]=el.value;save();return}
  if(d.rrow!==undefined){e.raci.rows[+d.rrow][L?"en":"ar"]=el.value;save();return}
  if(d.cell){const[i,j]=d.cell.split(",").map(Number);e.raci.rows[i].cells[j]=el.value;save();refreshTool("raci");return}
