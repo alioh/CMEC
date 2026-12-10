@@ -12,6 +12,7 @@
 - **منشئ RACI** يتحقق تلقائياً من قاعدة المالك الواحد.
 - **وضع يوم الفعالية:** مستويات الإنذار، إعلان الحادث، سجل قرارات بمؤقت 5 دقائق (OODA)، ورسائل جاهزة للجمهور.
 - **مراجعة ما بعد الحدث:** الدروس المستفادة ومؤشرات الأداء.
+- **إدارة الفعاليات:** فتح وتعديل اسم وتفاصيل كل فعالية، نسخ، حذف، نسخة احتياطية، ومشاركة الفعالية كاملة برابط أو ملف يستوردها الطرف الآخر.
 - **قسم مرجعي:** المصطلحات، مقارنة VOC/EOC/ICS، ودروس الكوارث الخمس.
 
 ## الاستخدام
@@ -31,6 +32,7 @@ An interactive single-page tool that helps crowd managers build and track the pl
 - A RACI builder with single-owner validation.
 - An event-day mode with alert levels, incident declaration, a 5-minute OODA decision log and ready public messages.
 - A post-event review with lessons learned and KPIs.
+- An events manager: open, rename, edit, duplicate, delete, back up, and share a full event by link or file for someone else to import.
 - A reference glossary.
 
 **Use:** open `index.html` in a browser. No server and no login are needed. Data stays in your browser's local storage, and you can export it as JSON or CSV or print it to PDF. Switch language from the header, or link directly with `?lang=en` or `?lang=ar`.

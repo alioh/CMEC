@@ -499,7 +499,7 @@ const COMPARE = [
 /* ================= UI strings ================= */
 const UI={
  title:["دليل مدير الحشود","Crowd Manager Guide"],sub:["قائمة التحقق وخطة العمل لأي فعالية","Checklist & action plan for any event"],
- newEv:["+ فعالية","+ Event"],dash:["الجاهزية","Readiness"],profile:["ملف الفعالية","Event profile"],ref:["المرجع","Reference"],day:["يوم الفعالية","Event day"],
+ newEv:["الفعاليات","Events"],dash:["الجاهزية","Readiness"],profile:["ملف الفعالية","Event profile"],ref:["المرجع","Reference"],day:["يوم الفعالية","Event day"],
  name:["اسم الفعالية","Event name"],type:["النوع","Type"],date:["التاريخ والوقت","Date & time"],venue:["المنشأة","Venue"],expected:["الجماهير المتوقعة","Expected attendance"],
  rival:["جماهير متنافسة؟","Rival fans?"],langs:["لغات الجمهور","Audience languages"],risk:["مستوى الخطورة","Risk level"],manager:["مدير الحشود","Crowd manager"],
  types:[["مباراة","حفل/مهرجان","تجمع ديني","أخرى"],["Match","Concert/festival","Religious gathering","Other"]],
@@ -598,19 +598,19 @@ function raciCheck(row){const c=row.cells;const A=c.filter(x=>x==="A"||x==="A+R"
  const errs=[],warns=[];if(A>1)errs.push(t("eTwoA"));if(A===0)errs.push(t("eNoA"));if(R===0)warns.push(t("wNoR"));if(C>3)warns.push(t("wC"));return{errs,warns}}
 
 /* ================= shell ================= */
-const NAV=()=>[["dash",t("dash"),"◎"],["profile",t("profile"),"✎"],...PHASES.map((p,i)=>[p.id,tx(p),String(i+1)]),["day",t("day"),"⚑"],["ref",t("ref"),"☰"]];
+const NAV=()=>[["events",t("events"),"▤"],["dash",t("dash"),"◎"],["profile",t("profile"),"✎"],...PHASES.map((p,i)=>[p.id,tx(p),String(i+1)]),["day",t("day"),"⚑"],["ref",t("ref"),"☰"]];
 function shell(){const h=document.documentElement;h.lang=L?"en":"ar";h.dir=L?"ltr":"rtl";h.dataset.theme=store.theme;
  $("#t-title").textContent=t("title");$("#t-sub").textContent=t("sub");$("#newEv").textContent=t("newEv");$("#langBtn").textContent=L?"ع":"EN";document.title=t("title")+" | CMEC";
  $("#eventSel").innerHTML=Object.values(store.events).map(e=>`<option value="${e.id}" ${e.id===store.current?"selected":""}>${esc(e.profile.name)}</option>`).join("");
  nav();$("#foot").innerHTML=`${esc(t("source"))}<br>${esc(t("credit"))} <a href="https://alioh.com" target="_blank" rel="noopener">alioh.com</a>`;render()}
 function nav(){const s=stats(ev());
  $("#steps").innerHTML=NAV().map(([k,n,ic],i)=>{const per=s.per[k];const full=per&&per[0]===per[1];
-  return (k==="day"?"<hr>":"")+`<li><button class="${k===tab?"on":""}" data-tab="${k}"><span class="num ${full?"full":""}">${full?"✓":ic}</span><span class="lbl">${esc(n)}${per?`<br><span class="pc">${per[0]}/${per[1]}</span>`:""}</span></button></li>`}).join("");
+  return (k==="day"||k==="dash"?"<hr>":"")+`<li><button class="${k===tab?"on":""}" data-tab="${k}"><span class="num ${full?"full":""}">${full?"✓":ic}</span><span class="lbl">${esc(n)}${per?`<br><span class="pc">${per[0]}/${per[1]}</span>`:""}</span></button></li>`}).join("");
  $("#chips").innerHTML=NAV().map(([k,n,ic])=>`<button class="${k===tab?"on":""}" data-tab="${k}">${/\d/.test(ic)?ic+". ":""}${esc(n)}</button>`).join("");
  const on=$("#chips .on");if(on)on.scrollIntoView({inline:"center",block:"nearest"})}
 function shareBtn(kind,label){return `<button class="btn share noprint" data-share="${kind}">⤴ ${label||t("share")}</button>`}
 function render(){const m=$("#main");const e=ev();
- if(tab==="dash")m.innerHTML=dash(e);else if(tab==="profile")m.innerHTML=profile(e);else if(tab==="day")m.innerHTML=dayMode(e);else if(tab==="ref")m.innerHTML=reference();
+ if(tab==="events")m.innerHTML=eventsPage();else if(tab==="dash")m.innerHTML=dash(e);else if(tab==="profile")m.innerHTML=profile(e);else if(tab==="day")m.innerHTML=dayMode(e);else if(tab==="ref")m.innerHTML=reference();
  else{const ph=PHASES.find(p=>p.id===tab);m.innerHTML=phase(e,ph);ph.tools.forEach(tl=>{const host=document.getElementById("tool-"+tl);if(host)host.innerHTML=TOOLS[tl](e)})}
  if(tab==="p3")drawChain(e)}
 
@@ -628,7 +628,7 @@ function dash(e){const s=stats(e);const pct=s.tot?Math.round(s.done*100/s.tot):0
  return `<div style="margin:12px 0"><div class="row" style="justify-content:space-between"><a href="#" data-tab="${p.id}">${i+1}. ${esc(tx(p))}</a><span class="small muted"><bdi dir="ltr">${a}/${b} · ${pc}%</bdi></span></div><div class="bar ${pc===100?"okb":""}"><i style="width:${pc}%"></i></div></div>`}).join("")}</section>
  ${s.open.length?`<section class="card"><h3 style="margin-top:0">${t("openCrit")} (${s.open.length})</h3><ul style="margin:0;padding-inline-start:20px">${s.open.map(([pid,it])=>`<li style="margin:6px 0"><a href="#" data-tab="${pid}" data-jump="${it[0]}">${esc(L?it[2]:it[1])}</a></li>`).join("")}</ul></section>`:""}
  <section class="card noprint"><h3 style="margin-top:0">${t("tools")}</h3><div class="row"><button class="btn" data-act="print">${t("print")}</button><button class="btn" data-act="export">${t("exp")}</button>
- <label class="btn">${t("imp")}<input type="file" accept="application/json" id="impFile" class="hide"></label><button class="btn" data-act="csv">${t("csv")}</button>
+ <button class="btn" data-tab="events">▤ ${t("events")}</button><button class="btn" data-act="csv">${t("csv")}</button>
  <button class="btn" data-act="dup">${t("dup")}</button><button class="btn danger" data-act="del">${t("del")}</button></div></section>`}
 
 /* ================= profile ================= */
@@ -945,7 +945,7 @@ function act(a,e){
   ["decision",...e.raci.parties.map(tx)],...e.raci.rows.map(r=>[tx(r),...r.cells]),[],["time","situation","options","decision","owner","ICS"],...e.day.decisions.map(d=>[new Date(d.start).toISOString(),d.s,d.o,d.d,d.w,d.i?1:0])];
   download(`${e.profile.name||"event"}.csv`,new Blob(["﻿"+rows.map(r=>r.map(c=>`"${String(c??"").replace(/"/g,'""')}"`).join(",")).join("\n")],{type:"text/csv"}));return}
  if(a==="dup"){const n=JSON.parse(JSON.stringify(e));n.id=uid();n.profile.name+=" (copy)";n.items={};Object.keys(e.items).forEach(k=>n.items[k]={owner:e.items[k].owner||"",due:"",note:"",done:false});n.day={alert:0,incident:null,obs:[],decisions:[]};n.review.lessons=[];store.events[n.id]=n;store.current=n.id}
- if(a==="del"){const v=prompt(t("confirmDel"));if(v&&(v.trim()==="حذف"||v.trim().toUpperCase()==="DELETE")){delete store.events[e.id];store.current=Object.keys(store.events)[0]||null;ensure()}else return}
+ if(a==="del"){confirmBox(t("deleteQ"),()=>{delete store.events[e.id];store.current=Object.keys(store.events)[0]||null;ensure();save();shell()});return}
  if(a==="addExit")e.capacity.exits.push({count:"",width:"",type:66});
  if(a==="addRisk")e.risks.push({id:uid(),ar:"",en:"",cat:"op",cAr:"",cEn:"",P:3,I:3,prev:"",corr:"",owner:""});
  if(a==="addNode")e.chain.nodes.push({id:uid(),ar:"",en:"",to:[],scope:true});
@@ -980,13 +980,117 @@ document.addEventListener("input",x=>{const el=x.target,d=el.dataset,e=ev();if(!
  if(d.kpi!==undefined){e.review.kpis[+d.kpi][d.k]=d.k==="dim"?+el.value:el.value;save();return}
  if(el.id==="gSearch"){const q=el.value.toLowerCase();document.querySelectorAll(".gl").forEach(g=>g.classList.toggle("hide",!g.textContent.toLowerCase().includes(q)))}});
 $("#eventSel").addEventListener("change",x=>{store.current=x.target.value;save();shell()});
-$("#newEv").addEventListener("click",()=>{const e=blankEvent();store.events[e.id]=e;store.current=e.id;tab="profile";save();shell()});
+$("#newEv").addEventListener("click",()=>{tab="events";shell();window.scrollTo(0,0)});
 $("#langBtn").addEventListener("click",()=>{L=1-L;store.lang=L;save();shell()});
 $("#themeBtn").addEventListener("click",()=>{store.theme=store.theme==="dark"?"light":"dark";save();shell()});
-document.addEventListener("change",x=>{if(x.target.id!=="impFile")return;const f=x.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{const e=JSON.parse(r.result);if(!e.profile||!e.items)throw 0;e.id=uid();store.events[e.id]=e;store.current=e.id;save();shell()}catch(err){toast("Invalid file")}};r.readAsText(f)});
 document.addEventListener("keydown",x=>{if(x.key==="Escape"&&!$("#modal").classList.contains("hide")){$("#modal").classList.add("hide");$("#modal").innerHTML=""}});
 let rz=null;window.addEventListener("resize",()=>{clearTimeout(rz);rz=setTimeout(()=>{if(tab==="p3")drawChain(ev())},200)});
-load();L=store.lang||0;{const q=new URLSearchParams(location.search).get("lang");if(q==="en")L=1;if(q==="ar")L=0}ensure();shell();
+/* ================= events manager & event sharing ================= */
+Object.assign(UI,{
+ events:["الفعاليات المحفوظة","Saved events"],eventsSub:["كل الفعاليات محفوظة في هذا المتصفح فقط. شاركها برابط أو ملف، أو خذ نسخة احتياطية.","All events live only in this browser. Share them by link or file, or back them up."],
+ openEv:["فتح","Open"],addEv:["+ فعالية جديدة","+ New event"],editDet:["تعديل التفاصيل","Edit details"],rename:["إعادة تسمية","Rename"],duplicate:["نسخ","Duplicate"],exportEv:["تصدير ملف","Export file"],shareEv:["مشاركة الفعالية","Share event"],
+ current:["الحالية","Current"],updated:["آخر تعديل","Last edited"],progress:["الإنجاز","Progress"],backupAll:["نسخة احتياطية لكل الفعاليات","Back up all events"],
+ importF:["استيراد فعالية أو نسخة احتياطية","Import event or backup"],deleteQ:["حذف هذه الفعالية نهائياً من هذا المتصفح؟","Permanently delete this event from this browser?"],
+ deleteAllQ:["حذف كل الفعاليات من هذا المتصفح؟","Delete all events from this browser?"],deleteAll:["حذف الكل","Delete all"],confirm:["تأكيد","Confirm"],
+ shareEvT:["مشاركة الفعالية كاملة","Share the full event"],shareEvSub:["يستلم الطرف الآخر الفعالية بكل بياناتها: البنود والملّاك والسعة والمخاطر وRACI والخريطة وسجل يوم الفعالية والدروس.","The recipient gets the whole event: items, owners, capacity, risks, RACI, map, event-day log and lessons."],
+ byLink:["برابط","By link"],byFile:["بملف","By file"],copyLink:["نسخ الرابط","Copy link"],waLink:["إرسال الرابط بواتساب","Send link via WhatsApp"],
+ dlFile:["تنزيل ملف .json","Download .json file"],shareFile:["مشاركة الملف…","Share file…"],linkLong:["الرابط طويل، والأفضل المشاركة بملف","The link is long; sharing a file is better"],
+ linkNote:["الرابط يحمل البيانات نفسها ولا يمرّ بأي خادم. من يفتحه يختار إضافتها إلى متصفحه.","The link carries the data itself and passes through no server. Whoever opens it chooses to add it to their browser."],
+ incoming:["فعالية مشتركة معك","An event was shared with you"],addNew:["إضافة كفعالية جديدة","Add as a new event"],replace:["استبدال النسخة الموجودة","Replace existing copy"],
+ existsNote:["لديك نسخة من هذه الفعالية بالفعل.","You already have a copy of this event."],imported:["تمت الإضافة","Added"],badLink:["الرابط غير صالح أو تالف","The link is invalid or damaged"],
+ backupDone:["تم استيراد",
+ "Imported"],eventsWord:["فعاليات","events"],waMsg:["فعالية مشتركة عبر دليل مدير الحشود (CMEC):","Event shared via the Crowd Manager Guide (CMEC):"]
+});
+const APP_URL="https://alioh.github.io/CMEC/";
+function baseURL(){return location.protocol.startsWith("http")?location.origin+location.pathname:APP_URL}
+function b64url(bytes){let s="";for(let i=0;i<bytes.length;i+=0x8000)s+=String.fromCharCode.apply(null,bytes.subarray(i,i+0x8000));return btoa(s).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"")}
+function unb64url(s){s=s.replace(/-/g,"+").replace(/_/g,"/");while(s.length%4)s+="=";return b64ToBytes(s)}
+async function pack(obj){const raw=new TextEncoder().encode(JSON.stringify(obj));if(!window.CompressionStream)return"j"+b64url(raw);
+ const cs=new Blob([raw]).stream().pipeThrough(new CompressionStream("deflate-raw"));return"z"+b64url(new Uint8Array(await new Response(cs).arrayBuffer()))}
+async function unpack(s){const kind=s[0],bytes=unb64url(s.slice(1));let raw=bytes;
+ if(kind==="z"){const ds=new Blob([bytes]).stream().pipeThrough(new DecompressionStream("deflate-raw"));raw=new Uint8Array(await new Response(ds).arrayBuffer())}
+ return JSON.parse(new TextDecoder().decode(raw))}
+function validEvent(e){return e&&typeof e==="object"&&e.profile&&e.items&&e.capacity&&e.risks&&e.raci}
+function normalize(e){const b=blankEvent();const out={...b,...e};out.day={...b.day,...(e.day||{})};out.review={...b.review,...(e.review||{})};out.chain={...b.chain,...(e.chain||{})};return out}
+function isPristine(x){return x&&!Object.keys(x.items||{}).length&&!x.profile.venue&&!x.profile.date&&!x.profile.manager&&[UI.untitled[0],UI.untitled[1]].includes(x.profile.name)&&!(x.day&&x.day.decisions.length)}
+function addEvent(e,keepId){Object.values(store.events).forEach(x=>{if(isPristine(x))delete store.events[x.id]});e=normalize(JSON.parse(JSON.stringify(e)));if(!keepId||!store.events[e.id]){if(!keepId)e.id=uid()}e.updated=Date.now();store.events[e.id]=e;store.current=e.id;save();return e}
+const _save=save;save=function(){const e=store.events&&store.events[store.current];if(e)e.updated=Date.now();_save()};
+function fileName(e,ext){return `CMEC - ${e.profile.name||"event"}`.replace(/[\\/:*?"<>|]/g,"").slice(0,80)+"."+ext}
+function eventFileBlob(e){return new Blob([JSON.stringify({cmec:1,type:"event",event:e},null,1)],{type:"application/json"})}
+
+/* ---- events page ---- */
+function eventsPage(){const list=Object.values(store.events).sort((a,b)=>(b.updated||0)-(a.updated||0));
+ return `<section class="card"><div class="card-h"><div><div class="eyebrow">${list.length} ${t("eventsWord")}</div><h2>${t("events")}</h2></div>
+ <div class="row"><button class="btn pri" data-act="newEvent">${t("addEv")}</button></div></div><p class="muted small" style="margin-top:0">${t("eventsSub")}</p>
+ <div class="row"><button class="btn" data-act="backupAll">⬇ ${t("backupAll")}</button><label class="btn">⬆ ${t("importF")}<input type="file" accept=".json,application/json" id="impFile" class="hide" multiple></label>
+ <button class="btn danger" data-act="deleteAll">${t("deleteAll")}</button></div></section>
+ ${list.map(e=>{const s=stats(e);const pct=s.tot?Math.round(s.done*100/s.tot):0;const c=calc(e.capacity);const cur=e.id===store.current;
+ return `<section class="card" style="${cur?"border-color:var(--primary2);border-width:2px":""}"><div class="card-h"><div style="min-width:0;flex:1">
+ ${cur?`<span class="pill oos">${t("current")}</span>`:""}<h3 style="margin:4px 0 2px"><input data-rename="${e.id}" value="${esc(e.profile.name)}" aria-label="${t("rename")}" style="font-weight:700;font-size:17px;border-color:transparent;background:transparent;padding:4px 0"></h3>
+ <div class="muted small">${[e.profile.venue,e.profile.date&&e.profile.date.replace("T"," ")].filter(Boolean).map(esc).join(" · ")||"—"}</div></div>
+ <button class="btn pri" data-openev="${e.id}">${t("openEv")}</button></div>
+ <div class="grid"><div class="kpi"><span class="k">${t("progress")}</span><b><bdi dir="ltr">${pct}%</bdi></b><div class="bar"><i style="width:${pct}%"></i></div></div>
+ <div class="kpi"><span class="k">${t("crit")}</span><b><bdi dir="ltr">${s.cd} / ${s.ct}</bdi></b></div><div class="kpi"><span class="k">${t("approved")}</span><b>${fmt(c.approved)}</b></div>
+ <div class="kpi"><span class="k">${t("updated")}</span><b style="font-size:15px">${e.updated?new Date(e.updated).toLocaleString(L?"en-GB":"ar-SA-u-nu-latn"):"—"}</b></div></div>
+ <div class="row" style="margin-top:12px"><button class="btn share" data-shareev="${e.id}">⤴ ${t("shareEv")}</button><button class="btn" data-editev="${e.id}">✎ ${t("editDet")}</button><button class="btn" data-dupev="${e.id}">${t("duplicate")}</button>
+ <button class="btn" data-expev="${e.id}">⬇ ${t("exportEv")}</button><button class="btn danger" data-delev="${e.id}">${t("del1")}</button></div></section>`}).join("")}`}
+
+/* ---- modals ---- */
+function modal(html){const m=$("#modal");m.innerHTML=`<div class="sheet">${html}</div>`;m.classList.remove("hide")}
+function closeModal(){const m=$("#modal");m.classList.add("hide");m.innerHTML="";shareState=null}
+function confirmBox(msg,onYes){modal(`<h3 style="margin-top:0">${esc(msg)}</h3><div class="row" style="justify-content:flex-end;margin-top:16px"><button class="btn" data-close>${t("cancel")}</button><button class="btn pri" id="cfYes" style="background:var(--red);border-color:var(--red)">${t("confirm")}</button></div>`);
+ $("#cfYes").onclick=()=>{closeModal();onYes()}}
+let evShare=null;
+async function openEventShare(id){const e=store.events[id];if(!e)return;
+ modal(`<div class="card-h"><div><div class="eyebrow">${t("shareEvT")}</div><h3 style="margin:0">${esc(e.profile.name)}</h3></div><button class="btn x" data-close aria-label="${t("close")}">✕</button></div>
+ <p class="small muted" style="margin-top:0">${t("shareEvSub")}</p><h3>🔗 ${t("byLink")}</h3><div id="lnk" class="small muted">…</div>
+ <div class="share-grid" style="margin-top:8px"><button class="btn wa" data-evsh="wa">${t("waLink")}</button><button class="btn" data-evsh="copy">${t("copyLink")}</button>
+ ${navigator.share?`<button class="btn pri" data-evsh="nlink" style="grid-column:1/-1">⤴ ${t("native")}</button>`:""}</div>
+ <p class="small muted">${t("linkNote")}</p><h3>📄 ${t("byFile")}</h3><div class="share-grid"><button class="btn" data-evsh="file">⬇ ${t("dlFile")}</button>${navigator.share?`<button class="btn" data-evsh="nfile">⤴ ${t("shareFile")}</button>`:""}</div>`);
+ const url=baseURL()+"#share="+await pack(e);evShare={e,url};
+ $("#lnk").innerHTML=`<input readonly value="${esc(url)}" style="font-size:12px" onclick="this.select()">${url.length>30000?`<div class="banner lvl-orange" style="margin-top:6px">${t("linkLong")}</div>`:""}`}
+async function doEventShare(k){const s=evShare;if(!s)return;const e=s.e;
+ if(k==="wa"){window.open("https://wa.me/?text="+encodeURIComponent(t("waMsg")+" "+e.profile.name+"\n"+s.url),"_blank","noopener");return}
+ if(k==="copy"){try{await navigator.clipboard.writeText(s.url);toast(t("copied"))}catch(x){}return}
+ if(k==="nlink"){try{await navigator.share({title:e.profile.name,text:t("waMsg")+" "+e.profile.name,url:s.url})}catch(x){}return}
+ if(k==="file"){download(fileName(e,"json"),eventFileBlob(e));toast(t("downloaded"));return}
+ if(k==="nfile"){const f=new File([eventFileBlob(e)],fileName(e,"json"),{type:"application/json"});try{if(navigator.canShare&&navigator.canShare({files:[f]}))await navigator.share({files:[f],title:e.profile.name});else download(f.name,f)}catch(x){}}}
+function incomingBox(e){const s=stats(e);const exists=!!store.events[e.id];
+ modal(`<div class="eyebrow">${t("incoming")}</div><h2 style="margin:4px 0">${esc(e.profile.name)}</h2><div class="muted small">${[e.profile.venue,e.profile.date&&e.profile.date.replace("T"," ")].filter(Boolean).map(esc).join(" · ")}</div>
+ <div class="grid" style="margin:12px 0"><div class="kpi"><span class="k">${t("progress")}</span><b><bdi dir="ltr">${s.tot?Math.round(s.done*100/s.tot):0}%</bdi></b></div><div class="kpi"><span class="k">${t("approved")}</span><b>${fmt(calc(e.capacity).approved)}</b></div></div>
+ ${exists?`<div class="banner lvl-orange">${t("existsNote")}</div>`:""}<div class="row" style="margin-top:14px;justify-content:flex-end"><button class="btn" data-close>${t("cancel")}</button>
+ ${exists?`<button class="btn" id="inRep">${t("replace")}</button>`:""}<button class="btn pri" id="inNew">${t("addNew")}</button></div>`);
+ $("#inNew").onclick=()=>{addEvent(e,false);closeModal();tab="dash";shell();toast(t("imported"))};
+ if(exists)$("#inRep").onclick=()=>{const keep=e.id;store.events[keep]=normalize(e);store.current=keep;save();closeModal();tab="dash";shell();toast(t("imported"))}}
+async function checkHash(){const m=location.hash.match(/^#share=(.+)$/);if(!m)return;history.replaceState(null,"",location.pathname+location.search);
+ try{const e=await unpack(m[1]);if(!validEvent(e))throw 0;incomingBox(e)}catch(x){toast(t("badLink"))}}
+function importFiles(files){let n=0;const jobs=[...files].map(f=>f.text().then(txt=>{const d=JSON.parse(txt);
+  if(d&&d.cmec&&d.type==="backup"&&Array.isArray(d.events)){d.events.filter(validEvent).forEach(ev=>{addEvent(ev,true);n++})}
+  else if(d&&d.cmec&&d.type==="event"&&validEvent(d.event)){if(files.length===1){incomingBox(d.event);n=-1}else{addEvent(d.event,false);n++}}
+  else if(validEvent(d)){if(files.length===1){incomingBox(d);n=-1}else{addEvent(d,false);n++}}
+  else throw 0}).catch(()=>toast("✕ "+f.name)));
+ Promise.all(jobs).then(()=>{if(n>0){shell();toast(`${t("backupDone")} ${n} ${t("eventsWord")}`)}})}
+
+/* ---- wiring ---- */
+document.addEventListener("click",x=>{const b=x.target.closest("[data-openev],[data-editev],[data-shareev],[data-dupev],[data-expev],[data-delev],[data-evsh],[data-act=newEvent],[data-act=backupAll],[data-act=deleteAll]");if(!b)return;
+ x.stopImmediatePropagation();const d=b.dataset;
+ if(d.openev){store.current=d.openev;save();tab="dash";shell();window.scrollTo(0,0);return}
+ if(d.editev){store.current=d.editev;save();tab="profile";shell();window.scrollTo(0,0);return}
+ if(d.shareev){openEventShare(d.shareev);return}
+ if(d.evsh){doEventShare(d.evsh);return}
+ if(d.dupev){const src=store.events[d.dupev];const n=addEvent(src,false);n.profile.name+=" (2)";save();tab="events";shell();return}
+ if(d.expev){const e=store.events[d.expev];download(fileName(e,"json"),eventFileBlob(e));return}
+ if(d.delev){confirmBox(t("deleteQ"),()=>{delete store.events[d.delev];if(store.current===d.delev)store.current=Object.keys(store.events)[0]||null;ensure();save();shell()});return}
+ if(d.act==="newEvent"){const e=blankEvent();store.events[e.id]=e;store.current=e.id;tab="profile";save();shell();return}
+ if(d.act==="backupAll"){download(`CMEC backup ${new Date().toISOString().slice(0,10)}.json`,new Blob([JSON.stringify({cmec:1,type:"backup",created:Date.now(),events:Object.values(store.events)},null,1)],{type:"application/json"}));return}
+ if(d.act==="deleteAll"){confirmBox(t("deleteAllQ"),()=>{store.events={};store.current=null;ensure();shell()});return}
+},true);
+document.addEventListener("input",x=>{const d=x.target.dataset;if(!d||!d.rename)return;x.stopImmediatePropagation();const e=store.events[d.rename];if(!e)return;e.profile.name=x.target.value;_save();
+ const o=[...$("#eventSel").options].find(o=>o.value===d.rename);if(o)o.textContent=x.target.value},true);
+document.addEventListener("change",x=>{if(x.target.id!=="impFile")return;x.stopImmediatePropagation();if(x.target.files.length)importFiles(x.target.files);x.target.value=""},true);
+window.addEventListener("hashchange",checkHash);
+
+load();L=store.lang||0;{const q=new URLSearchParams(location.search).get("lang");if(q==="en")L=1;if(q==="ar")L=0}ensure();shell();checkHash();
 </script>
 </body>
 </html>
