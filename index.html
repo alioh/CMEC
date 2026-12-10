@@ -80,6 +80,7 @@ a.brand{text-decoration:none;color:var(--ink)}a.brand:hover b{color:var(--primar
 .submenu{list-style:none;margin:2px 0 6px;padding:0;padding-inline-start:28px;border-inline-start:2px solid var(--line);margin-inline-start:22px}
 .submenu .submenu{margin-inline-start:6px;padding-inline-start:8px;margin-top:0}
 .steps .submenu button{padding:6px 10px;font-size:13.5px}
+.steps .clsub{padding-inline-start:8px;margin-inline-start:14px}.steps .clsub li button{padding:7px 8px}
 .steps .cases-sub button{font-size:13px;color:var(--muted)}
 .steps .submenu button.on{background:var(--primary-soft);color:var(--primary);font-weight:600}
 .chips button.sub{font-size:12.5px;background:var(--surface2)}.chips button.sub.on{background:var(--primary-soft);color:var(--primary);border-color:var(--primary2)}
@@ -94,6 +95,19 @@ main{min-width:0}
 h2{font-size:21px;margin:0 0 4px;line-height:1.35}h3{font-size:16px;margin:18px 0 8px}
 .eyebrow{font-size:12px;color:var(--muted);font-weight:600;letter-spacing:.02em}
 .muted{color:var(--muted)}.small{font-size:13px}
+.hero{background:linear-gradient(135deg,var(--primary),#1d5f95);color:#fff;border-radius:var(--radius);padding:28px 26px;margin-bottom:16px}
+[data-theme=dark] .hero{background:linear-gradient(135deg,#123a5e,#1b4f7d)}
+.hero h1{font-size:28px;margin:0 0 10px;line-height:1.35}.hero p{margin:0 0 18px;font-size:16px;line-height:1.85;opacity:.95;max-width:720px}
+.hero .btn.pri{background:#fff;color:#0f3d63;border-color:#fff}.hero .btn.navb{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}.hero .btn.navb:hover{background:rgba(255,255,255,.12)}
+.btn.big{padding:11px 20px;font-size:15px}
+.hprog{display:flex;align-items:center;gap:10px;margin-top:16px;font-size:13px;max-width:460px}.hprog .bar{flex:1;background:rgba(255,255,255,.25)}.hprog .bar>i{background:#9fe3bd}
+.hgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:12px}
+.hcard{font:inherit;text-align:start;cursor:pointer;display:flex;flex-direction:column;gap:6px;padding:16px;border:1px solid var(--line);border-top:4px solid var(--ph);border-radius:12px;background:var(--surface2);color:var(--ink)}
+.hcard:hover{border-color:var(--ph);box-shadow:0 4px 14px rgba(15,23,42,.08)}
+.hcard .hic{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;background:color-mix(in srgb,var(--ph) 14%,transparent);color:var(--ph);font-size:17px;font-weight:700}
+.hcard b{font-size:16px}.hcard span:not(.hic){font-size:13.5px;color:var(--ink2);line-height:1.75;flex:1}.hcard em{font-style:normal;font-size:13px;font-weight:600;color:var(--ph)}
+.hsteps{margin:8px 0 0;padding-inline-start:22px}.hsteps li{margin:8px 0;line-height:1.8}
+@media(max-width:700px){.hero{padding:20px 16px}.hero h1{font-size:22px}}
 .grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
 label.f{display:flex;flex-direction:column;gap:5px;font-size:13px;color:var(--muted);font-weight:500}
 input,select,textarea{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:9px 11px;width:100%;min-height:40px}
@@ -267,9 +281,9 @@ svg text{font-family:var(--font)}
 </head>
 <body>
 <header class="topbar"><div class="in">
- <a class="brand" href="#" data-tab="dash" id="homeLink"><svg viewBox="0 0 40 40" width="38" height="38" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#0f3d63"/><g fill="#fff"><circle cx="20" cy="13" r="4.2"/><path d="M12.5 27c0-4.4 3.4-7.6 7.5-7.6s7.5 3.2 7.5 7.6z"/></g><g fill="#8fb8dc"><circle cx="10.5" cy="17" r="3.1"/><path d="M5 28c0-3.4 2.5-5.9 5.5-5.9 1.2 0 2.3.4 3.2 1-1.1 1.4-1.7 3-1.7 4.9z"/><circle cx="29.5" cy="17" r="3.1"/><path d="M35 28c0-3.4-2.5-5.9-5.5-5.9-1.2 0-2.3.4-3.2 1 1.1 1.4 1.7 3 1.7 4.9z"/></g><rect x="6" y="30.5" width="28" height="2.6" rx="1.3" fill="#2fbf71"/></svg><div style="min-width:0"><b id="t-title"></b><small id="t-sub"></small></div></a>
+ <a class="brand" href="#" data-tab="home" id="homeLink"><svg viewBox="0 0 40 40" width="38" height="38" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#0f3d63"/><g fill="#fff"><circle cx="20" cy="13" r="4.2"/><path d="M12.5 27c0-4.4 3.4-7.6 7.5-7.6s7.5 3.2 7.5 7.6z"/></g><g fill="#8fb8dc"><circle cx="10.5" cy="17" r="3.1"/><path d="M5 28c0-3.4 2.5-5.9 5.5-5.9 1.2 0 2.3.4 3.2 1-1.1 1.4-1.7 3-1.7 4.9z"/><circle cx="29.5" cy="17" r="3.1"/><path d="M35 28c0-3.4-2.5-5.9-5.5-5.9-1.2 0-2.3.4-3.2 1 1.1 1.4 1.7 3 1.7 4.9z"/></g><rect x="6" y="30.5" width="28" height="2.6" rx="1.3" fill="#2fbf71"/></svg><div style="min-width:0"><b id="t-title"></b><small id="t-sub"></small></div></a>
  <div class="tb-actions">
-  <button id="homeBtn" class="iconbtn" data-tab="dash"><span aria-hidden="true">⌂</span> <span id="homeTxt"></span></button>
+  <button id="homeBtn" class="iconbtn" data-tab="home"><span aria-hidden="true">⌂</span> <span id="homeTxt"></span></button>
   <select id="eventSel" aria-label="event"></select>
   <button id="newEv" class="iconbtn" title=""></button>
   <button id="langBtn" class="iconbtn" aria-label="language">EN</button>
@@ -878,7 +892,7 @@ const GUIDE = {
 /* ================= UI strings ================= */
 const UI={
  title:["دليل مدير الحشود","Crowd Manager Guide"],sub:["قائمة التحقق وخطة العمل لأي فعالية","Checklist & action plan for any event"],
- newEv:["الفعاليات","Events"],dash:["الجاهزية","Readiness"],profile:["ملف الفعالية","Event profile"],ref:["المرجع","Reference"],day:["يوم الفعالية","Event day"],
+ newEv:["الفعاليات","Events"],dash:["القائمة المرجعية","Checklist"],profile:["ملف الفعالية","Event profile"],ref:["المرجع","Reference"],day:["يوم الفعالية","Event day"],
  name:["اسم الفعالية","Event name"],type:["النوع","Type"],date:["التاريخ والوقت","Date & time"],venue:["المنشأة","Venue"],expected:["الجماهير المتوقعة","Expected attendance"],
  rival:["جماهير متنافسة؟","Rival fans?"],langs:["لغات الجمهور","Audience languages"],risk:["مستوى الخطورة","Risk level"],manager:["مدير الحشود","Crowd manager"],
  types:[["مباراة","حفل/مهرجان","تجمع ديني","أخرى"],["Match","Concert/festival","Religious gathering","Other"]],
@@ -923,7 +937,23 @@ const UI={
  kpiT:["نظام المؤشرات (4 أبعاد)","KPI system (4 dimensions)"],dim:["البُعد","Dimension"],target:["الهدف","Target"],actual:["الفعلي","Actual"],addKpi:["+ مؤشر","+ KPI"],
  dims:[["السلامة","التدفق والسعة","التنسيق","التجربة والشمول"],["Safety","Flow & capacity","Coordination","Experience & inclusion"]],
  glossary:["المصطلحات","Glossary"],compare:["مقارنة VOC / EOC / ICS","VOC / EOC / ICS comparison"],cases:["دروس الكوارث الخمس","Five disaster lessons"],
- guide:["المحتوى التعليمي","Learning content"],gWhat:["ما هو؟","What is it?"],gWhy:["لماذا يهم؟","Why it matters"],gHow:["كيف تنفّذه","How to do it"],gMist:["أخطاء شائعة","Common mistakes"],gItems:["البنود في القائمة","Checklist items"],gOpen:["افتح المرحلة","Open phase"],explain:["شرح","Explain"],gToc:["المحتويات","Contents"],home:["الرئيسية","Home"],tlHint:["مرّر أفقياً لرؤية التسلسل كاملاً ↔","Scroll sideways for the full sequence ↔"],readCase:["اقرأ الحالة كاملة","Read full case"],backRef:["العودة للمرجع","Back to reference"],facts:["الحقائق الأساسية","Key facts"],whatHap:["ماذا حدث","What happened"],timeline:["التسلسل الزمني","Timeline"],causes:["الأسباب","Causes"],courseLink:["الربط بمفاهيم البرنامج","Link to course concepts"],relItems:["بنود القائمة المرتبطة","Related checklist items"],videos:["فيديوهات تعليمية ومرجعية","Educational & reference videos"],ytNote:["الروابط تفتح نتائج بحث يوتيوب محدّثة؛ اختر المصادر الموثوقة (قنوات إخبارية، جهات رسمية، جامعات).","Links open live YouTube search results; prefer trusted channels (news outlets, official bodies, universities)."],sources:["المصادر","Sources"],caseLbl:["دراسة حالة","Case study"],shareCase:["مشاركة رابط الحالة","Share case link"],caseNote:["الملخص مبني على المصادر المذكورة أدناه؛ عند الاستشهاد الرسمي ارجع للتقرير الأصلي.","Summary based on the sources below; for formal citation, refer to the original report."],
+ guide:["المحتوى التعليمي","Learning content"],gWhat:["ما هو؟","What is it?"],gWhy:["لماذا يهم؟","Why it matters"],gHow:["كيف تنفّذه","How to do it"],gMist:["أخطاء شائعة","Common mistakes"],gItems:["البنود في القائمة","Checklist items"],gOpen:["افتح المرحلة","Open phase"],explain:["شرح","Explain"],gToc:["المحتويات","Contents"],home:["الرئيسية","Home"],overview:["نظرة عامة على الجاهزية","Readiness overview"],
+ hTitle:["دليل عملي لمدير الحشود في أي فعالية","A practical guide for the crowd manager at any event"],
+ hLead:["أداة مجانية مبنية على برنامج «إدارة الحشود في الفعاليات الرياضية – مسار مدير الحشود». تساعدك على التعلّم، ثم على بناء خطة عمل كاملة لفعاليتك ومتابعتها حتى يوم الحدث وما بعده.","A free tool based on the 'Crowd Management in Sports Events – Crowd Manager track' programme. It helps you learn, then build a full action plan for your event and follow it through to event day and beyond."],
+ hWhat:["ماذا يمكنك أن تفعل هنا؟","What can you do here?"],
+ hStart:["ابدأ خطة فعالية","Start an event plan"],hStartD:["أنشئ فعالية وامشِ على 6 مراحل: الحوكمة، السعة، المخاطر، الحماية والتواصل، يوم الفعالية، والمراجعة. كل بند بمالك ومهلة.","Create an event and work through 6 phases: governance, capacity, risks, safeguarding and communication, event day, and review. Every item gets an owner and a deadline."],
+ hCont:["تابع خطتك","Continue your plan"],
+ hLearn:["تعلّم المحتوى","Learn the content"],hLearnD:["شرح مبسّط لكل موضوع في القائمة: ما هو، ولماذا يهم، وكيف تنفّذه، والأخطاء الشائعة.","A plain explanation of every checklist topic: what it is, why it matters, how to do it, and common mistakes."],
+ hCases:["ادرس الكوارث الخمس","Study the five disasters"],hCasesD:["هيلزبره، هيسل، لوف باريد، بورسعيد، ستاد دو فرانس: ما حدث، التسلسل الزمني، الأسباب، والدروس.","Hillsborough, Heysel, Love Parade, Port Said, Stade de France: what happened, timeline, causes and lessons."],
+ hRef:["المرجع السريع","Quick reference"],hRefD:["المصطلحات الأساسية ومقارنة VOC وEOC وICS في صفحة واحدة.","Key terms and a VOC / EOC / ICS comparison on one page."],
+ hCap:["احسب السعة الآمنة","Calculate safe capacity"],hCapD:["حاسبة بمعادلات الدليل الأخضر تعطيك السعة المعتمدة والقيد الحاكم.","A Green Guide calculator giving the approved capacity and the governing constraint."],
+ hDay:["وضع يوم الفعالية","Event-day mode"],hDayD:["مستويات الإنذار، مؤقت قرار 5 دقائق، سجل القرارات، ورسائل جاهزة للجمهور.","Alert levels, a 5-minute decision timer, a decision log, and ready public messages."],
+ hHow:["كيف تستخدمه في 3 خطوات","How to use it in 3 steps"],
+ hS1:["تعلّم: اقرأ المحتوى التعليمي ودراسات الحالة.","Learn: read the learning content and case studies."],
+ hS2:["خطّط: أنشئ فعالية واملأ البنود، وحدد مالكاً لكل بند.","Plan: create an event, fill in the items and give each one an owner."],
+ hS3:["شارك ونفّذ: صدّر الملخص أو التقرير الكامل وشاركه مع فريقك، واستخدم وضع يوم الفعالية.","Share and run: export the brief or full report for your team, and use event-day mode."],
+ hPriv:["بياناتك تُحفظ في متصفحك فقط، ولا تُرسل لأي خادم.","Your data stays in your browser only and is never sent to a server."],
+tlHint:["مرّر أفقياً لرؤية التسلسل كاملاً ↔","Scroll sideways for the full sequence ↔"],readCase:["اقرأ الحالة كاملة","Read full case"],backRef:["العودة للمرجع","Back to reference"],facts:["الحقائق الأساسية","Key facts"],whatHap:["ماذا حدث","What happened"],timeline:["التسلسل الزمني","Timeline"],causes:["الأسباب","Causes"],courseLink:["الربط بمفاهيم البرنامج","Link to course concepts"],relItems:["بنود القائمة المرتبطة","Related checklist items"],videos:["فيديوهات تعليمية ومرجعية","Educational & reference videos"],ytNote:["الروابط تفتح نتائج بحث يوتيوب محدّثة؛ اختر المصادر الموثوقة (قنوات إخبارية، جهات رسمية، جامعات).","Links open live YouTube search results; prefer trusted channels (news outlets, official bodies, universities)."],sources:["المصادر","Sources"],caseLbl:["دراسة حالة","Case study"],shareCase:["مشاركة رابط الحالة","Share case link"],caseNote:["الملخص مبني على المصادر المذكورة أدناه؛ عند الاستشهاد الرسمي ارجع للتقرير الأصلي.","Summary based on the sources below; for formal citation, refer to the original report."],
  rootC:["السبب الجذري","Root cause"],sig:["المؤشر المُغفَل","Missed early signal"],toolC:["الأداة لمنع التكرار","Prevention tool"],
  pattern:["النمط المتكرر: فراغ في ملكية القرار + تصميم يسمح بتجاوز السعة + مؤشر لا يصل إلى صاحب القرار.","Recurring pattern: a gap in decision ownership + a design that allows overcapacity + a signal that never reaches the decision owner."],
  golden:["القاعدة الذهبية: عند إعلان الحادث ينتقل القرار الميداني إلى نظام قيادة الحوادث دون ازدواجية في السلطة.","Golden rule: once an incident is declared, field command passes to the Incident Command System without dual authority."],
@@ -946,7 +976,7 @@ const uid=()=>Math.random().toString(36).slice(2,9);
 const tx=o=>L?(o.en||o.ar):(o.ar||o.en);
 const KEY="cmec.v1";
 let store={current:null,events:{},lang:0,theme:"light"};
-let tab="dash";
+let tab="home";
 function load(){try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.events)store=s}catch(e){}}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(store))}catch(e){}}
 function blankEvent(){return{id:uid(),profile:{name:t("untitled"),type:0,date:"",venue:"",expected:"",rival:0,langs:"",risk:1,manager:""},items:{},
@@ -978,23 +1008,28 @@ function raciCheck(row){const c=row.cells;const A=c.filter(x=>x==="A"||x==="A+R"
  const errs=[],warns=[];if(A>1)errs.push(t("eTwoA"));if(A===0)errs.push(t("eNoA"));if(R===0)warns.push(t("wNoR"));if(C>3)warns.push(t("wC"));return{errs,warns}}
 
 /* ================= shell ================= */
-const NAV=()=>[["events",t("events"),"▤"],["dash",t("dash"),"◎"],["profile",t("profile"),"✎"],...PHASES.map((p,i)=>[p.id,tx(p),String(i+1)]),["day",t("day"),"⚑"],["guide",t("guide"),"?"],["ref",t("ref"),"☰"]];
+const NAV=()=>[["home",t("home"),"⌂"],["events",t("events"),"▤"],["dash",t("dash"),"◎"],["profile",t("profile"),"✎"],...PHASES.map((p,i)=>[p.id,tx(p),String(i+1)]),["day",t("day"),"⚑"],["guide",t("guide"),"?"],["ref",t("ref"),"☰"]];
 function shell(){const h=document.documentElement;h.lang=L?"en":"ar";h.dir=L?"ltr":"rtl";h.dataset.theme=store.theme;
  $("#t-title").textContent=t("title");$("#homeTxt").textContent=t("home");$("#homeBtn").title=t("home");$("#homeLink").title=t("home");$("#t-sub").textContent=t("sub");$("#newEv").textContent=t("newEv");$("#langBtn").textContent=L?"ع":"EN";document.title=L?"Crowd Manager Guide | Crowd Management Checklist & Safe Capacity Calculator – CMEC":"دليل مدير الحشود | قائمة تحقق إدارة الحشود والسعة الآمنة – Crowd Manager Checklist";{const c=document.querySelector("link[rel=canonical]");if(c)c.href="https://alioh.github.io/CMEC/"+(L?"?lang=en":"");const md=document.querySelector("meta[name=description]");if(md)md.content=L?"Free crowd manager checklist for sports events: Green Guide safe capacity calculator, RACI matrix, risk assessment, evacuation and emergency planning, and stadium disaster case studies. Arabic and English.":"قائمة تحقق مجانية لمدير الحشود في الفعاليات الرياضية: حاسبة السعة الآمنة (الدليل الأخضر)، مصفوفة RACI، تقييم المخاطر، خطة الإخلاء والطوارئ، ودروس كوارث الملاعب. بالعربية والإنجليزية."}
  $("#eventSel").innerHTML=Object.values(store.events).map(e=>`<option value="${e.id}" ${e.id===store.current?"selected":""}>${esc(e.profile.name)}</option>`).join("");
  nav();$("#foot").innerHTML=`${esc(t("source"))}<br>${esc(t("credit"))} <a href="https://alioh.com" target="_blank" rel="noopener">alioh.com</a>`;render()}
-let refOpen=false,guideOpen=false;
+let refOpen=false,guideOpen=false,clOpen=false,clAuto=true;
 function guideMenu(){return `<ul class="submenu">${PHASES.map((p,i)=>`<li><button data-guide="${p.id}-0">${i+1}. ${esc(tx(p))}</button></li>`).join("")}</ul>`}
 function refMenu(){return `<ul class="submenu"><li><button data-refsec="glossary">${t("glossary")}</button></li><li><button data-refsec="compare">${t("compare")}</button></li><li><button data-refsec="cases">${t("cases")}</button><ul class="submenu cases-sub">${Object.keys(LESSONS).map(k=>`<li><button data-case="${k}" class="${tab==="case:"+k?"on":""}">📌 ${esc(L?LESSONS[k].en:LESSONS[k].ar)}</button></li>`).join("")}</ul></li></ul>`}
 function nav(){const s=stats(ev());
- $("#steps").innerHTML=NAV().map(([k,n,ic],i)=>{const per=s.per[k];const full=per&&per[0]===per[1];
-  const isRef=k==="ref",isG=k==="guide",on=k===tab||(isRef&&tab.startsWith("case:"));
-  return (k==="day"||k==="dash"?"<hr>":"")+`<li><button class="${on?"on":""}" ${/^p\d$/.test(k)?`style="--ph:var(--ph${k.slice(1)})"`:""} ${isRef?`data-reftoggle="1" aria-expanded="${refOpen}"`:isG?`data-gtoggle="1" aria-expanded="${guideOpen}"`:`data-tab="${k}"`}><span class="num ${full?"full":""}">${full?"✓":ic}</span><span class="lbl">${esc(n)}${per?`<br><span class="pc">${per[0]}/${per[1]}</span>`:""}</span>${isRef||isG?`<span class="caret ${(isRef?refOpen:guideOpen)?"open":""}">▾</span>`:""}</button>${isRef&&refOpen?refMenu():""}${isG&&guideOpen?guideMenu():""}</li>`}).join("");
+ const CL=["profile",...PHASES.map(p=>p.id)],inCL=tab==="dash"||CL.includes(tab);if(inCL&&clAuto){clOpen=true;clAuto=false}
+ const item=(k,n,ic,sub)=>{const per=s.per[k];const full=per&&per[0]===per[1];const isRef=k==="ref",isG=k==="guide",isD=k==="dash";
+  const on=k===tab||(isRef&&tab.startsWith("case:"))||(isD&&inCL&&!clOpen);const open=isRef?refOpen:isG?guideOpen:clOpen;
+  const act=isRef?`data-reftoggle="1" aria-expanded="${refOpen}"`:isG?`data-gtoggle="1" aria-expanded="${guideOpen}"`:isD?`data-cltoggle="1" aria-expanded="${clOpen}"`:`data-tab="${k}"`;
+  return `<li><button class="${on?"on":""}" ${/^p\d$/.test(k)?`style="--ph:var(--ph${k.slice(1)})"`:""} ${act}><span class="num ${full?"full":""}">${full?"✓":ic}</span><span class="lbl">${esc(n)}${per?`<br><span class="pc">${per[0]}/${per[1]}</span>`:""}</span>${isRef||isG||isD?`<span class="caret ${open?"open":""}">▾</span>`:""}</button>${sub||""}</li>`};
+ const nv=NAV(),get=k=>nv.find(x=>x[0]===k);
+ const clSub=clOpen?`<ul class="submenu clsub"><li><button data-tab="dash" class="${tab==="dash"?"on":""}">◎ ${t("overview")}</button></li>${CL.map(k=>{const[kk,n,ic]=get(k);return item(kk,n,ic)}).join("")}</ul>`:"";
+ $("#steps").innerHTML=nv.filter(x=>!CL.includes(x[0])).map(([k,n,ic])=>(k==="day"||k==="dash"?"<hr>":"")+item(k,n,ic,k==="dash"?clSub:k==="ref"&&refOpen?refMenu():k==="guide"&&guideOpen?guideMenu():"")).join("");
  const inRef=tab==="ref"||tab.startsWith("case:");$("#chips").innerHTML=NAV().map(([k,n,ic])=>`<button class="${k===tab||(k==="ref"&&inRef)?"on":""}" ${/^p\d$/.test(k)?`style="--ph:var(--ph${k.slice(1)})"`:""} data-tab="${k}">${/\d/.test(ic)?ic+". ":""}${esc(n)}</button>`).join("")+(tab==="guide"?PHASES.map((p,i)=>`<button class="sub" data-guide="${p.id}-0">${i+1}. ${esc(tx(p))}</button>`).join(""):"")+(inRef?Object.keys(LESSONS).map(k=>`<button class="sub ${tab==="case:"+k?"on":""}" data-case="${k}">📌 ${esc(L?LESSONS[k].en:LESSONS[k].ar)}</button>`).join(""):"");
  const on=$("#chips .on");if(on)on.scrollIntoView({inline:"center",block:"nearest"})}
 function shareBtn(kind,label){return `<button class="btn share noprint" data-share="${kind}">⤴ ${label||t("share")}</button>`}
 function render(){const m=$("#main");const e=ev();
- if(tab==="events")m.innerHTML=eventsPage();else if(tab==="dash")m.innerHTML=dash(e);else if(tab==="profile")m.innerHTML=profile(e);else if(tab==="day")m.innerHTML=dayMode(e);else if(tab==="ref")m.innerHTML=reference();else if(tab==="guide")m.innerHTML=guidePage();else if(tab.startsWith("case:"))m.innerHTML=casePage(tab.slice(5));
+ if(tab==="home")m.innerHTML=homePage();else if(tab==="events")m.innerHTML=eventsPage();else if(tab==="dash")m.innerHTML=dash(e);else if(tab==="profile")m.innerHTML=profile(e);else if(tab==="day")m.innerHTML=dayMode(e);else if(tab==="ref")m.innerHTML=reference();else if(tab==="guide")m.innerHTML=guidePage();else if(tab.startsWith("case:"))m.innerHTML=casePage(tab.slice(5));
  else{const ph=PHASES.find(p=>p.id===tab);m.innerHTML=phase(e,ph);ph.tools.forEach(tl=>{const host=document.getElementById("tool-"+tl);if(host)host.innerHTML=TOOLS[tl](e)})}
  if(tab==="p3")drawChain(e)}
 
@@ -1185,6 +1220,21 @@ function guidePage(){const G=k=>GUIDE[k]&&GUIDE[k][L?"en":"ar"];
   <div class="grid2"><div><h4>${t("gHow")}</h4><ul class="clist ok">${d.how.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div><div><h4>${t("gMist")}</h4><ul class="clist">${d.mistakes.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div></div>
   <details class="why"><summary>${t("gItems")} (${g.items.length})</summary><ul class="rel">${g.items.map(it=>`<li><a href="#" data-tab="${p.id}" data-jump="${it[0]}">${it[3]?`<span class="pill crit">⚠ ${t("crit")}</span> `:""}${esc(L?it[2]:it[1])}</a></li>`).join("")}</ul></details></article>`}).join("")}</section>`).join("")}${nextPrev()}`}
 
+function homePage(){const e=ev(),s=stats(e),pct=s.tot?Math.round(s.done*100/s.tot):0,started=s.done>0||(e.profile.name&&e.profile.name!==blankEvent().profile.name);
+ const card=(ic,col,title,desc,attr,cta)=>`<button class="hcard" style="--ph:var(${col})" ${attr}><span class="hic">${ic}</span><b>${title}</b><span>${desc}</span><em>${cta} ${L?"→":"←"}</em></button>`;
+ return `<section class="hero"><div><h1>${t("hTitle")}</h1><p>${t("hLead")}</p>
+ <div class="row"><button class="btn pri big" data-tab="${started?"dash":"profile"}">${started?t("hCont"):t("hStart")}</button><button class="btn big navb" data-gtoggle="1">${t("hLearn")}</button></div>
+ ${started?`<div class="hprog"><span>${esc(e.profile.name)}</span><div class="bar ${pct===100?"okb":""}"><i style="width:${pct}%"></i></div><bdi dir="ltr">${pct}%</bdi></div>`:""}</div></section>
+ <section class="card"><h2>${t("hWhat")}</h2><div class="hgrid">
+ ${card("✎","--ph1",t("hStart"),t("hStartD"),`data-tab="${started?"dash":"profile"}"`,started?t("hCont"):t("hStart"))}
+ ${card("?","--ph2",t("hLearn"),t("hLearnD"),'data-gtoggle="1"',t("hLearn"))}
+ ${card("📌","--ph3",t("hCases"),t("hCasesD"),'data-refsec="cases"',t("hCases"))}
+ ${card("☰","--ph4",t("hRef"),t("hRefD"),'data-refsec="glossary"',t("hRef"))}
+ ${card("▦","--ph6",t("hCap"),t("hCapD"),'data-tab="p2" data-jump-tool="capacity"',t("hCap"))}
+ ${card("⚑","--ph5",t("hDay"),t("hDayD"),'data-tab="day"',t("hDay"))}
+ </div></section>
+ <section class="card"><h2>${t("hHow")}</h2><ol class="hsteps"><li>${t("hS1")}</li><li>${t("hS2")}</li><li>${t("hS3")}</li></ol><p class="small muted" style="margin:10px 0 0">🔒 ${t("hPriv")}</p></section>`}
+
 /* ================= share: report specs ================= */
 function specHeader(e,title){return{title,event:e.profile.name,meta:[e.profile.venue,e.profile.date&&e.profile.date.replace("T"," ")].filter(Boolean).join(" · ")}}
 function capBlocks(e){const c=e.capacity,r=calc(c);return[{type:"stats",items:[[t("hold"),fmt(r.hold)],[t("entry"),fmt(r.entry)],[t("exitC"),fmt(r.exit)],[t("emerg"),fmt(r.emerg)]],gov:t(r.gov||"")},
@@ -1334,6 +1384,7 @@ async function doShare(kind){const s=shareState;if(!s)return;
 /* ================= events ================= */
 document.addEventListener("click",ev_=>{
  const ts=ev_.target.closest("[data-tlscroll]");if(ts){const tl=document.querySelector(".tl");if(tl)tl.scrollBy({left:(+ts.dataset.tlscroll)*(L?1:-1)*440,behavior:"smooth"});return}
+ const ct=ev_.target.closest("[data-cltoggle]");if(ct){const CL=["dash","profile",...PHASES.map(p=>p.id)];if(CL.includes(tab))clOpen=!clOpen;else{clOpen=true;tab="dash";render();window.scrollTo(0,0)}clAuto=false;nav();return}
  const gt=ev_.target.closest("[data-gtoggle]");if(gt){if(tab==="guide")guideOpen=!guideOpen;else{guideOpen=true;tab="guide";render();window.scrollTo(0,0)}nav();return}
  const rt=ev_.target.closest("[data-reftoggle]");if(rt){if(tab==="ref"||tab.startsWith("case:"))refOpen=!refOpen;else{refOpen=true;tab="ref";render();window.scrollTo(0,0)}nav();return}
  const rs=ev_.target.closest("[data-refsec]");if(rs){tab="ref";refOpen=true;nav();render();const el=document.getElementById("ref-"+rs.dataset.refsec);if(el)el.scrollIntoView({block:"start"});return}
@@ -1345,7 +1396,7 @@ document.addEventListener("click",ev_=>{
  if(ev_.target.closest("[data-close]")||ev_.target.id==="modal"){$("#modal").classList.add("hide");$("#modal").innerHTML="";shareState=null;return}
  const b=ev_.target.closest("[data-tab],[data-act],[data-alert],[data-sign],[data-copy],[data-copyen],[data-wamsg],[data-delexit],[data-delrisk],[data-delnode],[data-delloop],[data-delrow],[data-delles],[data-delkpi]");if(!b)return;
  const e=ev();const ds=b.dataset;
- if(ds.tab){ev_.preventDefault();if(location.hash)history.replaceState(null,"",location.pathname+location.search);tab=ds.tab;nav();render();if(ds.jump){const el=document.getElementById("it-"+ds.jump);if(el){el.scrollIntoView({block:"center"});el.querySelector("[data-k=owner]").focus()}}else window.scrollTo(0,0);return}
+ if(ds.tab){ev_.preventDefault();if(location.hash)history.replaceState(null,"",location.pathname+location.search);tab=ds.tab;nav();render();if(ds.jumpTool){const el=document.getElementById("tool-"+ds.jumpTool);if(el){el.scrollIntoView({block:"start"});return}}if(ds.jump){const el=document.getElementById("it-"+ds.jump);if(el){el.scrollIntoView({block:"center"});el.querySelector("[data-k=owner]").focus()}}else window.scrollTo(0,0);return}
  if(ds.delexit!==undefined){e.capacity.exits.splice(+ds.delexit,1);if(!e.capacity.exits.length)e.capacity.exits.push({count:"",width:"",type:66})}
  else if(ds.delrisk!==undefined)e.risks.splice(+ds.delrisk,1);
  else if(ds.delnode!==undefined){const id=e.chain.nodes[+ds.delnode].id;e.chain.nodes.splice(+ds.delnode,1);e.chain.nodes.forEach(n=>n.to=n.to.filter(x=>x!==id));e.chain.loops.forEach(l=>l.ids=l.ids.filter(x=>x!==id));if(e.chain.leverage===id)e.chain.leverage=""}
