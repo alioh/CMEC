@@ -14,26 +14,30 @@
 
 ## نبذة
 
-موقع مجاني بالعربية والإنجليزية يساعد مدير الحشود على **التعلّم** ثم **بناء خطة عمل** لأي فعالية رياضية ومتابعتها حتى يوم الحدث وما بعده. المحتوى مبني على برنامج «إدارة الحشود في الفعاليات الرياضية – مسار مدير الحشود» (معهد إعداد القادة / وزارة الرياضة).
+موقع مجاني بالعربية والإنجليزية يساعد مدير الحشود على **التعلّم** ثم **بناء خطة عمل** لأي فعالية، سواء كانت مباراة أو حفلاً أو مهرجاناً أو معرضاً أو تجمعاً عاماً، ومتابعتها حتى يوم الحدث وما بعده.
+
+أصل المحتوى برنامج «إدارة الحشود في الفعاليات الرياضية – مسار مدير الحشود» (معهد إعداد القادة / وزارة الرياضة)، ولذلك أمثلته ودراسات الحالة من الملاعب. لكن المبادئ نفسها (السعة الآمنة، ملكية القرار، المخاطر، التواصل، الإخلاء) تنطبق على أي فعالية فيها حشود.
 
 **ماذا يمكنك أن تفعل؟**
 - **قائمة التحقق:** 6 مراحل (الحوكمة، السعة والتدفق، المخاطر والطوارئ، الحماية والتواصل، يوم الفعالية، ما بعد الفعالية)، لكل بند مالك ومهلة.
-- **أدوات عملية:** حاسبة السعة الآمنة بمعادلات الدليل الأخضر، مصفوفة RACI، مصفوفة المخاطر وخريطة التبعات ونقطة الرافعة، ووضع يوم الفعالية.
+- **أدوات عملية:** حاسبة السعة الآمنة (معادلات الدليل الأخضر)، مصفوفة RACI، مصفوفة المخاطر وخريطة التبعات ونقطة الرافعة، ووضع يوم الفعالية.
 - **المحتوى التعليمي:** شرح لكل موضوع في القائمة: ما هو، ولماذا يهم، وكيف تنفّذه، والأخطاء الشائعة.
-- **دراسات حالة:** هيلزبره، هيسل، لوف باريد، بورسعيد، ستاد دو فرانس، بتسلسل زمني ومصادر.
+- **دراسات حالة:** كوارث ملاعب ومهرجانات (هيلزبره، هيسل، لوف باريد، بورسعيد، ستاد دو فرانس)، بتسلسل زمني ومصادر.
 - **المشاركة:** رسالة واتساب، صورة، أو PDF، ومشاركة الفعالية كاملة برابط أو ملف.
 
 بياناتك تُحفظ في متصفحك فقط، ولا تُرسل لأي خادم.
 
 ## Overview
 
-A free Arabic/English site that helps a crowd manager **learn** and then **build an action plan** for any sports event, following it through to event day and beyond. Content is based on the "Crowd Management in Sports Events – Crowd Manager track" programme (Leaders Development Institute / Ministry of Sport).
+A free Arabic/English site that helps a crowd manager **learn** and then **build an action plan** for any event, whether a match, concert, festival, exhibition or public gathering, and follow it through to event day and beyond.
+
+The content comes from the "Crowd Management in Sports Events – Crowd Manager track" programme (Leaders Development Institute / Ministry of Sport), so its examples and case studies come from stadiums. The same principles (safe capacity, decision ownership, risk, communication, evacuation) apply to any crowded event.
 
 **What you can do**
 - **Checklist:** 6 phases (governance, capacity and flow, risk and emergency, safeguarding and communication, event day, post-event), with an owner and deadline for each item.
 - **Practical tools:** Green Guide safe-capacity calculator, RACI matrix, risk matrix with a consequence map and leverage point, and event-day mode.
 - **Learning content:** every checklist topic explained: what it is, why it matters, how to do it, and common mistakes.
-- **Case studies:** Hillsborough, Heysel, Love Parade, Port Said, Stade de France, with timelines and sources.
+- **Case studies:** stadium and festival disasters (Hillsborough, Heysel, Love Parade, Port Said, Stade de France), with timelines and sources.
 - **Sharing:** WhatsApp message, image or PDF, and full-event sharing by link or file.
 
 Your data stays in your browser only and is never sent to a server.
