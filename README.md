@@ -1,47 +1,57 @@
-# CMEC – Crowd Manager Event Checklist | قائمة تحقق مدير الحشود
+<p align="center">
+  <img src="logo.svg" alt="CMEC logo" width="96" height="96">
+</p>
 
-**العربية** · [English](#english)
+<h1 align="center">دليل مدير الحشود<br>Crowd Manager Event Checklist (CMEC)</h1>
 
-صفحة ويب تفاعلية تساعد مدير الحشود على بناء خطة عمل أي فعالية رياضية أو جماهيرية ومتابعة جاهزيتها، من الحوكمة قبل الحدث إلى التحسين بعده. المحتوى مبني على برنامج «إدارة الحشود في الفعاليات الرياضية – مسار مدير الحشود».
-
-## المحتوى
-- **القائمة المرجعية (6 مراحل):** الحوكمة والأدوار، السعة والتصميم والتدفق، المخاطر والطوارئ، الحماية والوصول والتواصل والتنسيق، يوم الفعالية، ما بعد الفعالية. البنود الحرجة معلّمة، ولكل بند مالك ومهلة وملاحظة.
-- **حاسبة السعة الآمنة** بمعادلات الدليل الأخضر، وتعطي السعة المعتمدة (الأدنى بين القيود) والقيد الحاكم.
-- **مصفوفة مخاطر** (الاحتمالية × الأثر) مع خريطة حرارية.
-- **خريطة تبعات** تقترح نقطة الرافعة.
-- **منشئ RACI** يتحقق تلقائياً من قاعدة المالك الواحد.
-- **وضع يوم الفعالية:** مستويات الإنذار، إعلان الحادث، سجل قرارات بمؤقت 5 دقائق (OODA)، ورسائل جاهزة للجمهور.
-- **مراجعة ما بعد الحدث:** الدروس المستفادة ومؤشرات الأداء.
-- **إدارة الفعاليات:** فتح وتعديل اسم وتفاصيل كل فعالية، نسخ، حذف، نسخة احتياطية، ومشاركة الفعالية كاملة برابط أو ملف يستوردها الطرف الآخر.
-- **المحتوى التعليمي:** شرح لكل مجموعة بنود (ما هي، لماذا تهم، كيف تنفّذها، أخطاء شائعة)، ولكل بند زر «؟ شرح» ينقلك لشرحه.
-- **قسم مرجعي:** المصطلحات، مقارنة VOC/EOC/ICS، ودروس الكوارث الخمس.
-- **دراسات حالة مفصّلة** (هيلزبره، هيسل، لوف باريد، بورسعيد، ستاد دو فرانس): الحقائق، التسلسل الزمني، الأسباب، الربط بمفاهيم البرنامج، بنود القائمة المرتبطة، فيديوهات ومصادر. كل بند في القائمة يحمل شارة تفتح حالته، ولكل حالة رابط مباشر مثل `#case=H89`.
-
-## الاستخدام
-افتح `index.html` في المتصفح. لا يحتاج خادماً ولا تسجيل دخول. البيانات تُحفظ في متصفحك فقط، ويمكن تصديرها بصيغة JSON أو CSV أو طباعتها PDF.
-تبديل اللغة من زر الشريط العلوي، أو مباشرة عبر الرابط `?lang=en` أو `?lang=ar`.
+<p align="center">
+  <a href="https://alioh.github.io/CMEC/"><b>افتح الموقع / Open the site</b></a>
+  ·
+  <a href="https://alioh.github.io/CMEC/?lang=en">English</a>
+</p>
 
 ---
 
+## نبذة
 
-An interactive single-page tool that helps crowd managers build and track the plan for any sports or public event, from pre-event governance to post-event improvement. Content is based on the *Crowd Management in Sports Events – Crowd Manager track* programme.
+موقع مجاني بالعربية والإنجليزية يساعد مدير الحشود على **التعلّم** ثم **بناء خطة عمل** لأي فعالية رياضية ومتابعتها حتى يوم الحدث وما بعده. المحتوى مبني على برنامج «إدارة الحشود في الفعاليات الرياضية – مسار مدير الحشود» (معهد إعداد القادة / وزارة الرياضة).
 
-**Includes:**
-- A six-phase checklist with critical flags, owners and due dates.
-- A Green Guide safe-capacity calculator.
-- A risk matrix with heat map.
-- A consequence map with a leverage-point suggestion.
-- A RACI builder with single-owner validation.
-- An event-day mode with alert levels, incident declaration, a 5-minute OODA decision log and ready public messages.
-- A post-event review with lessons learned and KPIs.
-- An events manager: open, rename, edit, duplicate, delete, back up, and share a full event by link or file for someone else to import.
-- A topic guide explaining every checklist group (what, why, how, common mistakes), with an «Explain» button on each item.
-- A reference glossary.
-- Detailed case studies (Hillsborough, Heysel, Love Parade, Port Said, Stade de France): facts, timeline, causes, course concepts, related checklist items, videos and sources. Checklist items carry a badge that opens their case; each case has a direct link such as `#case=H89`.
+**ماذا يمكنك أن تفعل؟**
+- **القائمة المرجعية:** 6 مراحل (الحوكمة، السعة والتدفق، المخاطر والطوارئ، الحماية والتواصل، يوم الفعالية، ما بعد الفعالية)، لكل بند مالك ومهلة.
+- **أدوات عملية:** حاسبة السعة الآمنة بمعادلات الدليل الأخضر، مصفوفة RACI، مصفوفة المخاطر وخريطة التبعات ونقطة الرافعة، ووضع يوم الفعالية.
+- **المحتوى التعليمي:** شرح لكل موضوع في القائمة: ما هو، ولماذا يهم، وكيف تنفّذه، والأخطاء الشائعة.
+- **دراسات حالة:** هيلزبره، هيسل، لوف باريد، بورسعيد، ستاد دو فرانس، بتسلسل زمني ومصادر.
+- **المشاركة:** رسالة واتساب، صورة، أو PDF، ومشاركة الفعالية كاملة برابط أو ملف.
 
-**Use:** open `index.html` in a browser. No server and no login are needed. Data stays in your browser's local storage, and you can export it as JSON or CSV or print it to PDF. Switch language from the header, or link directly with `?lang=en` or `?lang=ar`.
+بياناتك تُحفظ في متصفحك فقط، ولا تُرسل لأي خادم.
+
+## Overview
+
+A free Arabic/English site that helps a crowd manager **learn** and then **build an action plan** for any sports event, following it through to event day and beyond. Content is based on the "Crowd Management in Sports Events – Crowd Manager track" programme (Leaders Development Institute / Ministry of Sport).
+
+**What you can do**
+- **Checklist:** 6 phases (governance, capacity and flow, risk and emergency, safeguarding and communication, event day, post-event), with an owner and deadline for each item.
+- **Practical tools:** Green Guide safe-capacity calculator, RACI matrix, risk matrix with a consequence map and leverage point, and event-day mode.
+- **Learning content:** every checklist topic explained: what it is, why it matters, how to do it, and common mistakes.
+- **Case studies:** Hillsborough, Heysel, Love Parade, Port Said, Stade de France, with timelines and sources.
+- **Sharing:** WhatsApp message, image or PDF, and full-event sharing by link or file.
+
+Your data stays in your browser only and is never sent to a server.
 
 ## Files
-- `index.html`: the complete page (data, styles and script in one file).
-- `logo.svg`, `og.png`: logo and social preview image.
-- `robots.txt`, `sitemap.xml`: search engine files.
+
+| File | Purpose |
+|---|---|
+| `index.html` | The complete site (data, styles and script in one file) |
+| `logo.svg`, `og.png` | Logo and social preview image |
+| `robots.txt`, `sitemap.xml` | Search engine files |
+
+Use `?lang=en` or `?lang=ar` to open in a specific language.
+
+## AI Disclosure
+
+This application was built using AI assistance. While the logic and scaffolding were generated by AI, the architecture, prompt engineering, and final reviews were guided by a human.
+
+---
+
+<p align="center">Built as a reference by <a href="https://alioh.com">alioh.com</a></p>
