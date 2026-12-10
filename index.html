@@ -153,7 +153,7 @@ textarea{min-height:70px;resize:vertical}
 .kpi.hero{background:var(--primary);border-color:var(--primary);color:var(--onprimary)}.kpi.hero .k{color:inherit;opacity:.85}
 /* checklist */
 details.grp{border:1px solid var(--line);border-radius:12px;margin:10px 0;background:var(--surface)}
-details.grp>summary{cursor:pointer;font-weight:600;padding:12px 14px;list-style:none;display:flex;justify-content:space-between;gap:8px;align-items:center}
+details.grp>summary{cursor:pointer;font-weight:600;padding:12px 14px;list-style:none;display:flex;gap:10px;align-items:center}details.grp>summary>span:first-child{flex:1;min-width:0}details.grp>summary>.pill{flex:none;min-width:52px;text-align:center}details.grp>summary::after{flex:none;width:12px;text-align:center}
 details.grp>summary::-webkit-details-marker{display:none}
 details.grp>summary::after{content:"▾";color:var(--muted);transition:transform .2s}
 details.grp:not([open])>summary::after{transform:rotate(90deg)}
@@ -1155,7 +1155,7 @@ TOOLS.raci=e=>{const r=e.raci;let E=0,W=0;const checks=r.rows.map(x=>{const k=ra
  const opts=["","R","A","C","I","A+R"];
  return toolHead("🧩",t("raciT"),"raci")+`<p class="small" style="margin-top:0"><b>R</b> ${L?"Responsible":"المنفّذ"} · <b>A</b> ${L?"Accountable (one only)":"مالك القرار (واحد فقط)"} · <b>C</b> ${L?"Consulted before":"يُستشار قبل"} · <b>I</b> ${L?"Informed after":"يُبلَّغ بعد"}</p>
  <div class="banner ${E?"lvl-red":W?"lvl-orange":"lvl-green"}">${E||W?`${E} ${t("errors")} · ${W} ${t("warnings")}`:"✓ "+t("okRaci")}</div>
- <div class="scroll" style="margin-top:10px"><table class="raci"><tr><th>${t("decision")}</th>${r.parties.map((p,j)=>`<th><div class="pth"><input data-party="${j}" value="${esc(tx(p))}" aria-label="party" style="min-width:96px">${r.parties.length>1?`<button class="btn x pdel" data-delparty="${j}" title="${t("delParty")}" aria-label="${t("delParty")}">✕</button>`:""}</div></th>`).join("")}<th></th></tr>
+ <div class="scroll" style="margin-top:10px"><table class="raci"><tr><th>${t("decision")}</th>${r.parties.map((p,j)=>`<th><div class="pth"><input data-party="${j}" value="${esc(tx(p))}" aria-label="party" style="min-width:128px">${r.parties.length>1?`<button class="btn x pdel" data-delparty="${j}" title="${t("delParty")}" aria-label="${t("delParty")}">✕</button>`:""}</div></th>`).join("")}<th></th></tr>
  ${r.rows.map((row,i)=>`<tr><td><input data-rrow="${i}" value="${esc(tx(row))}">${[...checks[i].errs.map(x=>`<div class="small" style="color:var(--red)">${x}</div>`),...checks[i].warns.map(x=>`<div class="small" style="color:var(--orange)">${x}</div>`)].join("")}</td>
  ${row.cells.map((v,j)=>`<td><select data-cell="${i},${j}" data-v="${v}" aria-label="RACI">${opts.map(o=>`<option ${o===v?"selected":""}>${o}</option>`).join("")}</select></td>`).join("")}<td><button class="btn x" data-delrow="${i}">✕</button></td></tr>`).join("")}</table></div>
  <div class="row" style="margin-top:8px"><button class="btn" data-act="addRow">${t("addRow")}</button><button class="btn" data-act="addParty">${t("addParty")}</button></div>
