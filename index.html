@@ -82,7 +82,7 @@ textarea{min-height:70px;resize:vertical}
 .lvl-red{background:var(--red-bg);color:var(--red)}.lvl-orange{background:var(--orange-bg);color:var(--orange)}.lvl-yellow{background:var(--yellow-bg);color:var(--yellow)}.lvl-green{background:var(--green-bg);color:var(--green)}
 .banner{padding:12px 14px;border-radius:12px;font-size:14px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 .kpi{display:flex;flex-direction:column;gap:4px;padding:14px;border-radius:12px;background:var(--surface2);border:1px solid var(--line);min-width:0}
-.kpi .k{font-size:12.5px;color:var(--muted);font-weight:500}.kpi b{font-size:24px;line-height:1.2}
+.kpi .k{font-size:12.5px;color:var(--muted);font-weight:500}.kpi>b{font-size:24px;line-height:1.2}
 .kpi.gov{border:2px solid var(--primary2);background:var(--primary-soft)}
 .kpi.hero{background:var(--primary);border-color:var(--primary);color:var(--onprimary)}.kpi.hero .k{color:inherit;opacity:.85}
 /* checklist */
@@ -119,6 +119,13 @@ td input,td select{min-height:36px;padding:6px 8px;font-size:13.5px}
 .heat{display:grid;grid-template-columns:24px repeat(5,minmax(38px,1fr));gap:4px;max-width:360px;direction:ltr}
 .heat div{min-height:42px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;text-align:center}
 .heat .ax{background:none;color:var(--muted);min-height:20px}
+.cases{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+.case{border:1px solid var(--line);border-radius:12px;padding:14px;background:var(--surface2);display:flex;flex-direction:column}
+.case h4{margin:0 0 10px;font-size:16px;color:var(--primary)}
+.case dl{margin:0;display:grid;gap:2px}
+.case dt{font-size:12px;color:var(--muted);font-weight:600;margin-top:6px}
+.case dd{margin:0;font-size:14px;font-weight:500;color:var(--ink)}
+.case p{margin:12px 0 0;padding-top:10px;border-top:1px dashed var(--line);font-size:13.5px;color:var(--ink2);line-height:1.6}
 /* day mode */
 .alerts{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
 .alerts button{border:2px solid transparent;border-radius:12px;padding:14px 6px;font-weight:700;cursor:pointer;font-size:15px}
@@ -767,8 +774,9 @@ function tick(){const el=document.getElementById("timer");if(!el||!draft)return;
 function reference(){return `<section class="card"><h2>${t("ref")}</h2><input id="gSearch" placeholder="${t("search")}" style="max-width:340px;margin:8px 0"><h3>${t("glossary")}</h3>
  <div>${GLOSSARY.map(g=>`<div class="gl" style="padding:10px 0;border-top:1px solid var(--line)"><b>${esc(g[0])}</b><div class="muted">${esc(g[1+L])}</div></div>`).join("")}</div></section>
  <section class="card"><h3 style="margin-top:0">${t("compare")}</h3><div class="scroll"><table><tr><th></th><th>VOC</th><th>EOC</th><th>ICS</th></tr>${COMPARE.map(r=>`<tr><th>${esc(r[L])}</th><td>${esc(r[2+L])}</td><td>${esc(r[4+L])}</td><td>${esc(r[6+L])}</td></tr>`).join("")}</table></div></section>
- <section class="card"><h3 style="margin-top:0">${t("cases")}</h3><div class="grid">${Object.values(LESSONS).map(c=>`<div class="kpi"><b style="font-size:16px">${esc(L?c.en:c.ar)}</b><span class="small"><b>${t("rootC")}:</b> ${esc(L?c.rootEn:c.rootAr)}</span>
- <span class="small"><b>${t("sig")}:</b> ${esc(L?c.sigEn:c.sigAr)}</span><span class="small"><b>${t("toolC")}:</b> ${esc(L?c.toolEn:c.toolAr)}</span><span class="small muted">${esc(L?c.lessonEn:c.lessonAr)}</span></div>`).join("")}</div>
+ <section class="card"><h3 style="margin-top:0">${t("cases")}</h3><div class="cases">${Object.values(LESSONS).map(c=>`<article class="case"><h4>${esc(L?c.en:c.ar)}</h4>
+ <dl><dt>${t("rootC")}</dt><dd>${esc(L?c.rootEn:c.rootAr)}</dd><dt>${t("sig")}</dt><dd>${esc(L?c.sigEn:c.sigAr)}</dd><dt>${t("toolC")}</dt><dd>${esc(L?c.toolEn:c.toolAr)}</dd></dl>
+ <p>${esc(L?c.lessonEn:c.lessonAr)}</p></article>`).join("")}</div>
  <div class="banner lvl-orange" style="margin-top:12px">${t("pattern")}</div></section>${nextPrev()}`}
 
 /* ================= share: report specs ================= */
