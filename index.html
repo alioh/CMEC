@@ -1172,7 +1172,7 @@ function guidePage(){const G=k=>GUIDE[k]&&GUIDE[k][L?"en":"ar"];
  <p class="muted" style="margin-top:0"><b>${t("goal")}:</b> ${esc(L?p.goalEn:p.goalAr)}</p>
  ${p.groups.map((g,gi)=>{const k=p.id+"-"+gi,d=G(k);if(!d)return"";return `<article class="gsec" id="g-${k}"><h3>${esc(tx(g))}</h3>
   <div class="gwhat"><b>${t("gWhat")}</b> ${esc(d.what)}</div><div class="gwhy"><b>${t("gWhy")}</b> ${esc(d.why)}</div>
-  <div class="grid2"><div><h4>${t("gHow")}</h4><ol class="clist ok">${d.how.map(x=>`<li>${esc(x)}</li>`).join("")}</ol></div><div><h4>${t("gMist")}</h4><ul class="clist">${d.mistakes.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div></div>
+  <div class="grid2"><div><h4>${t("gHow")}</h4><ul class="clist ok">${d.how.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div><div><h4>${t("gMist")}</h4><ul class="clist">${d.mistakes.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div></div>
   <details class="why"><summary>${t("gItems")} (${g.items.length})</summary><ul class="rel">${g.items.map(it=>`<li><a href="#" data-tab="${p.id}" data-jump="${it[0]}">${it[3]?`<span class="pill crit">${t("crit")}</span> `:""}${esc(L?it[2]:it[1])}</a></li>`).join("")}</ul></details></article>`}).join("")}</section>`).join("")}${nextPrev()}`}
 
 /* ================= share: report specs ================= */
