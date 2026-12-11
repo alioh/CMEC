@@ -25,7 +25,7 @@
 - **دراسات حالة:** كوارث ملاعب ومهرجانات (هيلزبره، هيسل، لوف باريد، بورسعيد، ستاد دو فرانس)، بتسلسل زمني ومصادر.
 - **المشاركة:** رسالة واتساب، صورة، أو PDF، ومشاركة الفعالية كاملة برابط أو ملف.
 
-بياناتك تُحفظ في متصفحك فقط، ولا تُرسل لأي خادم.
+بيانات خططك تُحفظ في متصفحك فقط، ولا تُرسل لأي خادم. يستخدم الموقع Google Analytics لإحصاء الزيارات فقط.
 
 ## Overview
 
@@ -40,7 +40,7 @@ The content comes from the "Crowd Management in Sports Events – Crowd Manager 
 - **Case studies:** stadium and festival disasters (Hillsborough, Heysel, Love Parade, Port Said, Stade de France), with timelines and sources.
 - **Sharing:** WhatsApp message, image or PDF, and full-event sharing by link or file.
 
-Your data stays in your browser only and is never sent to a server.
+Your plan data stays in your browser only and is never sent to a server. The site uses Google Analytics only to count visits.
 
 ## Files
 
