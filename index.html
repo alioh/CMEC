@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0f3d63">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NXDBXQYVGG"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-NXDBXQYVGG',{send_page_view:false});</script>
 <title>دليل مدير الحشود | قائمة تحقق إدارة الحشود والسعة الآمنة – Crowd Manager Checklist</title>
 <meta name="description" content="قائمة تحقق مجانية لمدير الحشود في أي فعالية (رياضية، حفلات، مهرجانات، معارض، تجمعات): حاسبة السعة الآمنة، مصفوفة RACI، تقييم المخاطر، خطة الإخلاء والطوارئ، ودروس كوارث الحشود. بالعربية والإنجليزية.">
 <meta name="keywords" content="إدارة الحشود, مدير الحشود, قائمة تحقق إدارة الحشود, إدارة الحشود في الفعاليات, السعة الآمنة, حساب السعة الآمنة, الدليل الأخضر, مصفوفة RACI, تقييم المخاطر, خطة الإخلاء, سلامة الفعاليات, تنظيم الفعاليات, crowd safety, crowd management, crowd manager checklist, safe capacity calculator, Green Guide, event safety">
@@ -961,7 +963,7 @@ const UI={
  hS1:["تعلّم: اقرأ المحتوى التعليمي ودراسات الحالة.","Learn: read the learning content and case studies."],
  hS2:["خطّط: أنشئ فعالية واملأ البنود، وحدد مالكاً لكل بند.","Plan: create an event, fill in the items and give each one an owner."],
  hS3:["شارك ونفّذ: صدّر الملخص أو التقرير الكامل وشاركه مع فريقك، واستخدم وضع يوم الفعالية.","Share and run: export the brief or full report for your team, and use event-day mode."],
- hPriv:["بياناتك تُحفظ في متصفحك فقط، ولا تُرسل لأي خادم.","Your data stays in your browser only and is never sent to a server."],
+ hPriv:["بيانات خططك تُحفظ في متصفحك فقط ولا تُرسل لأي خادم. يستخدم الموقع Google Analytics لإحصاء الزيارات فقط.","Your plan data stays in your browser only and is never sent to a server. The site uses Google Analytics only to count visits."],
 tlHint:["مرّر أفقياً لرؤية التسلسل كاملاً ↔","Scroll sideways for the full sequence ↔"],readCase:["اقرأ الحالة كاملة","Read full case"],backRef:["العودة للمرجع","Back to reference"],facts:["الحقائق الأساسية","Key facts"],whatHap:["ماذا حدث","What happened"],timeline:["التسلسل الزمني","Timeline"],causes:["الأسباب","Causes"],courseLink:["الربط بمفاهيم البرنامج","Link to course concepts"],relItems:["بنود القائمة المرتبطة","Related checklist items"],videos:["فيديوهات تعليمية ومرجعية","Educational & reference videos"],ytNote:["الروابط تفتح نتائج بحث يوتيوب محدّثة؛ اختر المصادر الموثوقة (قنوات إخبارية، جهات رسمية، جامعات).","Links open live YouTube search results; prefer trusted channels (news outlets, official bodies, universities)."],sources:["المصادر","Sources"],caseLbl:["دراسة حالة","Case study"],shareCase:["مشاركة رابط الحالة","Share case link"],caseNote:["الملخص مبني على المصادر المذكورة أدناه؛ عند الاستشهاد الرسمي ارجع للتقرير الأصلي.","Summary based on the sources below; for formal citation, refer to the original report."],
  rootC:["السبب الجذري","Root cause"],sig:["المؤشر المُغفَل","Missed early signal"],toolC:["الأداة لمنع التكرار","Prevention tool"],
  pattern:["النمط المتكرر: فراغ في ملكية القرار + تصميم يسمح بتجاوز السعة + مؤشر لا يصل إلى صاحب القرار.","Recurring pattern: a gap in decision ownership + a design that allows overcapacity + a signal that never reaches the decision owner."],
@@ -1038,7 +1040,8 @@ function nav(){const s=stats(ev());
  const inRef=tab==="ref"||tab.startsWith("case:");$("#chips").innerHTML=NAV().map(([k,n,ic])=>`<button class="${k===tab||(k==="ref"&&inRef)?"on":""}" ${/^p\d$/.test(k)?`style="--ph:var(--ph${k.slice(1)})"`:k==="day"?`style="--ph:var(--ph7)"`:""} data-tab="${k}">${/\d/.test(ic)?ic+". ":""}${esc(n)}</button>`).join("")+(tab==="guide"?PHASES.map((p,i)=>`<button class="sub" data-guide="${p.id}-0">${i+1}. ${esc(tx(p))}</button>`).join(""):"")+(inRef?Object.keys(LESSONS).map(k=>`<button class="sub ${tab==="case:"+k?"on":""}" data-case="${k}">📌 ${esc(L?LESSONS[k].en:LESSONS[k].ar)}</button>`).join(""):"");
  const on=$("#chips .on");if(on)on.scrollIntoView({inline:"center",block:"nearest"})}
 function shareBtn(kind,label){return `<button class="btn share noprint" data-share="${kind}">⤴ ${label||t("share")}</button>`}
-function render(){try{sessionStorage.setItem("cmec.tab",tab)}catch(x){}const m=$("#main");const e=ev();
+let lastPV=null;function trackView(){if(tab===lastPV||typeof gtag!=="function")return;lastPV=tab;try{gtag("event","page_view",{page_title:(tab.startsWith("case:")?"case "+tab.slice(5):tab)+" | CMEC",page_location:location.origin+location.pathname+"#/"+tab.replace(":","/"),language:L?"en":"ar"})}catch(x){}}
+function render(){try{sessionStorage.setItem("cmec.tab",tab)}catch(x){}trackView();const m=$("#main");const e=ev();
  if(tab==="home")m.innerHTML=homePage();else if(tab==="events")m.innerHTML=eventsPage();else if(tab==="dash")m.innerHTML=dash(e);else if(tab==="profile")m.innerHTML=profile(e);else if(tab==="day")m.innerHTML=dayMode(e);else if(tab==="ref")m.innerHTML=reference();else if(tab==="guide")m.innerHTML=guidePage();else if(tab.startsWith("case:"))m.innerHTML=casePage(tab.slice(5));
  else{const ph=PHASES.find(p=>p.id===tab);m.innerHTML=phase(e,ph);ph.tools.forEach(tl=>{const host=document.getElementById("tool-"+tl);if(host)host.innerHTML=TOOLS[tl](e)})}
  if(tab==="p3")drawChain(e)}
