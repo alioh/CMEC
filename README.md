@@ -22,6 +22,7 @@
 - **قائمة التحقق:** 6 مراحل (الحوكمة، السعة والتدفق، المخاطر والطوارئ، الحماية والتواصل، يوم الفعالية، ما بعد الفعالية)، لكل بند مالك ومهلة.
 - **أدوات عملية:** حاسبة السعة الآمنة (معادلات الدليل الأخضر)، مصفوفة RACI، مصفوفة المخاطر وخريطة التبعات ونقطة الرافعة، ووضع يوم الفعالية مع أزرار اتصال وواتساب مباشرة لكل جهة حسب RACI.
 - **المحتوى التعليمي:** شرح لكل موضوع في القائمة: ما هو، ولماذا يهم، وكيف تنفّذه، والأخطاء الشائعة.
+- **اختبر نفسك:** أسئلة تدريبية على أهم أفكار البرنامج (صح/خطأ، اختيار من متعدد، تمرين RACI، ودراسة حالة للسعة والمخاطر ونقطة الرافعة) مع الإجابة والتعليل.
 - **دراسات حالة:** كوارث ملاعب ومهرجانات (هيلزبره، هيسل، لوف باريد، بورسعيد، ستاد دو فرانس)، بتسلسل زمني ومصادر.
 - **المشاركة:** رسالة واتساب، صورة، أو PDF، ومشاركة الفعالية كاملة برابط أو ملف.
 
@@ -37,6 +38,7 @@ The content comes from the "Crowd Management in Sports Events – Crowd Manager 
 - **Checklist:** 6 phases (governance, capacity and flow, risk and emergency, safeguarding and communication, event day, post-event), with an owner and deadline for each item.
 - **Practical tools:** Green Guide safe-capacity calculator, RACI matrix, risk matrix with a consequence map and leverage point, and event-day mode with direct call and WhatsApp buttons for each agency by RACI.
 - **Learning content:** every checklist topic explained: what it is, why it matters, how to do it, and common mistakes.
+- **Test yourself:** practice questions on the programme's key ideas (true/false, multiple choice, a RACI exercise, and a capacity, risk and leverage case study) with answers and reasoning.
 - **Case studies:** stadium and festival disasters (Hillsborough, Heysel, Love Parade, Port Said, Stade de France), with timelines and sources.
 - **Sharing:** WhatsApp message, image or PDF, and full-event sharing by link or file.
 
