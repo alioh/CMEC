@@ -48,8 +48,6 @@ The site is static (GitHub Pages). Every page exists in Arabic (`/CMEC/…`) and
 
 To rebuild after a change: `cd src && python3 build.py` (needs Python 3 and Node.js). It writes the generated files to the repository root. Update `MODIFIED` in `build.py` when page text changes.
 
-Suggested GitHub topics: `crowd-management`, `crowd-safety`, `event-management`, `safety-checklist`, `risk-assessment`, `saudi-arabia`, `arabic`.
-
 ## Disclaimer
 
 The site supports planning and learning; it does not replace official regulations or the approval of the competent safety authority for any capacity or plan.
