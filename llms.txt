@@ -1,0 +1,50 @@
+# CMEC – Crowd Manager Event Checklist (دليل مدير الحشود)
+
+> A free, bilingual (Arabic/English) web tool for crowd managers at any event: a six-phase crowd management checklist, a safe capacity calculator based on the Green Guide method, a RACI matrix, risk assessment, evacuation planning, an event-day mode and lessons from crowd disasters. Plans are stored only in the user's browser.
+
+> أداة ويب مجانية بالعربية والإنجليزية لمدير الحشود في أي فعالية: قائمة تحقق من ست مراحل، وحاسبة السعة الآمنة بطريقة الدليل الأخضر، ومصفوفة RACI، وتقييم المخاطر، وخطة الإخلاء، ووضع يوم الفعالية، ودروس كوارث الحشود. تُحفظ الخطط في متصفح المستخدم فقط.
+
+Author: Ali Alohali (https://alioh.com). Last updated: 2026-12-23. Source code: https://github.com/alioh/CMEC
+
+## Pages (English)
+
+- [Home](https://alioh.github.io/CMEC/en/): Free Arabic/English tool for crowd managers at any event: a 6-phase checklist, Green Guide safe capacity calculator, RACI matrix, risk assessment, evacuation plan, event-day mode and lessons from crowd disasters.
+- [Checklist](https://alioh.github.io/CMEC/en/checklist/): Interactive crowd manager checklist in 6 phases: governance and roles, safe capacity and flow, risk and emergency, safeguarding and communication, event day, and post-event review, with an owner and due date for every item.
+- [Safe capacity calculator](https://alioh.github.io/CMEC/en/capacity-calculator/): Calculate the safe capacity of a stadium or event venue with the Green Guide method: holding, entry, exit and emergency evacuation capacity, with the formulas and a worked example. Free, in English and Arabic.
+- [RACI matrix](https://alioh.github.io/CMEC/en/raci-matrix/): Build a RACI matrix for event decisions: who is Responsible, Accountable, Consulted and Informed, with automatic checks for dual authority and responsibility gaps, and contact numbers for every agency.
+- [Risk assessment](https://alioh.github.io/CMEC/en/risk-assessment/): Assess event risks in five steps: context, identifying risks across five categories, score = likelihood × impact, colour priority, and controls with an owner; then map consequences and find the leverage point.
+- [Evacuation & emergency plan](https://alioh.github.io/CMEC/en/evacuation-plan/): Plan your event evacuation: calculate emergency evacuation capacity from exit widths and evacuation time, follow the four-stage evacuation protocol, set who owns partial and full evacuation, and check emergency plan readiness.
+- [Event day](https://alioh.github.io/CMEC/en/event-day/): Crowd manager tools for event day: four colour alert levels, incident declaration, a 5-minute OODA decision timer, a time-stamped decision log, behaviour signs, ready-made messages and direct contact with agencies.
+- [Disaster lessons](https://alioh.github.io/CMEC/en/crowd-disasters/): Six crowd disaster case studies: Hillsborough 1989, Heysel 1985, Love Parade 2010, Port Said 2012, Stade de France 2022 and Itaewon 2022: what happened, timeline, causes and the lesson for crowd managers.
+- [Self-test](https://alioh.github.io/CMEC/en/quiz/): Crowd management practice questions: true/false and multiple choice, descriptive questions with model answers, a RACI exercise and a case study on safe capacity, risks and the leverage point.
+- [About](https://alioh.github.io/CMEC/en/about/): About the Crowd Manager Event Checklist (CMEC): who built it, the training programme and sources it is based on, last updated date, disclaimer and privacy.
+
+## الصفحات (العربية)
+
+- [الرئيسية](https://alioh.github.io/CMEC/): أداة مجانية بالعربية والإنجليزية لمدير الحشود في أي فعالية: قائمة تحقق من 6 مراحل، حاسبة السعة الآمنة بطريقة الدليل الأخضر، مصفوفة RACI، تقييم المخاطر، خطة الإخلاء، وضع يوم الفعالية، ودروس كوارث الحشود.
+- [قائمة التحقق](https://alioh.github.io/CMEC/checklist/): قائمة تحقق تفاعلية لمدير الحشود من 6 مراحل: الحوكمة والأدوار، السعة الآمنة والتدفق، المخاطر والطوارئ، الحماية والتواصل، يوم الفعالية، ومراجعة ما بعد الحدث، مع مالك وموعد لكل بند.
+- [حاسبة السعة الآمنة](https://alioh.github.io/CMEC/capacity-calculator/): احسب السعة الآمنة لملعب أو منشأة فعاليات بطريقة الدليل الأخضر: سعة الاستيعاب وسعة الدخول وسعة الخروج وسعة الإخلاء الطارئ، مع المعادلات ومثال محسوب. مجانية بالعربية والإنجليزية.
+- [مصفوفة RACI](https://alioh.github.io/CMEC/raci-matrix/): ابنِ مصفوفة RACI لقرارات الفعالية: من ينفّذ ومن يملك القرار ومن يُستشار ومن يُبلَّغ، مع فحص تلقائي لازدواجية السلطة وفجوات المسؤولية وأرقام تواصل لكل جهة.
+- [تقييم المخاطر](https://alioh.github.io/CMEC/risk-assessment/): قيّم مخاطر فعاليتك بخمس خطوات: السياق، حصر المخاطر عبر خمس فئات، الدرجة = الاحتمالية × الأثر، الأولوية بالألوان، والضوابط ومالكها، ثم ارسم خريطة التبعات وحدد نقطة الرافعة.
+- [خطة الإخلاء والطوارئ](https://alioh.github.io/CMEC/evacuation-plan/): خطط لإخلاء فعاليتك: احسب سعة الإخلاء الطارئ من عرض المخارج وزمن الإخلاء، واتبع بروتوكول الإخلاء بأربع مراحل، وحدد من يملك قرار الإخلاء الجزئي والشامل، وجاهزية خطة الطوارئ.
+- [يوم الفعالية](https://alioh.github.io/CMEC/event-day/): أدوات مدير الحشود يوم الفعالية: مستويات إنذار بأربعة ألوان، إعلان الحادث، مؤقت قرار OODA خلال 5 دقائق، سجل قرارات مؤرخ، علامات السلوك، ورسائل جاهزة واتصال مباشر بالجهات.
+- [دروس الكوارث](https://alioh.github.io/CMEC/crowd-disasters/): ست حالات دراسية لكوارث الحشود: هيلزبره 1989، هيسل 1985، لوف باريد 2010، بورسعيد 2012، ستاد دو فرانس 2022، وإيتايوون 2022: ما حدث، الخط الزمني، الأسباب، والدرس لمدير الحشود.
+- [اختبر نفسك](https://alioh.github.io/CMEC/quiz/): أسئلة تدريبية في إدارة الحشود: صح وخطأ واختيار من متعدد، وأسئلة وصفية بإجابات نموذجية، وتمرين RACI، ودراسة حالة لحساب السعة والمخاطر ونقطة الرافعة.
+- [عن الموقع](https://alioh.github.io/CMEC/about/): عن دليل مدير الحشود (CMEC): من بناه، والبرنامج التدريبي والمصادر التي بُني عليها، وتاريخ آخر تحديث، وإخلاء المسؤولية، والخصوصية.
+
+## Sources
+
+- Guide to Safety at Sports Grounds (“Green Guide”), sixth edition, Sports Grounds Safety Authority (SGSA), 2018: https://sgsa.org.uk/green-guide/
+- SGSA – Calculating safe capacity: https://sgsa.org.uk/calculating-safe-capacity
+- “Crowd Management in Sports Events – Crowd Manager track” programme, Leaders Development Institute / Ministry of Sport, Saudi Arabia (training material, not publicly available)
+- Still et al. (2020): the DIM-ICE crowd risk model: https://e-space.mmu.ac.uk/625559/
+- Fruin (1971): Designing for Pedestrians – a Level-of-Service concept: https://trid.trb.org/view.aspx?id=116491
+- University of Sussex: effects of social identity on mass emergency evacuation: https://www.sussex.ac.uk/research/labs/crowds-and-identities/projects/esrc
+
+## Disclaimer
+
+This site supports planning and learning. It does not replace official regulations, or the approval of the competent safety authority (such as civil defence, security agencies and venue management) for any capacity or plan. Figures produced by the tools are estimates and depend on the accuracy of the data entered.
+
+الموقع أداة مساعدة للتخطيط والتعلّم، ولا يُغني عن الأنظمة واللوائح الرسمية ولا عن اعتماد الجهة المختصة بالسلامة (مثل الدفاع المدني والجهات الأمنية وإدارة المنشأة) لأي سعة أو خطة. الأرقام التي تحسبها الأدوات تقديرية وتعتمد على صحة البيانات المدخلة.
+
+Full text: https://alioh.github.io/CMEC/llms-full.txt

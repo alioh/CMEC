@@ -1,0 +1,1568 @@
+# CMEC – Crowd Manager Event Checklist (دليل مدير الحشود)
+
+> A free, bilingual (Arabic/English) web tool for crowd managers at any event: a six-phase crowd management checklist, a safe capacity calculator based on the Green Guide method, a RACI matrix, risk assessment, evacuation planning, an event-day mode and lessons from crowd disasters. Plans are stored only in the user's browser.
+
+> أداة ويب مجانية بالعربية والإنجليزية لمدير الحشود في أي فعالية: قائمة تحقق من ست مراحل، وحاسبة السعة الآمنة بطريقة الدليل الأخضر، ومصفوفة RACI، وتقييم المخاطر، وخطة الإخلاء، ووضع يوم الفعالية، ودروس كوارث الحشود. تُحفظ الخطط في متصفح المستخدم فقط.
+
+Author: Ali Alohali (https://alioh.com). Last updated: 2026-12-23. Source code: https://github.com/alioh/CMEC
+
+
+
+# Crowd Management Checklist for Events – Safe Capacity, RACI & Risk | Crowd Manager Checklist
+URL: https://alioh.github.io/CMEC/en/
+
+## Crowd Manager Checklist: crowd management for any event
+A free crowd management tool for any event: a match, concert, festival, exhibition or public gathering. It helps you learn, then build a full action plan for your event and follow it through to event day and beyond.
+Start an event planLearn the content
+
+## What this is and when to use it
+The Crowd Manager Event Checklist (CMEC) is a practical checklist with calculators for anyone planning spectator safety at an event: crowd managers, safety coordinators, venue managers and organisers. Use it weeks before the event to build the plan, on the day to make and log decisions, and afterwards to review lessons.
+The checklist splits the work into six phases: governance and roles; safe capacity, design and flow; risk and emergency readiness; safeguarding, access, communication and coordination; event day and crisis management; and post-event review and improvement. Every item gets an owner and a due date, and critical items stay highlighted in red until they are closed.
+All data is stored only in your browser. You can keep several events, share them by link or file, or export a PDF or image.
+Alongside the checklist there are separate tools for each task: the safe capacity calculator, the RACI matrix, the risk assessment, the evacuation plan and event-day mode, plus learning content that explains every item simply, lessons from six documented crowd disasters, and practice questions to test your understanding.
+
+## Frequently asked questions
+
+### What is a crowd management checklist?
+It is an ordered list of what a crowd manager must check before, during and after an event, such as who owns each decision, the safe capacity, the risk assessment, the evacuation plan and the post-event review. This site splits it into six phases and lets you assign an owner and a due date to every item.
+
+### Is the site free? Do I need an account?
+Yes, it is completely free and needs no account. Your plan data is stored only in your browser and is never sent to a server.
+
+### Does it work for events other than sport?
+Yes. The content comes from a programme on crowd management at sports events, but its principles apply to concerts, festivals, exhibitions and public gatherings, and you can set the event type in the event profile.
+
+### How is safe capacity calculated?
+Four capacities are calculated: holding, entry, exit and emergency evacuation capacity, and the approved safe capacity is the lowest of them. The method is based on the Green Guide; the formulas and a worked example are on the safe capacity calculator page.
+
+### Does the site replace official approval?
+No. The site supports planning; it does not replace official regulations or the approval of the competent safety authority for any capacity or plan.
+
+### Can I share the plan with my team?
+Yes. You can share the whole event by link or file, share a summary as an image, PDF or WhatsApp message, or export the risks, RACI matrix and decision log as CSV.
+
+## Tools and pages
+
+- ChecklistThe full six-phase checklist with an owner and due date for every item.
+- Safe capacity calculatorCalculate safe capacity with the Green Guide method and find the governing constraint.
+- RACI matrixWho does and who owns each decision, with error checks.
+- Risk assessmentLikelihood × impact matrix, consequence map and leverage point.
+- Evacuation & emergency planEmergency evacuation capacity and the four-stage protocol.
+- Event dayAlert levels, a 5-minute decision timer and a decision log.
+- Disaster lessonsSix documented crowd disasters and their lessons.
+- Self-testPractice questions with answers and reasoning.
+- AboutWho built the site, its sources and the disclaimer.
+
+## Sources
+
+- Guide to Safety at Sports Grounds (“Green Guide”), sixth edition, Sports Grounds Safety Authority (SGSA), 2018
+- SGSA – Calculating safe capacity
+- “Crowd Management in Sports Events – Crowd Manager track” programme, Leaders Development Institute / Ministry of Sport, Saudi Arabia (training material, not publicly available)
+- Still et al. (2020): the DIM-ICE crowd risk model
+- Fruin (1971): Designing for Pedestrians – a Level-of-Service concept
+- University of Sussex: effects of social identity on mass emergency evacuation
+
+### Disclaimer
+This site supports planning and learning. It does not replace official regulations, or the approval of the competent safety authority (such as civil defence, security agencies and venue management) for any capacity or plan. Figures produced by the tools are estimates and depend on the accuracy of the data entered.
+Last updated: 2026-12-23
+
+
+# Event Crowd Management Checklist – 6 Phases from Governance to Review | Crowd Manager Checklist
+URL: https://alioh.github.io/CMEC/en/checklist/
+
+## Crowd management checklist: the six phases
+This is the full crowd manager checklist, split into six phases that start with defining authority and end with the post-event review. Use it to build your event plan: open each phase, give every item an owner and a due date, and tick it when done. An item only counts as done when it has an owner, and critical items stay on the dashboard until they are closed.
+The dashboard below shows progress per phase, the number of open critical items and the approved safe capacity, followed by the full text of the checklist for reading or printing.
+
+## 1. Governance & roles
+No critical decision is left without a clear owner before the event.
+
+### Authority and its limits
+
+- Document what the crowd manager owns: crowd management plan, risk matrix, operational planning, safe capacity, role governance, leading and coordinating in VOC/EOC, post-event review. (critical)
+- Document what they do not own: security enforcement, leading field response instead of ICS, technical operation of monitoring systems, approving engineering requirements, direct intervention in supervisor/steward tasks.
+- Written separation between crowd manager and security authority.
+- Identify the strategic governance body that approves policies, safety standards, budgets and sovereign decisions (cancel, postpone, full evacuation).
+
+### Operations centres & hand-over point
+
+- Set up the VOC with all agencies: venue management, stewards, security, maintenance, broadcast, police, ambulance. (critical)
+- Define the EOC, its agencies (civil defence, police, health, traffic, government) and its activation trigger: a crisis beyond venue capability.
+- Explicit hand-over point to ICS: who declares the incident, who the Incident Commander (IC) is, where the Incident Command Post (ICP) is. (critical)
+- Document the crowd manager's role after declaration: support with information, resources and coordination, not enforcement.
+- Documented escalation channels for each level, with a target response time.
+
+### RACI matrix
+
+- List critical decisions (at least 8) and assign R/A/C/I across at least 5 agencies. (critical)
+- Check: exactly one A per row, at least one R, few Cs so decisions stay fast.
+- Cover key decisions: capacity, stopping entry, re-routing flow, opening/closing gates, disorder, partial evacuation, medical support, fire, gate failures, the unified message.
+- Identify at least two gaps (row with no A or more than one A) and fix them.
+- Formally approve the matrix and share it with all agencies.
+
+### Supervisory model review (8 criteria)
+
+- One clear A for every critical decision.
+- Explicit hand-over point to ICS.
+- Documented escalation channels with target response time.
+- Clear separation between manager and security authority.
+- Operations centre with defined roles and tasks.
+- Approval mechanism for safe capacity.
+- RACI matrix active across agencies.
+- Post-event review and continuous-improvement loop.
+
+## 2. Safe capacity, design & flow
+Approved capacity = the lowest constraint, not the average and not the built capacity; a design that prevents bottlenecks.
+
+### Data collection
+
+- Built capacity (seats) and seats out of service.
+- Assess factor P (physical condition) and factor S (safety management), both 0–1.
+- Confirm the venue safety certificate exists and is valid (safety/venue authority's remit). (critical)
+- Number of turnstiles and actual entry rate per gate.
+- Number, width and type of exits: stairs/ramps or level.
+- Target evacuation time: normal ≤ 8 min, emergency 2.5–8 min, high-risk zones 2.5 min.
+
+### Calculation (Green Guide formulas)
+
+- Holding capacity = valid seats × S × P
+- Entry capacity = gates × 660 persons/gate/hour (660 is a ceiling; use the actual rate if lower).
+- Exit capacity = width × number of exits × 66 (stairs/ramp) or 82 (level) × 8 min
+- Emergency evacuation capacity = width × exits × 66 or 82 × evacuation time
+- Approved capacity = the lowest constraint; identify and document the governing constraint. (critical)
+- Calculate per zone/stand, then for the whole venue.
+- Check standing-area density limits: 4–4.7 persons/m² maximum.
+- Formal capacity approval by the decision owner (A); inform ticketing and operations. (critical)
+
+### Design & flow
+
+- Map 100% of bottlenecks. (critical)
+- Check bottleneck types: single access, sudden narrowing, crossing flows, stairs or sharp turns, a gate slower than incoming flow.
+- No single points of failure: every zone has more than one route. (critical)
+- Separate entry routes from exit routes.
+- Corridor widths match the flow rate.
+- Distribute gates to ease peak load; designate backup gates.
+- Checkpoints in open areas with enough lanes and stewards, not on a ramp or narrow corridor.
+- Physical segregation of rival fans: separate gates, routes and stands with a buffer zone. (critical)
+- Close off out-of-service seats with barriers and signs; stop selling them.
+- Clear multilingual wayfinding signs.
+- Test an evacuation scenario within the target time before the event. (critical)
+- Propose at least two changes that reduce evacuation time.
+
+## 3. Risk & emergency readiness
+An approved risk matrix, a consequence map that reveals the leverage point, and an emergency plan that adapts to indicators.
+
+### Risk assessment (5 steps)
+
+- Set the context: venue, event type, audience groups, regulatory limits.
+- List risks (at least 10) across five categories: operational, human, structural, security, environmental. (critical)
+- Score = likelihood × impact (1–5 each, 1–25 total).
+- Priority: red 15–25, orange 10–14, yellow 5–9, green 1–4.
+- For each red/orange risk: a preventive control, a corrective control, and an owner (A) linked to RACI.
+- Cover at least 90% of risk categories; approve the matrix formally.
+
+### Consequence map & leverage point
+
+- Map the consequence chain for each red risk: each risk is a node, arrows go from cause to effect.
+- Identify at least 3 loops: procedural & environmental pressure, rumours & collective behaviour, acute security response.
+- Find the leverage point: ask at each node "can I intervene here?" and pick the node that feeds the most loops, early in the chain and within authority. (critical)
+- Build at least two solutions at the leverage point to reduce likelihood.
+
+### Dynamic emergency plan
+
+- Pre-defined if–then decision paths with ready alternatives.
+- Real-time activation indicators defined for each path.
+- Real-time update matrix: minor = enhanced monitoring, moderate = adjust within plan, major = activate alternative, rapid & severe = escalate and re-plan via EOC/ICS. (critical)
+- Four-stage evacuation protocol: detect & assess, decide & escalate, activate & direct, clear & verify. (critical)
+- Evacuation limits: 8 min to a safe area, 2.5 min in high-risk zones, routes 100% clear.
+- Evacuation owner: partial = crowd manager (A); full = strategic leadership or ICS.
+- Train teams and run at least one simulation with injected variables.
+
+### Emergency plan readiness
+
+- Preventive and corrective control for each scenario.
+- Measurable target evacuation time.
+- Escalation limits and ICS hand-over point.
+- Roles and owners in RACI for every action.
+- Dynamic updating tested in advance.
+
+## 4. Safeguarding, access, communication & coordination
+A safe event for every group, one message and gap-free coordination; gaps between agencies are worse than one weak agency.
+
+### Safeguarding
+
+- Appoint a safeguarding lead (A) known to all teams. (critical)
+- Written safeguarding policy with four parts: commitment, measurable standard (e.g. report response ≤ 5 min), owner, review mechanism.
+- Published reporting protocol: receive → assess → respond → escalate & document confidentially.
+- Children: meeting points, ID wristbands, safe routes, a clear lost-child procedure.
+- Older people: seating, easy access, rest areas.
+- Vulnerable groups: privacy and psychological support when needed.
+- Preventive measures and organised threat response in the spirit of Martyn's Law (Protect Duty 2025).
+
+### Accessibility & cultural awareness
+
+- Physical access: ramps, lifts, dedicated seating and routes.
+- Sensory access: visual, audio and tactile cues, sign language.
+- Information access: easy-read, multilingual information incl. visiting fans' language.
+- Service access: announced help points and escorts, priority without stigma or isolation.
+- Every access requirement has an owner and a pre-event verification standard.
+- Analyse audience mix and cultural sensitivities; adapt screening and conduct.
+- Train staff in respectful, fair and consistent conduct.
+- An intervention per tension source: rivalry = segregation, crowding = queue management & transparency, misunderstanding = clarification & mediation, sense of unfairness = fair consistent procedure.
+- Test access before the event; collect feedback from user groups.
+
+### Communication & crisis messaging
+
+- One trusted source, an owner for the unified message; media coordinates before anything is published.
+- At least 3 parallel channels: PA, screens, app/SMS, official social accounts. (critical)
+- Pre-written messages for scenarios (entry delay, gate closure, partial evacuation, rumour denial) in every required language.
+- Message principles: honest and transparent within security limits, fast, consistent, actionable.
+- Monitor and rebut rumours with facts; send periodic updates to pre-empt information gaps.
+- Backup radio/comms channel between ops room, security and field.
+
+### Stakeholder coordination
+
+- Stakeholder map covering at least 5 agencies and their decision scope: security (enforcement), safety & venue (requirements & evacuation), operations & ticketing, medical, media. (critical)
+- Joint planning meetings before the event to approve RACI and unify channels.
+- Conflict-resolution protocol: refer to RACI, escalate to the owner (A), unify information via the ops centre.
+- Documented decision minutes for every coordination meeting.
+
+## 5. Event day & crisis management
+See the indicator early, decide within 5 minutes inside your authority, escalate to the right party at the right time.
+
+### Before gates open
+
+- Operational briefing in the VOC: capacity, red risks, leverage point, decision owners, ICS hand-over point. (critical)
+- Field check: evacuation routes and stairs 100% clear, exits working, segregation in place, out-of-service seats closed. (critical)
+- Systems test: gates, electronic counting, CCTV, PA, radios and backup channel.
+- Open gates early enough for entry capacity; direct fans to gates by ticket.
+
+### During: monitoring & prediction
+
+- Real-time VOC monitoring of density and counts to prevent overcapacity and anticipate bottlenecks.
+- Alert levels: green routine, yellow enhanced monitoring, orange pre-emptive action, red immediate action and urgent resources.
+- Watch early behavioural warning signs.
+- Monitor pass-through rate vs. people waiting at gates.
+- Classify crowd type before acting: expressive, surging, signs of hostility, actually hostile (support security, no enforcement).
+- Judge data reliability without waiting for certainty; technology is a tool, the decision is the manager's.
+
+### Decision under pressure (OODA ≤ 5 min)
+
+- Observe: gather indicators from the ops centre and field reports.
+- Orient: what kind of crisis? What is my authority under RACI?
+- Decide: within authority and logged immediately (situation, options, decision & rationale, time & escalation). (critical)
+- Act & escalate: execute with a consistent message; escalate to ICS if an incident is declared.
+
+### When an incident is declared
+
+- Hand field command to the Incident Commander (ICS) without dual authority. (critical)
+- Activate the EOC for resource support without interfering in field tactics.
+- The VOC becomes the "eyes on the ground" sharing the live picture.
+- Crowd manager's role: information, resources and coordination, not enforcement.
+- Run the evacuation protocol within target time and verify clearance.
+- Public messages through at least 3 channels; a wrong first message costs more than a short considered silence.
+
+### Egress after the event
+
+- Separate egress for rival fans by timing or route.
+- Monitor the outer perimeter and transport hubs with the EOC and traffic police.
+- Collect the decision log, reports and published messages for review.
+
+## 6. Post-event review & improvement
+Close the learning loop with PDCA. A lesson not applied is not a lesson; what isn't measured isn't improved.
+
+### Post-event review
+
+- Collect data: decision log, reports, agency reports, count/density data, published messages.
+- Analyse what worked, what failed and why; find root causes, not symptoms. (critical)
+- Joint coordination review with all agencies, plus a safeguarding review.
+- Check RACI compliance: any row with no owner or two owners?
+
+### Lessons & improvement plan
+
+- Document at least 5 lessons: written, root-cause based, actionable, linked to an action. (critical)
+- Every improvement action has an owner (A), a measurable KPI and a deadline.
+- Issue the improvement plan within 10 working days. (critical)
+- Track every action to closure; update the plan, risks and RACI for the next event.
+- KPI system across four dimensions: safety, flow & capacity, coordination, experience & inclusion; each with a target and owner.
+
+## Other tools on this site
+
+- Safe capacity calculatorCalculate safe capacity with the Green Guide method and find the governing constraint.
+- RACI matrixWho does and who owns each decision, with error checks.
+- Risk assessmentLikelihood × impact matrix, consequence map and leverage point.
+- Evacuation & emergency planEmergency evacuation capacity and the four-stage protocol.
+- Event dayAlert levels, a 5-minute decision timer and a decision log.
+- Disaster lessonsSix documented crowd disasters and their lessons.
+- Self-testPractice questions with answers and reasoning.
+- AboutWho built the site, its sources and the disclaimer.
+
+## Sources
+
+- Guide to Safety at Sports Grounds (“Green Guide”), sixth edition, Sports Grounds Safety Authority (SGSA), 2018
+- SGSA – Calculating safe capacity
+- “Crowd Management in Sports Events – Crowd Manager track” programme, Leaders Development Institute / Ministry of Sport, Saudi Arabia (training material, not publicly available)
+Crowd-science and case-study sources are listed on their pages; the full list is on the about page.
+
+### Disclaimer
+This site supports planning and learning. It does not replace official regulations, or the approval of the competent safety authority (such as civil defence, security agencies and venue management) for any capacity or plan. Figures produced by the tools are estimates and depend on the accuracy of the data entered.
+Last updated: 2026-12-23
+
+
+# Safe Crowd Capacity Calculator (Green Guide method) | Crowd Manager Checklist
+URL: https://alioh.github.io/CMEC/en/capacity-calculator/
+
+## Safe crowd capacity calculator (Green Guide method)
+Safe capacity is the largest number of people that can be held, let in and let out safely, in normal conditions and in an emergency. It is not the number of seats: the calculator works out four separate capacities, takes the lowest, and tells you which one is the governing constraint, so you know where to act to raise capacity or where ticket numbers must come down.
+Enter the built capacity, seats out of service, the S and P factors, the number of gates and their rate, the exits and the emergency evacuation time, and the result appears instantly with the calculation steps.
+
+## The formulas
+
+- Holding capacity = (built capacity − seats out of service) × S × P
+- Entry capacity = number of gates × gate rate (maximum 660 people per gate per hour)
+- Exit flow rate = Σ (number of exits × exit width in metres × rate of passage: 66 people/m/minute for stairways, 82 on level routes)
+- Exit capacity = exit flow rate × 8 minutes
+- Emergency evacuation capacity = exit flow rate × emergency evacuation time (minutes)
+- Approved safe capacity = the lowest of the four capacities; that lowest one is the “governing constraint”.
+
+## Terms
+
+- Built capacity: the number of places the venue or section was designed for.
+- Seats out of service: places that cannot be used, such as broken, obstructed-view or security-closed seats.
+- Factor S (safety management): a number from 0 to 1 reflecting the quality of safety management: plans, training, stewarding and communication.
+- Factor P (physical condition): a number from 0 to 1 reflecting the physical condition of the venue: barriers, gangways and stairs.
+- Gate rate: how many people pass through one gate per hour; no more than 660 is used.
+- Emergency evacuation time: the target time to reach a place of safety; usually 8 minutes, and 2.5 minutes for high-risk areas.
+
+## Worked example
+A stadium with a built capacity of 40,000 seats, 1,000 of them out of service, S = 0.9 and P = 1.0, 50 gates at 660 people per hour, 12 stairway exits 2.5 m wide each, 6 level exits 3 m wide each, and an emergency evacuation time of 8 minutes.
+
+- Holding capacity = (40,000 − 1,000) × 0.9 × 1.0 = 35,100
+- Entry capacity = 50 × 660 = 33,000
+- Exit flow rate = (12 × 2.5 × 66) + (6 × 3 × 82) = 3,456 people per minute
+- Exit capacity = 3,456 × 8 = 27,648
+- Emergency evacuation capacity = 3,456 × 8 = 27,648
+Approved safe capacity = 27,648, and the governing constraint is exit capacity. To raise it, exit width or the number of exits must increase; adding gates would not change the result.
+
+## Limits and assumptions
+
+- Entry capacity assumes one hour of ingress; if gates open for less time, the real figure is lower.
+- S and P are professional judgements that must be documented and approved; do not assume 1 without an assessment.
+- An exit that is closed or blocked on event day counts as zero, and the calculation must be redone at once.
+- Calculating each section separately is more accurate than the whole venue, because one section may be the constraint.
+- The result is a planning estimate; final approval of capacity belongs to the competent safety authority.
+
+## Frequently asked questions
+
+### What is the difference between built capacity and safe capacity?
+Built capacity is the number of places the venue was designed for. Safe capacity is the lowest of holding, entry, exit and emergency evacuation capacity, and it is often lower than the built capacity.
+
+### What is the governing constraint?
+It is the lowest of the four capacities, and it sets the approved safe capacity. If exit is the constraint, for example, adding gates will not raise capacity; the exits must be improved.
+
+### How do I choose the S and P factors?
+Both are numbers from 0 to 1. S rates safety management such as plans, training and stewarding, and P rates the physical condition of the venue. They are set by a documented professional assessment, and any weakness lowers the factor and the capacity.
+
+### Why is the gate rate capped at 660 people per hour?
+Because 660 is the maximum rate used in the method for one gate per hour. A higher figure gives an unrealistic entry capacity, so the calculator caps it at 660 and warns you.
+
+### What rate of passage is used for exits?
+The calculator uses 66 people per metre of width per minute for exits with stairways and 82 people per metre per minute for level exits, multiplied by the width and number of exits.
+
+### Can I use the result to get a permit?
+No. The result is an estimate to support planning and discussion; official approval of capacity comes from the competent safety authority after an on-site check.
+
+## Other tools on this site
+
+- ChecklistThe full six-phase checklist with an owner and due date for every item.
+- RACI matrixWho does and who owns each decision, with error checks.
+- Risk assessmentLikelihood × impact matrix, consequence map and leverage point.
+- Evacuation & emergency planEmergency evacuation capacity and the four-stage protocol.
+- Event dayAlert levels, a 5-minute decision timer and a decision log.
+- Disaster lessonsSix documented crowd disasters and their lessons.
+- Self-testPractice questions with answers and reasoning.
+- AboutWho built the site, its sources and the disclaimer.
+
+## Sources
+
+- Guide to Safety at Sports Grounds (“Green Guide”), sixth edition, Sports Grounds Safety Authority (SGSA), 2018
+- SGSA – Calculating safe capacity
+- “Crowd Management in Sports Events – Crowd Manager track” programme, Leaders Development Institute / Ministry of Sport, Saudi Arabia (training material, not publicly available)
+Crowd-science and case-study sources are listed on their pages; the full list is on the about page.
+
+### Disclaimer
+This site supports planning and learning. It does not replace official regulations, or the approval of the competent safety authority (such as civil defence, security agencies and venue management) for any capacity or plan. Figures produced by the tools are estimates and depend on the accuracy of the data entered.
+Last updated: 2026-12-23
+
+
+# RACI Matrix for Event Crowd Management | Crowd Manager Checklist
+URL: https://alioh.github.io/CMEC/en/raci-matrix/
+
+## RACI matrix for event crowd management
+In a crisis there is no time to ask “who decides?”. A RACI matrix sets, in advance, the role of each party for every key event decision: the crowd manager, security, safety, venue management and any agency you add. Add decisions and parties, pick a letter for each cell, and the tool flags common mistakes immediately.
+You can also save the name and mobile number of each party's contact, so call and WhatsApp buttons appear directly in event-day mode.
+
+## What the letters mean
+
+- R – Responsible: who does the work. Can be more than one party.
+- A – Accountable: who owns the decision and answers for it. Exactly one party per decision.
+- C – Consulted: whose opinion is sought before the decision.
+- I – Informed: who is told after the decision is made.
+- A+R: a party that both owns and carries out the decision.
+
+## Rules the tool checks
+
+- More than one A on the same decision: dual authority (error).
+- No A: responsibility gap (error).
+- No R: nobody executes (warning).
+- More than 3 C: consultation overload that slows the decision (warning).
+An example from the programme material: the crowd manager is Accountable (A) for a partial evacuation, while a full evacuation belongs to strategic command or the Incident Commander under ICS.
+
+## Frequently asked questions
+
+### What is a RACI matrix?
+It is a table that sets, for each decision or task, who is Responsible (R), who is Accountable and owns the decision (A), who is Consulted (C) and who is Informed (I), so authority does not overlap and responsibility is not lost.
+
+### Why must each decision have exactly one A?
+Because more than one owner means dual authority and conflicting orders in a crisis, and no owner means nobody decides in time.
+
+### What is the difference between C and I?
+A Consulted party gives its opinion before the decision; an Informed party is told about the decision after it is made and does not take part in it.
+
+### Who owns the evacuation decision?
+According to the programme material, the crowd manager owns a partial evacuation (A), and a full evacuation belongs to strategic command or the Incident Commander under ICS. Follow what the regulations and competent authorities set for your event.
+
+### Can I add parties that are not listed?
+Yes. Add any party with the “+ Agency” button, rename or delete parties, and their names and contact numbers flow automatically into event-day mode.
+
+## Other tools on this site
+
+- ChecklistThe full six-phase checklist with an owner and due date for every item.
+- Safe capacity calculatorCalculate safe capacity with the Green Guide method and find the governing constraint.
+- Risk assessmentLikelihood × impact matrix, consequence map and leverage point.
+- Evacuation & emergency planEmergency evacuation capacity and the four-stage protocol.
+- Event dayAlert levels, a 5-minute decision timer and a decision log.
+- Disaster lessonsSix documented crowd disasters and their lessons.
+- Self-testPractice questions with answers and reasoning.
+- AboutWho built the site, its sources and the disclaimer.
+
+## Sources
+
+- Guide to Safety at Sports Grounds (“Green Guide”), sixth edition, Sports Grounds Safety Authority (SGSA), 2018
+- SGSA – Calculating safe capacity
+- “Crowd Management in Sports Events – Crowd Manager track” programme, Leaders Development Institute / Ministry of Sport, Saudi Arabia (training material, not publicly available)
+Crowd-science and case-study sources are listed on their pages; the full list is on the about page.
+
+### Disclaimer
+This site supports planning and learning. It does not replace official regulations, or the approval of the competent safety authority (such as civil defence, security agencies and venue management) for any capacity or plan. Figures produced by the tools are estimates and depend on the accuracy of the data entered.
+Last updated: 2026-12-23
+
+
+# Event Risk Assessment – Likelihood × Impact Matrix and Leverage Point | Crowd Manager Checklist
+URL: https://alioh.github.io/CMEC/en/risk-assessment/
+
+## Event risk assessment: risk matrix and leverage point
+A risk assessment turns general worry into an ordered list: what could happen, how likely it is, how bad it would be, and who is responsible for preventing it. Add risks to the matrix, choose a category and a likelihood and impact from 1 to 5, and the score and priority are calculated automatically, with the highest risks first.
+Then use the consequence map to link risks together, mark the loops where one risk feeds another, and choose the leverage point: the node where acting early stops more than one chain.
+
+## The five steps
+
+- Set the context: venue, event type, audience groups, regulatory constraints.
+- Identify risks (at least 10) across five categories: operational, human, structural, security, environmental.
+- Score each risk: likelihood × impact, each from 1 to 5, so the score runs from 1 to 25.
+- Set the priority: red 15–25, orange 10–14, yellow 5–9, green 1–4.
+- For every red or orange risk: a preventive control, a corrective control and an owner (A) linked to the RACI matrix.
+
+## Consequence map and leverage point
+Each risk is a node, and each arrow runs from the risk that causes to the risk that is affected. Mark at least three loops, such as procedural and environmental pressure, rumours and collective behaviour, and a harsh security response. At each node ask “can I act here?”, choose the early node from which the most loops branch and that is within your authority, then build at least two solutions there.
+
+## Frequently asked questions
+
+### How is a risk score calculated?
+Score = likelihood × impact, each rated from 1 to 5, so the score is between 1 and 25.
+
+### What do the priority colours mean?
+Red is 15 to 25, orange 10 to 14, yellow 5 to 9 and green 1 to 4. Red and orange risks need a preventive control, a corrective control and an owner.
+
+### What are the five risk categories?
+Operational, human, structural, security and environmental. Aim to cover at least 90% of the categories so that whole areas are not missed.
+
+### What is a leverage point?
+It is the node in the consequence map where acting early stops or weakens more than one chain of risks, and it is within the crowd manager's authority.
+
+### Can I export the risk matrix?
+Yes. You can export it as CSV, or share the phase summary as an image, PDF or message.
+
+## Other tools on this site
+
+- ChecklistThe full six-phase checklist with an owner and due date for every item.
+- Safe capacity calculatorCalculate safe capacity with the Green Guide method and find the governing constraint.
+- RACI matrixWho does and who owns each decision, with error checks.
+- Evacuation & emergency planEmergency evacuation capacity and the four-stage protocol.
+- Event dayAlert levels, a 5-minute decision timer and a decision log.
+- Disaster lessonsSix documented crowd disasters and their lessons.
+- Self-testPractice questions with answers and reasoning.
+- AboutWho built the site, its sources and the disclaimer.
+
+## Sources
+
+- Guide to Safety at Sports Grounds (“Green Guide”), sixth edition, Sports Grounds Safety Authority (SGSA), 2018
+- SGSA – Calculating safe capacity
+- “Crowd Management in Sports Events – Crowd Manager track” programme, Leaders Development Institute / Ministry of Sport, Saudi Arabia (training material, not publicly available)
+Crowd-science and case-study sources are listed on their pages; the full list is on the about page.
+
+### Disclaimer
+This site supports planning and learning. It does not replace official regulations, or the approval of the competent safety authority (such as civil defence, security agencies and venue management) for any capacity or plan. Figures produced by the tools are estimates and depend on the accuracy of the data entered.
+Last updated: 2026-12-23
+
+
+# Event Evacuation & Emergency Plan – Evacuation Capacity and Four-Stage Protocol | Crowd Manager Checklist
+URL: https://alioh.github.io/CMEC/en/evacuation-plan/
+
+## Event evacuation and emergency plan
+A good evacuation plan is written and tested before the event, not improvised at the moment of the incident. This page brings together what you need: the emergency evacuation capacity calculated from your exits, the dynamic emergency plan items, and the readiness checks, each with an owner and a due date.
+Evacuation capacity is calculated automatically from the exit data and evacuation time in the safe capacity calculator; change them there and this page updates.
+
+## The four-stage evacuation protocol
+
+- Detect and assess: spot the incident and judge its size and location.
+- Decide and escalate: the decision owner decides, escalating within the agreed limits.
+- Activate and direct: issue the unified message, open routes and guide people with stewards and signs.
+- Clear and verify: confirm the area is empty and everyone has reached a place of safety.
+
+## Limits and decision owners
+
+- Reach a place of safety within 8 minutes, or 2.5 minutes for high-risk areas, with routes 100% clear.
+- The crowd manager owns a partial evacuation (A); a full evacuation belongs to strategic command or the Incident Commander under ICS.
+- Pre-set decision paths (if this happens, we do that) with live trigger indicators for each path.
+- Train the teams and run at least one exercise with unexpected variables before the event.
+Emergency evacuation capacity = exit flow rate (people/minute) × emergency evacuation time in minutes, where flow rate = Σ (number of exits × width in metres × 66 for stairways or 82 for level routes).
+
+## Frequently asked questions
+
+### What is the target evacuation time?
+In the method used here: reach a place of safety within 8 minutes, or 2.5 minutes for high-risk areas, with evacuation routes kept completely clear.
+
+### How is emergency evacuation capacity calculated?
+Emergency evacuation capacity = exit flow rate per minute × evacuation time in minutes. Flow rate = the sum of (number of exits × width in metres × 66 for stairways or 82 for level exits).
+
+### Who decides to evacuate?
+According to the programme material, the crowd manager owns a partial evacuation, and a full evacuation belongs to strategic command or the Incident Commander under ICS. Set this in advance in the RACI matrix.
+
+### What are the stages of the evacuation protocol?
+Four stages: detect and assess, then decide and escalate, then activate and direct, then clear and verify.
+
+### What should I do if an exit is closed on event day?
+A closed exit counts as zero. Recalculate exit and evacuation capacity; if capacity falls below the expected attendance for that section, reduce entry to it, update the plan and brief the teams.
+
+## Other tools on this site
+
+- ChecklistThe full six-phase checklist with an owner and due date for every item.
+- Safe capacity calculatorCalculate safe capacity with the Green Guide method and find the governing constraint.
+- RACI matrixWho does and who owns each decision, with error checks.
+- Risk assessmentLikelihood × impact matrix, consequence map and leverage point.
+- Event dayAlert levels, a 5-minute decision timer and a decision log.
+- Disaster lessonsSix documented crowd disasters and their lessons.
+- Self-testPractice questions with answers and reasoning.
+- AboutWho built the site, its sources and the disclaimer.
+
+## Sources
+
+- Guide to Safety at Sports Grounds (“Green Guide”), sixth edition, Sports Grounds Safety Authority (SGSA), 2018
+- SGSA – Calculating safe capacity
+- “Crowd Management in Sports Events – Crowd Manager track” programme, Leaders Development Institute / Ministry of Sport, Saudi Arabia (training material, not publicly available)
+Crowd-science and case-study sources are listed on their pages; the full list is on the about page.
+
+### Disclaimer
+This site supports planning and learning. It does not replace official regulations, or the approval of the competent safety authority (such as civil defence, security agencies and venue management) for any capacity or plan. Figures produced by the tools are estimates and depend on the accuracy of the data entered.
+Last updated: 2026-12-23
+
+
+# Event-Day Mode – Alert Levels, 5-Minute Decision Timer and Decision Log | Crowd Manager Checklist
+URL: https://alioh.github.io/CMEC/en/event-day/
+
+## Event-day mode: alert, decide and log
+Event day is the time for execution and fast decisions, not planning. This mode puts what you need on one screen: the current alert level, declaring and ending an incident, direct contact with agencies from the RACI matrix, logging behaviour signs in the crowd, ready-made public messages, and a decision log with the time of each decision.
+It is designed for use on a phone in the control room or in the field, and works on the event data stored in your browser.
+
+## The four alert levels
+
+- Green: routine monitoring.
+- Yellow: enhanced monitoring, stand by.
+- Orange: pre-emptive action, close watch.
+- Red: immediate action, urgent resources.
+
+## Behaviour signs and ready-made messages
+Log the behaviour signs you notice in the crowd, such as pushing at one point, an unusual build-up or tension between groups, with the zone and time, to build a clear picture before the situation escalates. The page also offers ready-made public messages in Arabic and English that can be copied or sent by WhatsApp, so the unified message goes out quickly and from one source.
+
+## Decision timer and decision log
+When a situation needs a decision, start a new decision and a 5-minute timer runs, following the OODA loop: observe, orient, decide, act. Record the situation, the options, the decision, who made it and whether it was under ICS. Every decision is saved with its time in the log, which can be exported for the post-event review.
+
+## Other tools on this site
+
+- ChecklistThe full six-phase checklist with an owner and due date for every item.
+- Safe capacity calculatorCalculate safe capacity with the Green Guide method and find the governing constraint.
+- RACI matrixWho does and who owns each decision, with error checks.
+- Risk assessmentLikelihood × impact matrix, consequence map and leverage point.
+- Evacuation & emergency planEmergency evacuation capacity and the four-stage protocol.
+- Disaster lessonsSix documented crowd disasters and their lessons.
+- Self-testPractice questions with answers and reasoning.
+- AboutWho built the site, its sources and the disclaimer.
+
+## Sources
+
+- Guide to Safety at Sports Grounds (“Green Guide”), sixth edition, Sports Grounds Safety Authority (SGSA), 2018
+- SGSA – Calculating safe capacity
+- “Crowd Management in Sports Events – Crowd Manager track” programme, Leaders Development Institute / Ministry of Sport, Saudi Arabia (training material, not publicly available)
+Crowd-science and case-study sources are listed on their pages; the full list is on the about page.
+
+### Disclaimer
+This site supports planning and learning. It does not replace official regulations, or the approval of the competent safety authority (such as civil defence, security agencies and venue management) for any capacity or plan. Figures produced by the tools are estimates and depend on the accuracy of the data entered.
+Last updated: 2026-12-23
+
+
+# Lessons from Crowd Disasters: Hillsborough, Heysel, Love Parade, Itaewon and more | Crowd Manager Checklist
+URL: https://alioh.github.io/CMEC/en/crowd-disasters/
+
+## Lessons from crowd disasters
+Most crowd disasters were not sudden: they were preceded by clear signals, decisions that were not taken, and design or management that could not take the pressure. These are six documented cases, each with its own page covering the key facts, what happened, a timeline, the causes, links to the programme's concepts, related checklist items, and videos and sources.
+Look for the common pattern: a root cause in governance or design, an early signal that someone ignored, and a tool that would have prevented the disaster had it been used.
+
+## Hillsborough 1989
+Thousands of fans built up outside the Leppings Lane turnstiles before kick-off. Instead of controlling the flow, an exit gate (C) was opened; about 2,000 fans entered within minutes and walked down the central tunnel into two pens that were already full, while the tunnel stayed open. It became Britain's deadliest sporting disaster, followed by years of cover-up until later inquiries fully cleared the fans.
+
+- Root cause: No owner for the capacity decision
+- Ignored signal: Pass-through rate vs. people waiting
+- Tool to prevent it: RACI + safe capacity
+Safe capacity, flow separation and unity of command are governance decisions owned in advance.
+Read the full case →
+
+## Heysel 1985
+Before the final, Liverpool fans breached a flimsy fence separating them from section Z (meant for neutral fans but largely filled with Juventus supporters), who fled towards a decaying retaining wall that collapsed under the pressure. The stadium was old, poorly maintained and had failed earlier inspections, yet it was approved to host Europe's biggest club match.
+
+- Root cause: Unfit venue approved, weak segregation
+- Ignored signal: Objects thrown across segregation
+- Tool to prevent it: Structure & segregation checklist
+Rival-fan behaviour is managed by design and proactive segregation before response.
+Read the full case →
+
+## Love Parade 2010
+The festival area was reached through tunnels ending in a single ramp used for both entry and exit. With flows in both directions and movement held at the ramp ends, density rose until the crowd became a rippling mass and people fell on each other. Later scientific analysis rejected 'panic' as the cause and showed a systemic failure built from interacting factors.
+
+- Root cause: Single point of failure (one access route)
+- Ignored signal: Flow slowing at the ramp
+- Tool to prevent it: Data-driven alert thresholds
+Flow design is a strategic risk decision; a single access route must be removed at design stage.
+Read the full case →
+
+## Port Said 2012
+After the final whistle, thousands of home fans invaded the pitch and the away stand with knives, stones and fireworks. Warning signs existed (public threats before the match, projectiles and repeated incursions during play), but the plan was not activated, and many away fans were trapped because the stand's gates were not opened, so some died in the crush.
+
+- Root cause: Indicators without activation
+- Ignored signal: Repeated pitch incursions
+- Tool to prevent it: Update matrix + RACI
+A plan not activated at the right indicator is no plan; gaps between agencies are worse than one weak agency.
+Read the full case →
+
+## Stade de France 2022
+A strike on one of two rail lines sent thousands of fans to a single station, then along a narrow route to a pre-screening point that was also used to check tickets and became blocked. Dangerous crushes formed, police used tear gas and pepper spray on packed fans, and the stadium announced the delay was due to 'late arrival of fans'. The independent review found UEFA bore 'primary responsibility' and said it was remarkable no one died.
+
+- Root cause: No unified oversight
+- Ignored signal: Crowding at the checkpoint
+- Tool to prevent it: Communication plan + compliance checklist
+A wrong first message costs more than a short considered silence; ticket integrity is an obligation.
+Read the full case →
+
+## Itaewon 2022
+Tens of thousands gathered in Itaewon's streets for Halloween with no organising body, so no crowd plan was prepared. A narrow sloping alley next to the Hamilton Hotel filled with flows from more than one direction, and calls warning of dangerous crowding came in from early evening without effective action. Around 22:15 people fell on the slope, others fell on top of them and hundreds were trapped; most victims died of compressive asphyxia. The narrow alley and the crowds made it hard for rescuers to reach them.
+
+- Root cause: Large gathering with no organiser or crowd-plan owner
+- Ignored signal: Repeated calls about dangerous crowding for hours
+- Tool to prevent it: Governance + density monitoring
+No organiser does not remove the need for a plan; density in narrow sloping passages is controlled at the entrances before it turns deadly.
+Read the full case →
+
+## Other tools on this site
+
+- ChecklistThe full six-phase checklist with an owner and due date for every item.
+- Safe capacity calculatorCalculate safe capacity with the Green Guide method and find the governing constraint.
+- RACI matrixWho does and who owns each decision, with error checks.
+- Risk assessmentLikelihood × impact matrix, consequence map and leverage point.
+- Evacuation & emergency planEmergency evacuation capacity and the four-stage protocol.
+- Event dayAlert levels, a 5-minute decision timer and a decision log.
+- Self-testPractice questions with answers and reasoning.
+- AboutWho built the site, its sources and the disclaimer.
+
+## Sources
+
+- Guide to Safety at Sports Grounds (“Green Guide”), sixth edition, Sports Grounds Safety Authority (SGSA), 2018
+- SGSA – Calculating safe capacity
+- “Crowd Management in Sports Events – Crowd Manager track” programme, Leaders Development Institute / Ministry of Sport, Saudi Arabia (training material, not publicly available)
+Crowd-science and case-study sources are listed on their pages; the full list is on the about page.
+
+### Disclaimer
+This site supports planning and learning. It does not replace official regulations, or the approval of the competent safety authority (such as civil defence, security agencies and venue management) for any capacity or plan. Figures produced by the tools are estimates and depend on the accuracy of the data entered.
+Last updated: 2026-12-23
+
+
+# Crowd Management Self-Test – Practice Questions with Answers | Crowd Manager Checklist
+URL: https://alioh.github.io/CMEC/en/quiz/
+
+## Test yourself on crowd management
+Practice questions on the key ideas of crowd management, with answers, reasoning and a link to the explanation of each topic. The questions are inspired by the ideas of the crowd manager programme, not copied from it, plus extra questions from international crowd-science research such as density, the DIM-ICE model and the Itaewon disaster.
+The page has: true/false questions, multiple-choice questions, descriptive questions with model answers, a RACI exercise, and a case study where you calculate safe capacity and identify risks and the leverage point. Your answers are not saved or sent.
+Choose your answer first, then read the reasoning; if you got it wrong, open the linked explanation in the learning content. For descriptive questions, think through your answer before opening the model answer, and in the RACI exercise pick each party's role and press “Check” to compare your choices with the correct answer.
+
+## Topics covered
+The questions cover the six checklist phases and key crowd-science concepts:
+
+- Governance & roles
+- Safe capacity, design & flow
+- Risk & emergency readiness
+- Safeguarding, access, communication & coordination
+- Event day & crisis management
+- Post-event review & improvement
+- Density and crowd physics
+- Crowd behaviour and psychology
+- Crowd analysis and planning models
+
+## Other tools on this site
+
+- ChecklistThe full six-phase checklist with an owner and due date for every item.
+- Safe capacity calculatorCalculate safe capacity with the Green Guide method and find the governing constraint.
+- RACI matrixWho does and who owns each decision, with error checks.
+- Risk assessmentLikelihood × impact matrix, consequence map and leverage point.
+- Evacuation & emergency planEmergency evacuation capacity and the four-stage protocol.
+- Event dayAlert levels, a 5-minute decision timer and a decision log.
+- Disaster lessonsSix documented crowd disasters and their lessons.
+- AboutWho built the site, its sources and the disclaimer.
+
+## Sources
+
+- Guide to Safety at Sports Grounds (“Green Guide”), sixth edition, Sports Grounds Safety Authority (SGSA), 2018
+- SGSA – Calculating safe capacity
+- “Crowd Management in Sports Events – Crowd Manager track” programme, Leaders Development Institute / Ministry of Sport, Saudi Arabia (training material, not publicly available)
+Crowd-science and case-study sources are listed on their pages; the full list is on the about page.
+
+### Disclaimer
+This site supports planning and learning. It does not replace official regulations, or the approval of the competent safety authority (such as civil defence, security agencies and venue management) for any capacity or plan. Figures produced by the tools are estimates and depend on the accuracy of the data entered.
+Last updated: 2026-12-23
+
+
+# About the Crowd Manager Checklist – Author, Sources and Disclaimer | Crowd Manager Checklist
+URL: https://alioh.github.io/CMEC/en/about/
+
+## About the Crowd Manager Checklist
+The Crowd Manager Event Checklist (CMEC) is a free, open-source tool built by Ali Alohali, an independent web developer, as a practical reference after studying the “Crowd Management in Sports Events – Crowd Manager track” programme of the Leaders Development Institute and the Ministry of Sport, Saudi Arabia.
+The learning content and checklist are adapted and modified from the programme's ideas, together with concepts from international crowd-safety references, mainly the Guide to Safety at Sports Grounds (Green Guide) and the crowd-science research listed in the sources. The site is not an official product of the institute or the ministry.
+The site is updated when new content or tools are added, and the last update date appears at the bottom of every page. The aim is for crowd managers and organisers to find in one place what they need to plan: a checklist, calculators, plain explanations and lessons from real incidents.
+
+## Privacy
+Your plan data is stored only in your browser (localStorage) and is never sent to a server. The site uses Google Analytics only to count visits and tool use in aggregate, without sending the content of your plans.
+
+## Source code
+The site is open source on GitHub: github.com/alioh/CMEC. Suggestions and corrections are welcome through the project page or via alioh.com.
+
+## Other tools on this site
+
+- ChecklistThe full six-phase checklist with an owner and due date for every item.
+- Safe capacity calculatorCalculate safe capacity with the Green Guide method and find the governing constraint.
+- RACI matrixWho does and who owns each decision, with error checks.
+- Risk assessmentLikelihood × impact matrix, consequence map and leverage point.
+- Evacuation & emergency planEmergency evacuation capacity and the four-stage protocol.
+- Event dayAlert levels, a 5-minute decision timer and a decision log.
+- Disaster lessonsSix documented crowd disasters and their lessons.
+- Self-testPractice questions with answers and reasoning.
+
+## Sources
+
+- Guide to Safety at Sports Grounds (“Green Guide”), sixth edition, Sports Grounds Safety Authority (SGSA), 2018
+- SGSA – Calculating safe capacity
+- “Crowd Management in Sports Events – Crowd Manager track” programme, Leaders Development Institute / Ministry of Sport, Saudi Arabia (training material, not publicly available)
+- Still et al. (2020): the DIM-ICE crowd risk model
+- Fruin (1971): Designing for Pedestrians – a Level-of-Service concept
+- University of Sussex: effects of social identity on mass emergency evacuation
+
+### Disclaimer
+This site supports planning and learning. It does not replace official regulations, or the approval of the competent safety authority (such as civil defence, security agencies and venue management) for any capacity or plan. Figures produced by the tools are estimates and depend on the accuracy of the data entered.
+Last updated: 2026-12-23
+
+
+# قائمة تحقق إدارة الحشود للفعاليات – السعة الآمنة وRACI والمخاطر | دليل مدير الحشود
+URL: https://alioh.github.io/CMEC/
+
+## دليل مدير الحشود: قائمة تحقق إدارة الحشود لأي فعالية
+أداة مجانية لإدارة الحشود في أي فعالية: مباراة، حفل، مهرجان، معرض، أو تجمع عام. تساعدك على التعلّم، ثم على بناء خطة عمل كاملة لفعاليتك ومتابعتها حتى يوم الحدث وما بعده.
+ابدأ خطة فعاليةتعلّم المحتوى
+
+## ما هذا الموقع ومتى تستخدمه؟
+دليل مدير الحشود (CMEC) قائمة تحقق عملية وأدوات حساب لمن يخطط لسلامة الجمهور في فعالية: مدير الحشود، ومنسق السلامة، ومدير المنشأة، والمنظِّم. استخدمه قبل الفعالية بأسابيع لبناء الخطة، وفي يومها لاتخاذ القرار وتوثيقه، وبعدها لمراجعة الدروس.
+تقسّم القائمة العمل إلى ست مراحل: الحوكمة والأدوار، السعة الآمنة والتصميم والتدفق، المخاطر والاستعداد للطوارئ، الحماية والوصول والتواصل والتنسيق، يوم الفعالية وإدارة الأزمة، ثم ما بعد الفعالية والتحسين المستمر. لكل بند مالك وموعد، وتُبرز البنود الحرجة باللون الأحمر حتى تُغلق.
+كل البيانات تُحفظ في متصفحك فقط، ويمكنك حفظ عدة فعاليات ومشاركتها برابط أو ملف أو تصديرها PDF وصورة.
+إلى جانب القائمة ستجد أدوات مستقلة لكل مهمة: حاسبة السعة الآمنة، ومصفوفة RACI، وتقييم المخاطر، وخطة الإخلاء، ووضع يوم الفعالية، إضافةً إلى محتوى تعليمي يشرح كل بند ببساطة، ودروس من ست كوارث حشود موثّقة، وأسئلة تدريبية لاختبار فهمك.
+
+## أسئلة شائعة
+
+### ما هي قائمة تحقق إدارة الحشود؟
+هي قائمة مرتبة بالمهام التي يجب أن يتحقق منها مدير الحشود قبل الفعالية وأثناءها وبعدها، مثل تحديد من يملك كل قرار، وحساب السعة الآمنة، وتقييم المخاطر، وخطة الإخلاء، ومراجعة ما بعد الحدث. هذا الموقع يقسّمها إلى ست مراحل ويتيح تعيين مالك وموعد لكل بند.
+
+### هل الموقع مجاني؟ وهل يحتاج تسجيلاً؟
+نعم، الموقع مجاني بالكامل ولا يحتاج تسجيلاً. بيانات خططك تُحفظ في متصفحك فقط ولا تُرسل لأي خادم.
+
+### هل يصلح لغير الفعاليات الرياضية؟
+نعم. المحتوى مأخوذ من برنامج لإدارة الحشود في الفعاليات الرياضية، لكن مبادئه تنطبق على الحفلات والمهرجانات والمعارض والتجمعات العامة، ويمكنك اختيار نوع الفعالية في ملفها.
+
+### كيف تُحسب السعة الآمنة؟
+تُحسب أربع سعات: سعة الاستيعاب، وسعة الدخول، وسعة الخروج، وسعة الإخلاء الطارئ، والسعة الآمنة المعتمدة هي أقلها. الطريقة مبنية على الدليل الأخضر، وتجد المعادلات ومثالاً محسوباً في صفحة حاسبة السعة الآمنة.
+
+### هل يغني الموقع عن اعتماد الجهات الرسمية؟
+لا. الموقع أداة مساعدة للتخطيط، ولا يغني عن الأنظمة الرسمية ولا عن اعتماد الجهة المختصة بالسلامة لأي سعة أو خطة.
+
+### هل يمكن مشاركة الخطة مع الفريق؟
+نعم. يمكنك مشاركة الفعالية كاملة برابط أو ملف، أو مشاركة ملخص بصيغة صورة أو PDF أو رسالة واتساب، أو تصدير المخاطر ومصفوفة RACI وسجل القرارات بصيغة CSV.
+
+## الأدوات والصفحات
+
+- قائمة التحقققائمة التحقق الكاملة بست مراحل مع مالك وموعد لكل بند.
+- حاسبة السعة الآمنةاحسب السعة الآمنة بطريقة الدليل الأخضر واعرف القيد الحاكم.
+- مصفوفة RACIمن ينفّذ ومن يملك القرار في كل قرار، مع فحص الأخطاء.
+- تقييم المخاطرمصفوفة الاحتمالية × الأثر، وخريطة التبعات ونقطة الرافعة.
+- خطة الإخلاء والطوارئسعة الإخلاء الطارئ وبروتوكول الإخلاء بأربع مراحل.
+- يوم الفعاليةمستويات الإنذار، مؤقت القرار 5 دقائق، وسجل القرارات.
+- دروس الكوارثست كوارث حشود موثّقة ودروسها لمدير الحشود.
+- اختبر نفسكأسئلة تدريبية مع الإجابات والتعليل.
+- عن الموقعمن بنى الموقع، ومصادره، وإخلاء المسؤولية.
+
+## المصادر
+
+- الدليل الأخضر: Guide to Safety at Sports Grounds، الإصدار السادس (هيئة سلامة الملاعب الرياضية SGSA، 2018)
+- SGSA – حساب السعة الآمنة (Calculating safe capacity)
+- برنامج «إدارة الحشود في الفعاليات الرياضية – مسار مدير الحشود»، معهد إعداد القادة / وزارة الرياضة (مادة تدريبية غير منشورة للعموم)
+- Still وآخرون (2020): نموذج DIM-ICE لتحليل مخاطر الحشود
+- Fruin (1971): مستويات الخدمة للمشاة (Level of Service)
+- جامعة ساسكس: أثر الهوية الاجتماعية على الإخلاء في الطوارئ الجماعية
+
+### إخلاء مسؤولية
+الموقع أداة مساعدة للتخطيط والتعلّم، ولا يُغني عن الأنظمة واللوائح الرسمية ولا عن اعتماد الجهة المختصة بالسلامة (مثل الدفاع المدني والجهات الأمنية وإدارة المنشأة) لأي سعة أو خطة. الأرقام التي تحسبها الأدوات تقديرية وتعتمد على صحة البيانات المدخلة.
+آخر تحديث: 2026-12-23
+
+
+# قائمة تحقق إدارة الحشود للفعاليات – 6 مراحل من الحوكمة إلى المراجعة | دليل مدير الحشود
+URL: https://alioh.github.io/CMEC/checklist/
+
+## قائمة تحقق إدارة الحشود: المراحل الست
+هذه قائمة التحقق الكاملة لمدير الحشود، مقسّمة إلى ست مراحل تبدأ من تحديد الصلاحيات وتنتهي بمراجعة ما بعد الحدث. استخدمها لبناء خطة فعاليتك: افتح كل مرحلة، وعيّن لكل بند مالكاً وموعداً، وضع علامة عند الإنجاز. البند لا يُحسب منجزاً إلا إذا كان له مالك، والبنود الحرجة تبقى ظاهرة في لوحة المتابعة حتى تُغلق.
+لوحة المتابعة أدناه تعرض نسبة الإنجاز في كل مرحلة، وعدد البنود الحرجة المفتوحة، والسعة الآمنة المعتمدة، وبعدها نص القائمة كاملاً للقراءة أو الطباعة.
+
+## 1. الحوكمة والأدوار
+لا يبقى أي قرار حرِج بلا مالك واضح قبل الفعالية.
+
+### الصلاحيات وحدودها
+
+- توثيق ما يملكه مدير الحشود: خطة إدارة الحشود، مصفوفة المخاطر، التخطيط التشغيلي، السعة الآمنة، حوكمة الأدوار، القيادة والتنسيق في VOC/EOC، مراجعة ما بعد الحدث. (حرج)
+- توثيق ما لا يملكه: الإنفاذ الأمني، قيادة الاستجابة الميدانية بدلاً من ICS، تشغيل أنظمة المراقبة فنياً، اعتماد الاشتراطات الهندسية، التدخل المباشر في مهام المشرف والمنظم.
+- فصل مكتوب بين صلاحيات مدير الحشود والجهة الأمنية.
+- تحديد جهة الحوكمة الاستراتيجية التي تعتمد السياسات ومعايير السلامة والميزانيات والقرارات السيادية (إلغاء، تأجيل، إخلاء شامل).
+
+### مراكز العمليات ونقطة الانتقال
+
+- تجهيز VOC بممثلي الجهات: إدارة الملعب، منظمو الحشود، الأمن، الصيانة، البث، الشرطة، الإسعاف. (حرج)
+- تحديد EOC وجهاته (الدفاع المدني، الشرطة، الصحة، المرور، الجهات الحكومية) وشروط تفعيله: أزمة تتجاوز قدرات الملعب.
+- تعريف صريح لنقطة الانتقال إلى ICS: من يعلن الحادث، ومن هو قائد الحادث (IC)، وأين مركز القيادة الميداني (ICP). (حرج)
+- توثيق دور مدير الحشود بعد إعلان الحادث: إسناد بالمعلومات والموارد والتنسيق، لا إنفاذ.
+- قنوات تصعيد موثقة لكل مستوى، مع زمن استجابة مستهدف.
+
+### مصفوفة RACI
+
+- حصر القرارات الحرجة (8 على الأقل) وتوزيع R/A/C/I على 5 جهات على الأقل. (حرج)
+- التحقق: A واحد فقط في كل صف، وR واحد على الأقل، وعدد قليل من C حتى لا يبطؤ القرار.
+- تغطية القرارات الأساسية: السعة، إيقاف الدخول، إعادة توجيه التدفق، فتح وإغلاق البوابات، الشغب، الإخلاء الجزئي، الإسناد الطبي، الحريق، أعطال البوابات، الرسالة الموحدة.
+- تحديد فجوتين على الأقل (صف بلا A أو بأكثر من A) ومعالجتهما.
+- اعتماد المصفوفة رسمياً وتعميمها على كل الجهات.
+
+### تقييم النموذج الإشرافي (8 معايير)
+
+- مالك A واحد واضح لكل قرار حرِج.
+- نقطة انتقال صريحة إلى ICS.
+- قنوات تصعيد موثقة مع زمن استجابة مستهدف.
+- فصل واضح بين صلاحيات المدير والجهة الأمنية.
+- مركز عمليات بأدوار ومهام محددة.
+- آلية اعتماد للسعة الآمنة.
+- مصفوفة RACI مفعّلة بين الجهات.
+- حلقة مراجعة ما بعد الحدث والتحسين المستمر.
+
+## 2. السعة الآمنة والتصميم والتدفق
+سعة معتمدة = الأدنى بين القيود، لا المتوسط ولا الإنشائية؛ وتصميم يمنع الاختناق قبل حدوثه.
+
+### جمع البيانات
+
+- السعة الإنشائية (عدد المقاعد)، وعدد المقاعد الخارجة عن الخدمة.
+- تقييم عامل P (الحالة المادية) وعامل S (إدارة السلامة)، وكلاهما بين 0 و1.
+- التأكد من وجود شهادة سلامة المنشأة وصلاحيتها (اختصاص جهة السلامة والمنشأة). (حرج)
+- عدد البوابات الدوّارة ومعدل الدخول الفعلي لكل بوابة.
+- عدد المخارج وعرضها ونوعها: سلالم/منحدرات أو مستوية.
+- زمن الإخلاء المستهدف: عادي ≤ 8 دقائق، طارئ 2.5–8 دقائق، والمناطق عالية الخطورة 2.5 دقيقة.
+
+### الحساب (معادلات الدليل الأخضر)
+
+- سعة الاستيعاب = المقاعد الصالحة × S × P
+- سعة الدخول = البوابات × 660 شخص/بوابة/ساعة (660 حد أعلى؛ يُستخدم المعدل الفعلي إن كان أقل).
+- سعة الخروج = عرض × عدد المخارج × 66 (درج/منحدر) أو 82 (مستوٍ) × 8 د
+- سعة الإخلاء الطارئ = عرض × عدد المخارج × 66 أو 82 × زمن الإخلاء
+- السعة المعتمدة = الأدنى بين القيود، مع تحديد القيد الحاكم وتوثيقه. (حرج)
+- حساب السعة لكل منطقة أو مدرج على حدة، ثم للملعب كاملاً.
+- مراجعة حدود الكثافة لمناطق الوقوف: 4–4.7 شخص/م² كحد أقصى.
+- اعتماد السعة رسمياً من مالك القرار (A) وإبلاغ التذاكر والتشغيل. (حرج)
+
+### التصميم والتدفق
+
+- رسم خريطة كاملة (100%) لنقاط الاختناق. (حرج)
+- فحص أنواع الاختناق: منفذ وحيد، تضييق مفاجئ، تقاطع مسارين، درج أو منعطف حاد، بوابة سعتها أقل من التدفق الوارد.
+- لا نقاط فشل مفردة: لكل منطقة أكثر من منفذ. (حرج)
+- فصل مسارات الدخول عن مسارات الخروج.
+- عرض الممرات يتناسب مع معدل التدفق.
+- توزيع البوابات لتخفيف ضغط الذروة، وتحديد بوابات احتياطية.
+- نقاط التفتيش في مساحات مفتوحة بعدد كافٍ من النقاط والمنظمين، لا على منحدر أو في ممر ضيق.
+- فصل مادي بين الجماهير المتنافسة: بوابات ومسارات ومدرجات منفصلة مع منطقة عازلة. (حرج)
+- عزل المقاعد الخارجة عن الخدمة بحواجز ولوحات، وإيقاف بيع تذاكرها.
+- لوحات إرشادية واضحة ومتعددة اللغات.
+- اختبار سيناريو إخلاء ضمن الزمن المستهدف قبل الفعالية. (حرج)
+- اقتراح تعديلين على الأقل لتقليل زمن الإخلاء.
+
+## 3. المخاطر والاستعداد للطوارئ
+مصفوفة مخاطر معتمدة، وخريطة تبعات تكشف نقطة الرافعة، وخطة طوارئ تتكيف مع المؤشرات.
+
+### تقييم المخاطر (5 خطوات)
+
+- تحديد السياق: المنشأة، نوع الفعالية، فئات الجمهور، القيود التنظيمية.
+- حصر المخاطر (10 على الأقل) عبر الفئات الخمس: تشغيلية، بشرية، بنيوية، أمنية، بيئية. (حرج)
+- الدرجة = الاحتمالية × الأثر (1–5 لكل منهما، 1–25 للدرجة).
+- الأولوية: أحمر 15–25، برتقالي 10–14، أصفر 5–9، أخضر 1–4.
+- لكل خطر أحمر أو برتقالي: ضابط وقائي، ضابط تصحيحي، ومالك (A) مربوط بـ RACI.
+- تغطية 90% على الأقل من فئات الخطر، واعتماد المصفوفة رسمياً.
+
+### خريطة التبعات ونقطة الرافعة
+
+- رسم سلسلة التبعات لكل خطر أحمر: كل خطر عقدة، والسهم من المؤثِّر إلى المتأثِّر.
+- تحديد 3 حلقات على الأقل: الضغط الإجرائي والبيئي، الشائعات والسلوك الجماعي، الاستجابة الأمنية الحادة.
+- تحديد نقطة الرافعة: نسأل عند كل عقدة «هل أستطيع التدخل هنا؟» ونختار العقدة التي تتفرع منها أكثر الحلقات، مبكرة في السلسلة وضمن الصلاحية. (حرج)
+- بناء حلّين على الأقل عند نقطة الرافعة لخفض احتمالية الخطر.
+
+### خطة الطوارئ الديناميكية
+
+- مسارات قرار مسبقة (إذا حدث كذا، نفعل كذا) مع بدائل جاهزة.
+- مؤشرات تفعيل لحظية معرّفة لكل مسار.
+- مصفوفة التحديث اللحظي: طفيف = مراقبة معززة، متوسط = تعديل ضمن الخطة، كبير = تفعيل البديل، سريع وحاد = تصعيد وإعادة تخطيط عبر EOC/ICS. (حرج)
+- بروتوكول إخلاء بأربع مراحل: الكشف والتقدير، القرار والتصعيد، التفعيل والتوجيه، التفريغ والتحقق. (حرج)
+- حدود الإخلاء: 8 دقائق إلى منطقة آمنة، 2.5 دقيقة للمناطق عالية الخطورة، ومسارات خالية 100%.
+- صاحب قرار الإخلاء: الجزئي لمدير الحشود (A)، والشامل للقيادة الاستراتيجية أو ICS.
+- تدريب الفرق ومحاكاة واحدة على الأقل مع متغيرات طارئة.
+
+### جاهزية خطة الطوارئ
+
+- ضابط وقائي وتصحيحي لكل سيناريو.
+- زمن إخلاء مستهدف قابل للقياس.
+- حدود تصعيد ونقطة انتقال إلى ICS.
+- أدوار وملّاك في RACI لكل إجراء.
+- قابلية التحديث الديناميكي مختبرة مسبقاً.
+
+## 4. الحماية والوصول والتواصل والتنسيق
+فعالية آمنة لكل الفئات، برسالة موحدة وتنسيق بلا فجوات؛ الفجوة بين الجهات أخطر من ضعف جهة واحدة.
+
+### الحماية (Safeguarding)
+
+- تعيين مسؤول حماية (A) معروف لكل الفرق. (حرج)
+- سياسة حماية مكتوبة بعناصرها الأربعة: الالتزام، المعيار القابل للقياس (مثل الاستجابة للبلاغ ≤ 5 دقائق)، المالك، آلية المراجعة.
+- بروتوكول بلاغات معلن: الاستقبال ← التقدير ← الاستجابة ← التصعيد والتوثيق السري.
+- الأطفال: نقاط تجمّع، أساور تعريف، مسارات آمنة، وإجراء واضح للطفل التائه.
+- كبار السن: مقاعد، وصول ميسّر، أماكن راحة.
+- الفئات الهشة: خصوصية ودعم نفسي عند الحاجة.
+- إجراءات وقائية واستجابة منظمة للتهديدات على نمط قانون مارتن (حماية الأماكن العامة 2025).
+
+### تسهيل الوصول والوعي الثقافي
+
+- الوصول المادي: منحدرات، مصاعد، مقاعد ومسارات مخصصة.
+- الوصول الحسي: إشارات بصرية وسمعية ولمسية، ولغة إشارة.
+- الوصول المعلوماتي: معلومات ميسّرة بلغات متعددة، منها لغة جماهير الضيوف.
+- الوصول الخدمي: نقاط مساعدة ومرافقة معلنة، وأولوية بلا وصم أو عزل.
+- لكل متطلب وصول: مالك ومعيار تحقق قبل الحدث.
+- تحليل تركيبة الجمهور وحساسياته الثقافية وتكييف التفتيش والتعامل.
+- تدريب الفرق على التعامل المحترم والعادل والمتسق.
+- تدخل لكل مصدر توتر: تنافس = فصل، ازدحام = إدارة انتظار وتواصل شفاف، سوء فهم = توضيح ووساطة، شعور بالظلم = إجراء عادل ومتسق.
+- اختبار الوصول قبل الحدث وآلية تغذية راجعة من الفئات.
+
+### التواصل والاتصال الأزموي
+
+- مصدر واحد موثوق للمعلومة، ومالك للرسالة الموحدة، والإعلام ينسّق قبل أي نشر.
+- 3 قنوات اتصال على الأقل بالتوازي: إذاعة داخلية، شاشات، تطبيق/رسائل، منصات رسمية. (حرج)
+- رسائل معدّة مسبقاً للسيناريوهات (تأخير الدخول، إغلاق بوابة، إخلاء جزئي، نفي شائعة) بكل اللغات المطلوبة.
+- مبادئ الرسالة: صدق وشفافية ضمن حدود الأمن، سرعة، اتساق، تعليمات قابلة للتنفيذ.
+- رصد الشائعات وتفنيدها بالحقائق، ورسائل دورية تستبق الفراغ.
+- قناة اتصال احتياطية بين غرفة العمليات والأمن والميدان.
+
+### التنسيق مع أصحاب المصلحة
+
+- خريطة أصحاب مصلحة تغطي 5 جهات على الأقل مع نطاق قرار كل جهة: الأمنية (الإنفاذ)، السلامة والمنشأة (الاشتراطات والإخلاء)، التشغيل والتذاكر، الطوارئ الطبية، الإعلام. (حرج)
+- اجتماعات تخطيط مشتركة قبل الحدث، يُعتمد فيها RACI وتُوحَّد القنوات.
+- بروتوكول لحل التعارض: الرجوع إلى RACI، ثم التصعيد إلى المالك (A)، ثم توحيد المعلومة عبر مركز العمليات.
+- محاضر قرار موثقة لكل اجتماع تنسيق.
+
+## 5. يوم الفعالية وإدارة الأزمة
+ترى المؤشر مبكراً، وتقرر خلال 5 دقائق أو أقل ضمن صلاحيتك، وتصعّد للجهة الصحيحة في الوقت الصحيح.
+
+### قبل فتح البوابات
+
+- إحاطة تشغيلية لكل الجهات في VOC: السعة، المخاطر الحمراء، نقطة الرافعة، ملّاك القرارات، نقطة الانتقال إلى ICS. (حرج)
+- فحص ميداني: مسارات الإخلاء والسلالم خالية 100%، المخارج تعمل، الفصل قائم، المقاعد الخارجة عن الخدمة معزولة. (حرج)
+- اختبار الأنظمة: البوابات، العد الإلكتروني، الكاميرات، الإذاعة الداخلية، اللاسلكي والقناة الاحتياطية.
+- فتح البوابات مبكراً بما يتناسب مع سعة الدخول، وتوزيع الجماهير حسب التذكرة.
+
+### أثناء الفعالية: المراقبة والتنبؤ
+
+- مراقبة لحظية من VOC للكثافة والعد الإلكتروني لمنع تجاوز السعة وتوقّع الاختناق.
+- مستويات الإنذار: أخضر روتيني، أصفر مراقبة معززة، برتقالي تدخل استباقي، أحمر تدخل فوري وموارد عاجلة.
+- رصد مؤشرات الإنذار السلوكي المبكر.
+- مراقبة معدل العبور مقابل أعداد المنتظرين عند البوابات.
+- تصنيف نمط الحشد قبل التدخل: تعبيري، اندفاعي، مؤشرات تحول عدائي، عدائي فعلي (إسناد الأمن بلا إنفاذ).
+- تقييم موثوقية البيانات دون انتظار يقين كامل؛ التقنية أداة والقرار للمدير.
+
+### القرار تحت الضغط (OODA ≤ 5 دقائق)
+
+- الرصد: جمع المؤشرات من مركز العمليات وتقارير الميدان.
+- التوجيه: ما نوع الأزمة؟ وما حدود صلاحيتي حسب RACI؟
+- القرار: ضمن الصلاحية وموثق فوراً (الموقف، الخيارات، القرار والمبرر، الوقت والتصعيد). (حرج)
+- الفعل والتصعيد: التنفيذ مع رسالة متسقة، والتصعيد إلى ICS إذا أُعلن الحادث.
+
+### عند إعلان الحادث
+
+- تسليم القيادة الميدانية لقائد الحادث (ICS) دون ازدواجية في السلطة. (حرج)
+- تفعيل EOC للدعم بالموارد دون التدخل في تكتيك الميدان.
+- VOC يصبح «عين الميدان» التي تنقل الصورة الحية للجميع.
+- دور مدير الحشود: إسناد بالمعلومات والموارد والتنسيق، لا إنفاذ.
+- تفعيل بروتوكول الإخلاء ضمن الزمن والتحقق من اكتمال التفريغ.
+- رسائل للجمهور عبر 3 قنوات على الأقل؛ الرسالة الأولى الخاطئة أعلى كلفة من صمت مدروس قصير.
+
+### الخروج بعد الفعالية
+
+- خروج مفصول للجماهير المتنافسة بتوقيت أو مسارات مختلفة.
+- مراقبة المحيط الخارجي ومناطق النقل بالتنسيق مع EOC والمرور.
+- جمع سجل القرارات والبلاغات والرسائل المنشورة للمراجعة.
+
+## 6. ما بعد الفعالية والتحسين المستمر
+إغلاق حلقة التعلّم عبر PDCA. الدرس الذي لا يُطبَّق ليس درساً، وما لا يُقاس لا يُحسَّن.
+
+### مراجعة ما بعد الحدث
+
+- جمع البيانات: سجل القرارات، البلاغات، تقارير الجهات، بيانات العد والكثافة، الرسائل المنشورة.
+- تحليل ما نجح وما أخفق ولماذا، والوصول إلى السبب الجذري لا العَرَض. (حرج)
+- مراجعة تنسيق مشتركة مع كل الجهات، ومراجعة خاصة بالحماية.
+- التحقق من الالتزام بـ RACI: هل ظهر صف بلا مالك أو بمالكَين؟
+
+### الدروس وخطة التحسين
+
+- توثيق 5 دروس على الأقل: مكتوبة، تحدد السبب الجذري، قابلة للتطبيق، ومرتبطة بإجراء. (حرج)
+- لكل إجراء تحسين: مالك (A)، مؤشر قابل للقياس، ومهلة.
+- إصدار خطة التحسين خلال 10 أيام عمل أو أقل. (حرج)
+- متابعة إغلاق كل إجراء، وتحديث الخطة والمخاطر وRACI للفعالية القادمة.
+- نظام KPIs بأربعة أبعاد: السلامة، التدفق والسعة، التنسيق، التجربة والشمول؛ لكل مؤشر هدف ومالك.
+
+## أدوات أخرى في الموقع
+
+- حاسبة السعة الآمنةاحسب السعة الآمنة بطريقة الدليل الأخضر واعرف القيد الحاكم.
+- مصفوفة RACIمن ينفّذ ومن يملك القرار في كل قرار، مع فحص الأخطاء.
+- تقييم المخاطرمصفوفة الاحتمالية × الأثر، وخريطة التبعات ونقطة الرافعة.
+- خطة الإخلاء والطوارئسعة الإخلاء الطارئ وبروتوكول الإخلاء بأربع مراحل.
+- يوم الفعاليةمستويات الإنذار، مؤقت القرار 5 دقائق، وسجل القرارات.
+- دروس الكوارثست كوارث حشود موثّقة ودروسها لمدير الحشود.
+- اختبر نفسكأسئلة تدريبية مع الإجابات والتعليل.
+- عن الموقعمن بنى الموقع، ومصادره، وإخلاء المسؤولية.
+
+## المصادر
+
+- الدليل الأخضر: Guide to Safety at Sports Grounds، الإصدار السادس (هيئة سلامة الملاعب الرياضية SGSA، 2018)
+- SGSA – حساب السعة الآمنة (Calculating safe capacity)
+- برنامج «إدارة الحشود في الفعاليات الرياضية – مسار مدير الحشود»، معهد إعداد القادة / وزارة الرياضة (مادة تدريبية غير منشورة للعموم)
+مصادر علم الحشود والحالات الدراسية مذكورة في صفحاتها، والقائمة الكاملة في صفحة عن الموقع.
+
+### إخلاء مسؤولية
+الموقع أداة مساعدة للتخطيط والتعلّم، ولا يُغني عن الأنظمة واللوائح الرسمية ولا عن اعتماد الجهة المختصة بالسلامة (مثل الدفاع المدني والجهات الأمنية وإدارة المنشأة) لأي سعة أو خطة. الأرقام التي تحسبها الأدوات تقديرية وتعتمد على صحة البيانات المدخلة.
+آخر تحديث: 2026-12-23
+
+
+# حاسبة السعة الآمنة للفعاليات – معادلات الدليل الأخضر | دليل مدير الحشود
+URL: https://alioh.github.io/CMEC/capacity-calculator/
+
+## حاسبة السعة الآمنة للفعاليات (طريقة الدليل الأخضر)
+السعة الآمنة هي أكبر عدد من الحضور يمكن استيعابه وإدخاله وإخراجه بأمان في الظروف العادية وفي الطوارئ. لا تساوي عدد المقاعد: تحسب الحاسبة أربع سعات مستقلة، وتعتمد أقلها، وتخبرك أي قيد هو الحاكم حتى تعرف أين تتدخل لرفع السعة أو أين يجب خفض عدد التذاكر.
+أدخل السعة الإنشائية والمقاعد خارج الخدمة وعاملَي S وP وعدد البوابات ومعدلها والمخارج وزمن الإخلاء الطارئ، وستظهر النتيجة فوراً مع خطوات الحساب.
+
+## المعادلات المستخدمة
+
+- سعة الاستيعاب = (السعة الإنشائية − المقاعد خارج الخدمة) × S × P
+- سعة الدخول = عدد البوابات × معدل البوابة (بحد أقصى 660 شخصاً في الساعة لكل بوابة)
+- معدل تدفق المخارج = Σ (عدد المخارج × عرض المخرج بالمتر × معدل المرور: 66 شخصاً/م/دقيقة للدرج و82 للأرض المستوية)
+- سعة الخروج = معدل تدفق المخارج × 8 دقائق
+- سعة الإخلاء الطارئ = معدل تدفق المخارج × زمن الإخلاء الطارئ (بالدقائق)
+- السعة الآمنة المعتمدة = أقل السعات الأربع، والسعة الأقل هي «القيد الحاكم».
+
+## تعريف المصطلحات
+
+- السعة الإنشائية: عدد الأماكن المصممة في المنشأة أو القطاع.
+- المقاعد خارج الخدمة: أماكن لا تُستخدم، مثل المقاعد المكسورة أو المحجوبة الرؤية أو المغلقة لأسباب أمنية.
+- عامل S (إدارة السلامة): رقم بين 0 و1 يعكس جودة إدارة السلامة: الخطط والتدريب والمنظِّمون والاتصال.
+- عامل P (الحالة المادية): رقم بين 0 و1 يعكس الحالة الإنشائية للمنشأة: الحواجز والممرات والدرج.
+- معدل البوابة: عدد من يمرّون من بوابة واحدة في الساعة، ولا يُعتمد أكثر من 660.
+- زمن الإخلاء الطارئ: الزمن المستهدف للوصول إلى منطقة آمنة؛ 8 دقائق عادةً، و2.5 دقيقة للمناطق عالية الخطورة.
+
+## مثال محسوب
+ملعب سعته الإنشائية 40,000 مقعد، منها 1,000 خارج الخدمة، وعامل S = 0.9 وعامل P = 1.0، وفيه 50 بوابة بمعدل 660 شخصاً في الساعة، و12 مخرجاً بدرج عرض كل منها 2.5 م، و6 مخارج مستوية عرض كل منها 3 م، وزمن الإخلاء الطارئ 8 دقائق.
+
+- سعة الاستيعاب = (40,000 − 1,000) × 0.9 × 1.0 = 35,100
+- سعة الدخول = 50 × 660 = 33,000
+- معدل التدفق = (12 × 2.5 × 66) + (6 × 3 × 82) = 3,456 شخصاً في الدقيقة
+- سعة الخروج = 3,456 × 8 = 27,648
+- سعة الإخلاء الطارئ = 3,456 × 8 = 27,648
+السعة الآمنة المعتمدة = 27,648، والقيد الحاكم هو سعة الخروج. لرفعها يجب زيادة عرض المخارج أو عددها، لأن زيادة البوابات لن تغيّر النتيجة.
+
+## الحدود والافتراضات
+
+- سعة الدخول محسوبة لساعة دخول واحدة؛ إذا كان وقت فتح البوابات أقل فالسعة الفعلية أقل.
+- عاملا S وP تقدير مهني يجب أن يوثّق ويعتمد، ولا يُفترض أن يساويا 1 دون تقييم.
+- المخرج المغلق أو المعطّل يوم الفعالية يُحسب صفراً، ويجب إعادة الحساب فوراً.
+- الحساب لكل قطاع منفصل أدق من حساب المنشأة كاملة، لأن قطاعاً واحداً قد يكون القيد.
+- النتيجة تقدير للتخطيط، والاعتماد النهائي للسعة من الجهة المختصة بالسلامة.
+
+## أسئلة شائعة
+
+### ما الفرق بين السعة الإنشائية والسعة الآمنة؟
+السعة الإنشائية هي عدد الأماكن المصممة في المنشأة، أما السعة الآمنة فهي أقل قيمة بين سعة الاستيعاب وسعة الدخول وسعة الخروج وسعة الإخلاء الطارئ، وغالباً تكون أقل من السعة الإنشائية.
+
+### ما هو القيد الحاكم؟
+هو السعة الأقل من بين السعات الأربع، وهو الذي يحدد السعة الآمنة المعتمدة. إذا كان القيد هو الخروج مثلاً، فزيادة البوابات لن ترفع السعة؛ يجب تحسين المخارج.
+
+### كيف أختار قيمة عاملَي S وP؟
+كلاهما رقم بين 0 و1. عامل S يقيّم إدارة السلامة من خطط وتدريب ومنظمين، وعامل P يقيّم الحالة المادية للمنشأة. يُحدَّدان بتقييم مهني موثّق، وأي ضعف يخفض العامل ويخفض السعة.
+
+### لماذا لا يتجاوز معدل البوابة 660 شخصاً في الساعة؟
+لأن 660 هو الحد الأقصى المعتمد في طريقة الحساب لعبور بوابة واحدة في الساعة. إدخال رقم أكبر يعطي سعة دخول غير واقعية، لذلك تحتسب الحاسبة 660 كحد أقصى وتنبّهك.
+
+### ما معدل المرور في المخارج؟
+تستخدم الحاسبة 66 شخصاً لكل متر عرض في الدقيقة للمخارج ذات الدرج، و82 شخصاً لكل متر في الدقيقة للمخارج المستوية، وتضربها في عرض المخرج وعدده.
+
+### هل يمكن الاعتماد على النتيجة لإصدار تصريح؟
+لا. النتيجة تقدير يساعد في التخطيط والنقاش، والاعتماد الرسمي للسعة يكون من الجهة المختصة بالسلامة بعد التحقق الميداني.
+
+## أدوات أخرى في الموقع
+
+- قائمة التحقققائمة التحقق الكاملة بست مراحل مع مالك وموعد لكل بند.
+- مصفوفة RACIمن ينفّذ ومن يملك القرار في كل قرار، مع فحص الأخطاء.
+- تقييم المخاطرمصفوفة الاحتمالية × الأثر، وخريطة التبعات ونقطة الرافعة.
+- خطة الإخلاء والطوارئسعة الإخلاء الطارئ وبروتوكول الإخلاء بأربع مراحل.
+- يوم الفعاليةمستويات الإنذار، مؤقت القرار 5 دقائق، وسجل القرارات.
+- دروس الكوارثست كوارث حشود موثّقة ودروسها لمدير الحشود.
+- اختبر نفسكأسئلة تدريبية مع الإجابات والتعليل.
+- عن الموقعمن بنى الموقع، ومصادره، وإخلاء المسؤولية.
+
+## المصادر
+
+- الدليل الأخضر: Guide to Safety at Sports Grounds، الإصدار السادس (هيئة سلامة الملاعب الرياضية SGSA، 2018)
+- SGSA – حساب السعة الآمنة (Calculating safe capacity)
+- برنامج «إدارة الحشود في الفعاليات الرياضية – مسار مدير الحشود»، معهد إعداد القادة / وزارة الرياضة (مادة تدريبية غير منشورة للعموم)
+مصادر علم الحشود والحالات الدراسية مذكورة في صفحاتها، والقائمة الكاملة في صفحة عن الموقع.
+
+### إخلاء مسؤولية
+الموقع أداة مساعدة للتخطيط والتعلّم، ولا يُغني عن الأنظمة واللوائح الرسمية ولا عن اعتماد الجهة المختصة بالسلامة (مثل الدفاع المدني والجهات الأمنية وإدارة المنشأة) لأي سعة أو خطة. الأرقام التي تحسبها الأدوات تقديرية وتعتمد على صحة البيانات المدخلة.
+آخر تحديث: 2026-12-23
+
+
+# مصفوفة RACI لإدارة الحشود في الفعاليات | دليل مدير الحشود
+URL: https://alioh.github.io/CMEC/raci-matrix/
+
+## مصفوفة RACI لإدارة الحشود في الفعاليات
+في الأزمة لا وقت لسؤال «من يقرر؟». مصفوفة RACI تحدد مسبقاً لكل قرار مهم في الفعالية دور كل جهة: مدير الحشود، والجهة الأمنية، وجهة السلامة، وإدارة المنشأة، وأي جهة تضيفها. أضف القرارات والجهات، واختر لكل خلية حرفاً، وستنبّهك الأداة فوراً إلى الأخطاء الشائعة.
+يمكنك أيضاً حفظ اسم المسؤول ورقم جواله لكل جهة، فتظهر أزرار الاتصال والواتساب مباشرة في وضع يوم الفعالية.
+
+## معنى الحروف
+
+- R – المنفّذ: من يقوم بالعمل فعلياً. قد يكون أكثر من جهة.
+- A – صاحب القرار: من يملك القرار ويُحاسَب عليه. جهة واحدة فقط لكل قرار.
+- C – المستشار: من يُؤخذ رأيه قبل القرار.
+- I – المُبلَّغ: من يُخبَر بالقرار بعد اتخاذه.
+- A+R: جهة تملك القرار وتنفذه في الوقت نفسه.
+
+## القواعد التي تفحصها الأداة
+
+- أكثر من A في القرار نفسه: ازدواجية سلطة (خطأ).
+- لا يوجد A: فجوة مسؤولية (خطأ).
+- لا يوجد R: لا أحد ينفّذ (تنبيه).
+- أكثر من 3 C: تكدّس استشارات يبطئ القرار (تنبيه).
+مثال من مادة البرنامج: قرار الإخلاء الجزئي يملكه مدير الحشود (A)، أما الإخلاء الشامل فيعود للقيادة الاستراتيجية أو قائد الحادث في نظام ICS.
+
+## أسئلة شائعة
+
+### ما هي مصفوفة RACI؟
+هي جدول يحدد لكل قرار أو مهمة من ينفّذ (R) ومن يملك القرار ويحاسب عليه (A) ومن يُستشار (C) ومن يُبلَّغ (I)، حتى لا تتداخل الصلاحيات أو تضيع المسؤولية.
+
+### لماذا يجب أن يكون لكل قرار A واحد فقط؟
+لأن وجود أكثر من صاحب قرار يعني ازدواجية سلطة وتضارب أوامر في الأزمة، وغياب صاحب القرار يعني أن لا أحد سيقرر في الوقت المناسب.
+
+### ما الفرق بين C و I؟
+الجهة C يُطلب رأيها قبل القرار، أما الجهة I فتُبلَّغ بالقرار بعد اتخاذه دون أن تشارك فيه.
+
+### من يملك قرار الإخلاء؟
+وفق مادة البرنامج: الإخلاء الجزئي يملكه مدير الحشود (A)، والإخلاء الشامل للقيادة الاستراتيجية أو قائد الحادث في ICS. اعتمد ما تحدده الأنظمة والجهات المختصة في فعاليتك.
+
+### هل يمكن إضافة جهات غير الموجودة؟
+نعم. أضف أي جهة بزر «+ جهة»، وعدّل أسماءها، واحذف ما لا تحتاجه، وتنتقل أسماء الجهات وأرقام تواصلها تلقائياً إلى وضع يوم الفعالية.
+
+## أدوات أخرى في الموقع
+
+- قائمة التحقققائمة التحقق الكاملة بست مراحل مع مالك وموعد لكل بند.
+- حاسبة السعة الآمنةاحسب السعة الآمنة بطريقة الدليل الأخضر واعرف القيد الحاكم.
+- تقييم المخاطرمصفوفة الاحتمالية × الأثر، وخريطة التبعات ونقطة الرافعة.
+- خطة الإخلاء والطوارئسعة الإخلاء الطارئ وبروتوكول الإخلاء بأربع مراحل.
+- يوم الفعاليةمستويات الإنذار، مؤقت القرار 5 دقائق، وسجل القرارات.
+- دروس الكوارثست كوارث حشود موثّقة ودروسها لمدير الحشود.
+- اختبر نفسكأسئلة تدريبية مع الإجابات والتعليل.
+- عن الموقعمن بنى الموقع، ومصادره، وإخلاء المسؤولية.
+
+## المصادر
+
+- الدليل الأخضر: Guide to Safety at Sports Grounds، الإصدار السادس (هيئة سلامة الملاعب الرياضية SGSA، 2018)
+- SGSA – حساب السعة الآمنة (Calculating safe capacity)
+- برنامج «إدارة الحشود في الفعاليات الرياضية – مسار مدير الحشود»، معهد إعداد القادة / وزارة الرياضة (مادة تدريبية غير منشورة للعموم)
+مصادر علم الحشود والحالات الدراسية مذكورة في صفحاتها، والقائمة الكاملة في صفحة عن الموقع.
+
+### إخلاء مسؤولية
+الموقع أداة مساعدة للتخطيط والتعلّم، ولا يُغني عن الأنظمة واللوائح الرسمية ولا عن اعتماد الجهة المختصة بالسلامة (مثل الدفاع المدني والجهات الأمنية وإدارة المنشأة) لأي سعة أو خطة. الأرقام التي تحسبها الأدوات تقديرية وتعتمد على صحة البيانات المدخلة.
+آخر تحديث: 2026-12-23
+
+
+# تقييم مخاطر الفعاليات – مصفوفة الاحتمالية والأثر ونقطة الرافعة | دليل مدير الحشود
+URL: https://alioh.github.io/CMEC/risk-assessment/
+
+## تقييم مخاطر الفعاليات: مصفوفة المخاطر ونقطة الرافعة
+تقييم المخاطر يحوّل القلق العام إلى قائمة مرتبة: ما الذي قد يحدث، وما احتماله، وما أثره، ومن المسؤول عن منعه. أضف المخاطر في المصفوفة، واختر الفئة والاحتمالية والأثر من 1 إلى 5، وستُحسب الدرجة والأولوية تلقائياً وتُرتّب المخاطر من الأعلى.
+ثم استخدم خريطة التبعات لربط المخاطر ببعضها، وحدد الحلقات التي يغذي فيها خطر خطراً آخر، واختر نقطة الرافعة: العقدة التي إذا تدخلت فيها مبكراً أوقفت أكثر من سلسلة.
+
+## الخطوات الخمس
+
+- تحديد السياق: المنشأة، نوع الفعالية، فئات الجمهور، القيود التنظيمية.
+- حصر المخاطر (10 على الأقل) عبر خمس فئات: تشغيلية، بشرية، بنيوية، أمنية، بيئية.
+- حساب الدرجة: الاحتمالية × الأثر، لكل منهما من 1 إلى 5، فتكون الدرجة من 1 إلى 25.
+- تحديد الأولوية: أحمر 15–25، برتقالي 10–14، أصفر 5–9، أخضر 1–4.
+- لكل خطر أحمر أو برتقالي: ضابط وقائي، وضابط تصحيحي، ومالك (A) مربوط بمصفوفة RACI.
+
+## خريطة التبعات ونقطة الرافعة
+كل خطر عقدة، والسهم من الخطر المؤثّر إلى المتأثّر. حدد ثلاث حلقات على الأقل، مثل الضغط الإجرائي والبيئي، والشائعات والسلوك الجماعي، والاستجابة الأمنية الحادة. عند كل عقدة اسأل «هل أستطيع التدخل هنا؟»، واختر العقدة المبكرة في السلسلة التي تتفرع منها أكثر الحلقات وتقع ضمن صلاحيتك، ثم ابنِ حلّين على الأقل عندها.
+
+## أسئلة شائعة
+
+### كيف تُحسب درجة الخطر؟
+الدرجة = الاحتمالية × الأثر، ويقيَّم كل منهما من 1 إلى 5، فتكون الدرجة بين 1 و25.
+
+### ما معنى ألوان الأولوية؟
+الأحمر من 15 إلى 25، والبرتقالي من 10 إلى 14، والأصفر من 5 إلى 9، والأخضر من 1 إلى 4. المخاطر الحمراء والبرتقالية تحتاج ضابطاً وقائياً وتصحيحياً ومالكاً.
+
+### ما فئات المخاطر الخمس؟
+تشغيلية، وبشرية، وبنيوية، وأمنية، وبيئية. يُستحسن تغطية 90% على الأقل من الفئات حتى لا تُهمل جوانب كاملة.
+
+### ما هي نقطة الرافعة؟
+هي العقدة في خريطة التبعات التي إذا تدخلت عندها مبكراً أوقفت أو أضعفت أكثر من سلسلة مخاطر، وتكون ضمن صلاحية مدير الحشود.
+
+### هل يمكن تصدير مصفوفة المخاطر؟
+نعم. يمكنك تصديرها بصيغة CSV، أو مشاركة ملخص المرحلة كصورة أو PDF أو رسالة.
+
+## أدوات أخرى في الموقع
+
+- قائمة التحقققائمة التحقق الكاملة بست مراحل مع مالك وموعد لكل بند.
+- حاسبة السعة الآمنةاحسب السعة الآمنة بطريقة الدليل الأخضر واعرف القيد الحاكم.
+- مصفوفة RACIمن ينفّذ ومن يملك القرار في كل قرار، مع فحص الأخطاء.
+- خطة الإخلاء والطوارئسعة الإخلاء الطارئ وبروتوكول الإخلاء بأربع مراحل.
+- يوم الفعاليةمستويات الإنذار، مؤقت القرار 5 دقائق، وسجل القرارات.
+- دروس الكوارثست كوارث حشود موثّقة ودروسها لمدير الحشود.
+- اختبر نفسكأسئلة تدريبية مع الإجابات والتعليل.
+- عن الموقعمن بنى الموقع، ومصادره، وإخلاء المسؤولية.
+
+## المصادر
+
+- الدليل الأخضر: Guide to Safety at Sports Grounds، الإصدار السادس (هيئة سلامة الملاعب الرياضية SGSA، 2018)
+- SGSA – حساب السعة الآمنة (Calculating safe capacity)
+- برنامج «إدارة الحشود في الفعاليات الرياضية – مسار مدير الحشود»، معهد إعداد القادة / وزارة الرياضة (مادة تدريبية غير منشورة للعموم)
+مصادر علم الحشود والحالات الدراسية مذكورة في صفحاتها، والقائمة الكاملة في صفحة عن الموقع.
+
+### إخلاء مسؤولية
+الموقع أداة مساعدة للتخطيط والتعلّم، ولا يُغني عن الأنظمة واللوائح الرسمية ولا عن اعتماد الجهة المختصة بالسلامة (مثل الدفاع المدني والجهات الأمنية وإدارة المنشأة) لأي سعة أو خطة. الأرقام التي تحسبها الأدوات تقديرية وتعتمد على صحة البيانات المدخلة.
+آخر تحديث: 2026-12-23
+
+
+# خطة الإخلاء والطوارئ للفعاليات – سعة الإخلاء وبروتوكول المراحل الأربع | دليل مدير الحشود
+URL: https://alioh.github.io/CMEC/evacuation-plan/
+
+## خطة الإخلاء والطوارئ للفعاليات
+خطة الإخلاء الجيدة تُكتب قبل الفعالية وتُختبر قبلها، لا تُرتجل في لحظة الحادث. هذه الصفحة تجمع ما تحتاجه: سعة الإخلاء الطارئ المحسوبة من مخارجك، وبنود خطة الطوارئ الديناميكية، وبنود جاهزيتها، مع مالك وموعد لكل بند.
+سعة الإخلاء تُحسب تلقائياً من بيانات المخارج وزمن الإخلاء في حاسبة السعة الآمنة؛ عدّلها هناك وستتحدث هنا.
+
+## بروتوكول الإخلاء بأربع مراحل
+
+- الكشف والتقدير: رصد الحادث وتقدير حجمه ومكانه.
+- القرار والتصعيد: من يملك القرار يقرر، ويُصعَّد حسب الحدود المتفق عليها.
+- التفعيل والتوجيه: إعلان الرسالة الموحدة، وفتح المسارات، وتوجيه الجمهور بالمنظمين واللوحات.
+- التفريغ والتحقق: التأكد من خلو المنطقة ووصول الجميع إلى مناطق آمنة.
+
+## الحدود ومن يملك القرار
+
+- الوصول إلى منطقة آمنة خلال 8 دقائق، و2.5 دقيقة للمناطق عالية الخطورة، مع مسارات خالية بنسبة 100%.
+- الإخلاء الجزئي يملكه مدير الحشود (A)، والإخلاء الشامل للقيادة الاستراتيجية أو قائد الحادث في ICS.
+- مسارات قرار مسبقة (إذا حدث كذا نفعل كذا) مع مؤشرات تفعيل لحظية لكل مسار.
+- تدريب الفرق ومحاكاة واحدة على الأقل مع متغيرات طارئة قبل الفعالية.
+سعة الإخلاء الطارئ = معدل تدفق المخارج (شخص/دقيقة) × زمن الإخلاء الطارئ بالدقائق، ومعدل التدفق = Σ (عدد المخارج × العرض بالمتر × 66 للدرج أو 82 للمستوي).
+
+## أسئلة شائعة
+
+### ما الزمن المستهدف للإخلاء؟
+وفق طريقة الحساب المستخدمة: الوصول إلى منطقة آمنة خلال 8 دقائق، و2.5 دقيقة للمناطق عالية الخطورة، مع إبقاء مسارات الإخلاء خالية بالكامل.
+
+### كيف تُحسب سعة الإخلاء الطارئ؟
+سعة الإخلاء الطارئ = معدل تدفق المخارج في الدقيقة × زمن الإخلاء بالدقائق. ومعدل التدفق = مجموع (عدد المخارج × العرض بالمتر × 66 للدرج أو 82 للمخارج المستوية).
+
+### من يقرر الإخلاء؟
+وفق مادة البرنامج: الإخلاء الجزئي يملكه مدير الحشود، والإخلاء الشامل للقيادة الاستراتيجية أو قائد الحادث في نظام ICS. حدّد ذلك مسبقاً في مصفوفة RACI.
+
+### ما مراحل بروتوكول الإخلاء؟
+أربع مراحل: الكشف والتقدير، ثم القرار والتصعيد، ثم التفعيل والتوجيه، ثم التفريغ والتحقق.
+
+### ماذا أفعل إذا أُغلق مخرج يوم الفعالية؟
+يُحسب المخرج المغلق صفراً. أعد حساب سعة الخروج والإخلاء، وإذا انخفضت السعة تحت عدد الحضور المتوقع للقطاع فاخفض الدخول إليه وحدّث الخطة وأبلغ الفرق.
+
+## أدوات أخرى في الموقع
+
+- قائمة التحقققائمة التحقق الكاملة بست مراحل مع مالك وموعد لكل بند.
+- حاسبة السعة الآمنةاحسب السعة الآمنة بطريقة الدليل الأخضر واعرف القيد الحاكم.
+- مصفوفة RACIمن ينفّذ ومن يملك القرار في كل قرار، مع فحص الأخطاء.
+- تقييم المخاطرمصفوفة الاحتمالية × الأثر، وخريطة التبعات ونقطة الرافعة.
+- يوم الفعاليةمستويات الإنذار، مؤقت القرار 5 دقائق، وسجل القرارات.
+- دروس الكوارثست كوارث حشود موثّقة ودروسها لمدير الحشود.
+- اختبر نفسكأسئلة تدريبية مع الإجابات والتعليل.
+- عن الموقعمن بنى الموقع، ومصادره، وإخلاء المسؤولية.
+
+## المصادر
+
+- الدليل الأخضر: Guide to Safety at Sports Grounds، الإصدار السادس (هيئة سلامة الملاعب الرياضية SGSA، 2018)
+- SGSA – حساب السعة الآمنة (Calculating safe capacity)
+- برنامج «إدارة الحشود في الفعاليات الرياضية – مسار مدير الحشود»، معهد إعداد القادة / وزارة الرياضة (مادة تدريبية غير منشورة للعموم)
+مصادر علم الحشود والحالات الدراسية مذكورة في صفحاتها، والقائمة الكاملة في صفحة عن الموقع.
+
+### إخلاء مسؤولية
+الموقع أداة مساعدة للتخطيط والتعلّم، ولا يُغني عن الأنظمة واللوائح الرسمية ولا عن اعتماد الجهة المختصة بالسلامة (مثل الدفاع المدني والجهات الأمنية وإدارة المنشأة) لأي سعة أو خطة. الأرقام التي تحسبها الأدوات تقديرية وتعتمد على صحة البيانات المدخلة.
+آخر تحديث: 2026-12-23
+
+
+# وضع يوم الفعالية – مستويات الإنذار ومؤقت القرار 5 دقائق وسجل القرارات | دليل مدير الحشود
+URL: https://alioh.github.io/CMEC/event-day/
+
+## وضع يوم الفعالية: الإنذار والقرار والتوثيق
+يوم الفعالية هو وقت التنفيذ والقرار السريع، لا وقت التخطيط. هذا الوضع يضع أمامك ما تحتاجه في شاشة واحدة: مستوى الإنذار الحالي، وإعلان الحادث وإنهاؤه، والاتصال المباشر بالجهات من مصفوفة RACI، ورصد علامات السلوك في الحشد، ورسائل جاهزة للجمهور، وسجل قرارات بوقت كل قرار.
+صُمّم للاستخدام على الجوال في غرفة العمليات أو في الميدان، ويعمل على بيانات الفعالية المحفوظة في متصفحك.
+
+## مستويات الإنذار الأربعة
+
+- أخضر: مراقبة روتينية.
+- أصفر: مراقبة معززة واستعداد.
+- برتقالي: تدخل استباقي ومراقبة لصيقة.
+- أحمر: تدخل فوري وتخصيص موارد عاجل.
+
+## علامات السلوك والرسائل الجاهزة
+سجّل علامات السلوك التي تلاحظها في الحشد، مثل التدافع عند نقطة أو تجمّع غير معتاد أو توتر بين مجموعات، مع المنطقة ووقت الرصد، لتبني صورة واضحة قبل أن يتصاعد الموقف. وتوفر الصفحة رسائل جاهزة للجمهور بالعربية والإنجليزية يمكن نسخها أو إرسالها عبر واتساب، حتى تصدر الرسالة الموحدة بسرعة ومن مصدر واحد.
+
+## مؤقت القرار وسجل القرارات
+عند ظهور موقف يحتاج قراراً، ابدأ قراراً جديداً فيبدأ مؤقت مدته 5 دقائق وفق دورة OODA: الملاحظة، والتوجيه، والقرار، والتنفيذ. سجّل الموقف والخيارات والقرار ومن اتخذه، وهل كان تحت نظام ICS. كل قرار يُحفظ بوقته في السجل، ويمكن تصدير السجل للمراجعة بعد الفعالية.
+
+## أدوات أخرى في الموقع
+
+- قائمة التحقققائمة التحقق الكاملة بست مراحل مع مالك وموعد لكل بند.
+- حاسبة السعة الآمنةاحسب السعة الآمنة بطريقة الدليل الأخضر واعرف القيد الحاكم.
+- مصفوفة RACIمن ينفّذ ومن يملك القرار في كل قرار، مع فحص الأخطاء.
+- تقييم المخاطرمصفوفة الاحتمالية × الأثر، وخريطة التبعات ونقطة الرافعة.
+- خطة الإخلاء والطوارئسعة الإخلاء الطارئ وبروتوكول الإخلاء بأربع مراحل.
+- دروس الكوارثست كوارث حشود موثّقة ودروسها لمدير الحشود.
+- اختبر نفسكأسئلة تدريبية مع الإجابات والتعليل.
+- عن الموقعمن بنى الموقع، ومصادره، وإخلاء المسؤولية.
+
+## المصادر
+
+- الدليل الأخضر: Guide to Safety at Sports Grounds، الإصدار السادس (هيئة سلامة الملاعب الرياضية SGSA، 2018)
+- SGSA – حساب السعة الآمنة (Calculating safe capacity)
+- برنامج «إدارة الحشود في الفعاليات الرياضية – مسار مدير الحشود»، معهد إعداد القادة / وزارة الرياضة (مادة تدريبية غير منشورة للعموم)
+مصادر علم الحشود والحالات الدراسية مذكورة في صفحاتها، والقائمة الكاملة في صفحة عن الموقع.
+
+### إخلاء مسؤولية
+الموقع أداة مساعدة للتخطيط والتعلّم، ولا يُغني عن الأنظمة واللوائح الرسمية ولا عن اعتماد الجهة المختصة بالسلامة (مثل الدفاع المدني والجهات الأمنية وإدارة المنشأة) لأي سعة أو خطة. الأرقام التي تحسبها الأدوات تقديرية وتعتمد على صحة البيانات المدخلة.
+آخر تحديث: 2026-12-23
+
+
+# دروس كوارث الحشود: هيلزبره وهيسل ولوف باريد وإيتايوون وغيرها | دليل مدير الحشود
+URL: https://alioh.github.io/CMEC/crowd-disasters/
+
+## دروس من كوارث الحشود
+أغلب كوارث الحشود لم تكن مفاجئة: سبقتها إشارات واضحة، وقرارات لم تُتخذ، وتصميم أو إدارة لم يتحملا الضغط. هذه ست حالات موثّقة، لكل منها صفحة فيها الحقائق الأساسية، وما حدث، وخط زمني، والأسباب، والربط بمفاهيم البرنامج، وبنود قائمة التحقق المرتبطة، وفيديوهات ومصادر.
+اقرأ النمط المشترك: سبب جذري في الحوكمة أو التصميم، وإشارة مبكرة تجاهلها أحد، وأداة كانت ستمنع الكارثة لو استُخدمت.
+
+## هيلزبره 1989
+تجمّع آلاف المشجعين أمام بوابات الدخول في طرف ليبينغز لين قبيل البداية، وبدل ضبط التدفق فُتحت بوابة خروج (C) فدخل نحو ألفي مشجع خلال دقائق واتجهوا عبر النفق المركزي إلى حظيرتين ممتلئتين أصلاً، دون أن يُغلق النفق. انتهى ذلك بأسوأ كارثة رياضية في تاريخ بريطانيا، ثم بسنوات من التضليل حتى برّأت التحقيقات الجماهير بالكامل.
+
+- السبب الجذري: لا مالك لقرار السعة
+- المؤشر المغفل: معدّل العبور مقابل المنتظرين
+- الأداة لمنع التكرار: RACI + السعة الآمنة
+السعة الآمنة وفصل التدفقات ووحدة القيادة قرارات حوكمة تُتخذ وتُملك مسبقاً.
+اقرأ الحالة كاملة ←
+
+## هيسل 1985
+قبل النهائي اخترق مشجعو ليفربول سياجاً واهياً يفصلهم عن القسم Z (المخصص نظرياً لجماهير محايدة والممتلئ فعلياً بمشجعي يوفنتوس)، فاندفع هؤلاء هرباً نحو جدار احتواء متهالك انهار تحت الضغط. الملعب كان قديماً ورديء الصيانة وسبق أن أخفق في عمليات تفتيش، ومع ذلك اعتُمد لاستضافة أكبر مباراة أندية في أوروبا.
+
+- السبب الجذري: اعتماد منشأة غير صالحة وفصل غير كافٍ
+- المؤشر المغفل: قذف الأشياء عبر الفصل
+- الأداة لمنع التكرار: قائمة البنية والفصل
+سلوك الجماهير المتنافسة يُدار بالتصميم والفصل الاستباقي قبل الاستجابة.
+اقرأ الحالة كاملة ←
+
+## لوف باريد 2010
+كان الوصول إلى ساحة المهرجان عبر أنفاق تنتهي بمنحدر واحد يُستخدم للدخول والخروج معاً. مع تدفق الزوار في الاتجاهين وإيقاف الحركة عند أطراف المنحدر، ارتفعت الكثافة حتى تحوّل الحشد إلى كتلة متموّجة، فتساقط الناس فوق بعضهم. الدراسات العلمية لاحقاً نفت أن السبب «ذعر» وأثبتت أنه فشل منظومي ناتج عن تراكم عوامل.
+
+- السبب الجذري: نقطة فشل مفردة (منفذ وحيد)
+- المؤشر المغفل: تباطؤ التدفق عند المنحدر
+- الأداة لمنع التكرار: عتبات الإنذار بالبيانات
+تصميم التدفق قرار مخاطر استراتيجي؛ المنفذ الوحيد يُزال في مرحلة التصميم.
+اقرأ الحالة كاملة ←
+
+## بورسعيد 2012
+بعد صافرة النهاية اقتحم آلاف من جماهير الفريق المضيف الملعب ومدرج الضيوف، مستخدمين أسلحة بيضاء وحجارة وألعاباً نارية. كانت هناك مؤشرات مسبقة (تهديدات علنية قبل المباراة وقذف ونزول متكرر خلال اللعب)، لكن الخطة لم تُفعَّل، وانحبس كثير من مشجعي الضيوف لأن بوابات المدرج لم تُفتح، فمات بعضهم سحقاً.
+
+- السبب الجذري: مؤشرات بلا تفعيل
+- المؤشر المغفل: النزول المتكرر إلى الملعب
+- الأداة لمنع التكرار: مصفوفة التحديث + RACI
+خطة لا تُفعَّل عند المؤشر الصحيح = لا خطة؛ والفجوة بين الجهات أخطر من ضعف جهة واحدة.
+اقرأ الحالة كاملة ←
+
+## ستاد دو فرانس 2022
+إضراب في أحد خطّي القطار حوّل آلاف المشجعين إلى محطة واحدة، ومنها إلى مسار ضيق ينتهي بنقطة فحص أولي استُخدمت أيضاً لفحص التذاكر فانسدّت. تكوّنت اختناقات خطرة، وأطلقت الشرطة الغاز المسيل للدموع ورذاذ الفلفل على جماهير محشورة، بينما أُعلن في الملعب أن التأخير سببه «تأخر وصول الجماهير». المراجعة المستقلة حمّلت يويفا «المسؤولية الأساسية» وقالت إنه من اللافت أن أحداً لم يمت.
+
+- السبب الجذري: لا إشراف موحّد
+- المؤشر المغفل: تكدّس عند نقطة التفتيش
+- الأداة لمنع التكرار: خطة اتصال + قائمة الامتثال
+الرسالة الأولى الخاطئة أعلى كلفة من صمت مدروس قصير؛ ونزاهة التذاكر التزام.
+اقرأ الحالة كاملة ←
+
+## إيتايوون 2022
+تجمّع عشرات الآلاف في شوارع إيتايوون للاحتفال بالهالوين دون جهة منظِّمة، فلم تُعدّ خطة لإدارة الحشود. امتلأ زقاق ضيق منحدر بجوار فندق هاملتون بتدفقات من أكثر من اتجاه، ووصلت بلاغات عن خطورة الازدحام منذ ساعات المساء الأولى دون إجراءات فعالة. نحو الساعة 22:15 سقط أشخاص على المنحدر فتتابع السقوط وانحشر المئات، ومات أغلب الضحايا اختناقاً بالانضغاط. صعّب ضيق الزقاق والزحام وصول فرق الإنقاذ.
+
+- السبب الجذري: تجمع كبير بلا منظّم ولا مالك لخطة الحشود
+- المؤشر المغفل: بلاغات متكررة عن ازدحام خطر لساعات
+- الأداة لمنع التكرار: الحوكمة + مراقبة الكثافة
+غياب المنظّم لا يلغي الحاجة لخطة؛ الكثافة في الممرات الضيقة المنحدرة تُضبط عند المداخل قبل أن تصبح قاتلة.
+اقرأ الحالة كاملة ←
+
+## أدوات أخرى في الموقع
+
+- قائمة التحقققائمة التحقق الكاملة بست مراحل مع مالك وموعد لكل بند.
+- حاسبة السعة الآمنةاحسب السعة الآمنة بطريقة الدليل الأخضر واعرف القيد الحاكم.
+- مصفوفة RACIمن ينفّذ ومن يملك القرار في كل قرار، مع فحص الأخطاء.
+- تقييم المخاطرمصفوفة الاحتمالية × الأثر، وخريطة التبعات ونقطة الرافعة.
+- خطة الإخلاء والطوارئسعة الإخلاء الطارئ وبروتوكول الإخلاء بأربع مراحل.
+- يوم الفعاليةمستويات الإنذار، مؤقت القرار 5 دقائق، وسجل القرارات.
+- اختبر نفسكأسئلة تدريبية مع الإجابات والتعليل.
+- عن الموقعمن بنى الموقع، ومصادره، وإخلاء المسؤولية.
+
+## المصادر
+
+- الدليل الأخضر: Guide to Safety at Sports Grounds، الإصدار السادس (هيئة سلامة الملاعب الرياضية SGSA، 2018)
+- SGSA – حساب السعة الآمنة (Calculating safe capacity)
+- برنامج «إدارة الحشود في الفعاليات الرياضية – مسار مدير الحشود»، معهد إعداد القادة / وزارة الرياضة (مادة تدريبية غير منشورة للعموم)
+مصادر علم الحشود والحالات الدراسية مذكورة في صفحاتها، والقائمة الكاملة في صفحة عن الموقع.
+
+### إخلاء مسؤولية
+الموقع أداة مساعدة للتخطيط والتعلّم، ولا يُغني عن الأنظمة واللوائح الرسمية ولا عن اعتماد الجهة المختصة بالسلامة (مثل الدفاع المدني والجهات الأمنية وإدارة المنشأة) لأي سعة أو خطة. الأرقام التي تحسبها الأدوات تقديرية وتعتمد على صحة البيانات المدخلة.
+آخر تحديث: 2026-12-23
+
+
+# اختبر نفسك في إدارة الحشود – أسئلة تدريبية مع الإجابات | دليل مدير الحشود
+URL: https://alioh.github.io/CMEC/quiz/
+
+## اختبر نفسك في إدارة الحشود
+أسئلة تدريبية على أهم أفكار إدارة الحشود، مع الإجابة والتعليل ورابط لشرح كل موضوع. الأسئلة مستوحاة من أفكار برنامج مدير الحشود وليست منقولة منه، ومعها أسئلة إضافية من أبحاث علم الحشود العالمية مثل الكثافة ونموذج DIM-ICE وكارثة إيتايوون.
+تتكون الصفحة من: أسئلة صح وخطأ، وأسئلة اختيار من متعدد، وأسئلة وصفية بإجابات نموذجية، وتمرين على مصفوفة RACI، ودراسة حالة تحسب فيها السعة الآمنة وتحدد المخاطر ونقطة الرافعة. إجاباتك لا تُحفظ ولا تُرسل.
+اختر إجابتك أولاً ثم اقرأ التعليل، وإذا أخطأت فافتح الشرح المرتبط بالسؤال في المحتوى التعليمي. في الأسئلة الوصفية فكّر في إجابتك قبل فتح الإجابة النموذجية، وفي تمرين RACI اختر لكل جهة دورها ثم اضغط «تحقق» لمقارنة اختياراتك بالإجابة الصحيحة.
+
+## مواضيع الأسئلة
+تغطي الأسئلة المراحل الست لقائمة التحقق ومفاهيم علم الحشود:
+
+- الحوكمة والأدوار
+- السعة الآمنة والتصميم والتدفق
+- المخاطر والاستعداد للطوارئ
+- الحماية والوصول والتواصل والتنسيق
+- يوم الفعالية وإدارة الأزمة
+- ما بعد الفعالية والتحسين المستمر
+- الكثافة وفيزياء الحشود
+- سلوك الحشود وعلم النفس
+- نماذج تحليل وتخطيط الحشود
+
+## أدوات أخرى في الموقع
+
+- قائمة التحقققائمة التحقق الكاملة بست مراحل مع مالك وموعد لكل بند.
+- حاسبة السعة الآمنةاحسب السعة الآمنة بطريقة الدليل الأخضر واعرف القيد الحاكم.
+- مصفوفة RACIمن ينفّذ ومن يملك القرار في كل قرار، مع فحص الأخطاء.
+- تقييم المخاطرمصفوفة الاحتمالية × الأثر، وخريطة التبعات ونقطة الرافعة.
+- خطة الإخلاء والطوارئسعة الإخلاء الطارئ وبروتوكول الإخلاء بأربع مراحل.
+- يوم الفعاليةمستويات الإنذار، مؤقت القرار 5 دقائق، وسجل القرارات.
+- دروس الكوارثست كوارث حشود موثّقة ودروسها لمدير الحشود.
+- عن الموقعمن بنى الموقع، ومصادره، وإخلاء المسؤولية.
+
+## المصادر
+
+- الدليل الأخضر: Guide to Safety at Sports Grounds، الإصدار السادس (هيئة سلامة الملاعب الرياضية SGSA، 2018)
+- SGSA – حساب السعة الآمنة (Calculating safe capacity)
+- برنامج «إدارة الحشود في الفعاليات الرياضية – مسار مدير الحشود»، معهد إعداد القادة / وزارة الرياضة (مادة تدريبية غير منشورة للعموم)
+مصادر علم الحشود والحالات الدراسية مذكورة في صفحاتها، والقائمة الكاملة في صفحة عن الموقع.
+
+### إخلاء مسؤولية
+الموقع أداة مساعدة للتخطيط والتعلّم، ولا يُغني عن الأنظمة واللوائح الرسمية ولا عن اعتماد الجهة المختصة بالسلامة (مثل الدفاع المدني والجهات الأمنية وإدارة المنشأة) لأي سعة أو خطة. الأرقام التي تحسبها الأدوات تقديرية وتعتمد على صحة البيانات المدخلة.
+آخر تحديث: 2026-12-23
+
+
+# عن دليل مدير الحشود – من بناه ومصادره وإخلاء المسؤولية | دليل مدير الحشود
+URL: https://alioh.github.io/CMEC/about/
+
+## عن دليل مدير الحشود
+دليل مدير الحشود (Crowd Manager Event Checklist – CMEC) أداة مجانية مفتوحة المصدر بناها Ali Alohali، مطوّر ويب مستقل، كمرجع عملي بعد دراسته برنامج «إدارة الحشود في الفعاليات الرياضية – مسار مدير الحشود» من معهد إعداد القادة ووزارة الرياضة.
+المحتوى التعليمي وقائمة التحقق مقتبسان بتصرّف ومُعدّلان من أفكار البرنامج، ومعهما مفاهيم من مراجع عالمية في سلامة الحشود، أبرزها الدليل الأخضر لسلامة الملاعب الرياضية، وأبحاث علم الحشود المذكورة في المصادر. الموقع ليس منتجاً رسمياً للمعهد أو الوزارة.
+يُحدَّث الموقع عند إضافة محتوى أو أدوات جديدة، ويظهر تاريخ آخر تحديث أسفل كل صفحة. الهدف أن يجد مدير الحشود والمنظّم في مكان واحد ما يحتاجه للتخطيط: قائمة تحقق، وأدوات حساب، وشرحاً مبسطاً، ودروساً من حوادث حقيقية.
+
+## الخصوصية
+بيانات خططك تُحفظ في متصفحك فقط (localStorage) ولا تُرسل لأي خادم. يستخدم الموقع Google Analytics لإحصاء الزيارات واستخدام الأدوات بشكل مجمّع فقط، دون إرسال محتوى خططك.
+
+## الشيفرة المصدرية
+الموقع مفتوح المصدر على GitHub: github.com/alioh/CMEC. الاقتراحات والتصحيحات مرحّب بها عبر صفحة المشروع أو عبر alioh.com.
+
+## أدوات أخرى في الموقع
+
+- قائمة التحقققائمة التحقق الكاملة بست مراحل مع مالك وموعد لكل بند.
+- حاسبة السعة الآمنةاحسب السعة الآمنة بطريقة الدليل الأخضر واعرف القيد الحاكم.
+- مصفوفة RACIمن ينفّذ ومن يملك القرار في كل قرار، مع فحص الأخطاء.
+- تقييم المخاطرمصفوفة الاحتمالية × الأثر، وخريطة التبعات ونقطة الرافعة.
+- خطة الإخلاء والطوارئسعة الإخلاء الطارئ وبروتوكول الإخلاء بأربع مراحل.
+- يوم الفعاليةمستويات الإنذار، مؤقت القرار 5 دقائق، وسجل القرارات.
+- دروس الكوارثست كوارث حشود موثّقة ودروسها لمدير الحشود.
+- اختبر نفسكأسئلة تدريبية مع الإجابات والتعليل.
+
+## المصادر
+
+- الدليل الأخضر: Guide to Safety at Sports Grounds، الإصدار السادس (هيئة سلامة الملاعب الرياضية SGSA، 2018)
+- SGSA – حساب السعة الآمنة (Calculating safe capacity)
+- برنامج «إدارة الحشود في الفعاليات الرياضية – مسار مدير الحشود»، معهد إعداد القادة / وزارة الرياضة (مادة تدريبية غير منشورة للعموم)
+- Still وآخرون (2020): نموذج DIM-ICE لتحليل مخاطر الحشود
+- Fruin (1971): مستويات الخدمة للمشاة (Level of Service)
+- جامعة ساسكس: أثر الهوية الاجتماعية على الإخلاء في الطوارئ الجماعية
+
+### إخلاء مسؤولية
+الموقع أداة مساعدة للتخطيط والتعلّم، ولا يُغني عن الأنظمة واللوائح الرسمية ولا عن اعتماد الجهة المختصة بالسلامة (مثل الدفاع المدني والجهات الأمنية وإدارة المنشأة) لأي سعة أو خطة. الأرقام التي تحسبها الأدوات تقديرية وتعتمد على صحة البيانات المدخلة.
+آخر تحديث: 2026-12-23

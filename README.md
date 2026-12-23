@@ -5,59 +5,55 @@
 <h1 align="center">دليل مدير الحشود<br>Crowd Manager Event Checklist (CMEC)</h1>
 
 <p align="center">
-  <a href="https://alioh.github.io/CMEC/"><b>افتح الموقع / Open the site</b></a>
+  <a href="https://alioh.github.io/CMEC/"><b>افتح الموقع بالعربية</b></a>
   ·
-  <a href="https://alioh.github.io/CMEC/?lang=en">English</a>
+  <a href="https://alioh.github.io/CMEC/en/"><b>Open the site in English</b></a>
 </p>
 
 ---
 
 ## نبذة
 
-موقع مجاني بالعربية والإنجليزية يساعد مدير الحشود على **التعلّم** ثم **بناء خطة عمل** لأي فعالية، سواء كانت مباراة أو حفلاً أو مهرجاناً أو معرضاً أو تجمعاً عاماً، ومتابعتها حتى يوم الحدث وما بعده.
-
-أصل المحتوى برنامج «إدارة الحشود في الفعاليات الرياضية – مسار مدير الحشود» (معهد إعداد القادة / وزارة الرياضة)، ولذلك أمثلته ودراسات الحالة من الملاعب. لكن المبادئ نفسها (السعة الآمنة، ملكية القرار، المخاطر، التواصل، الإخلاء) تنطبق على أي فعالية فيها حشود.
-
-**ماذا يمكنك أن تفعل؟**
-- **قائمة التحقق:** 6 مراحل (الحوكمة، السعة والتدفق، المخاطر والطوارئ، الحماية والتواصل، يوم الفعالية، ما بعد الفعالية)، لكل بند مالك ومهلة.
-- **أدوات عملية:** حاسبة السعة الآمنة (معادلات الدليل الأخضر)، مصفوفة RACI، مصفوفة المخاطر وخريطة التبعات ونقطة الرافعة، ووضع يوم الفعالية مع أزرار اتصال وواتساب مباشرة لكل جهة حسب RACI.
-- **المحتوى التعليمي:** شرح لكل موضوع في القائمة: ما هو، ولماذا يهم، وكيف تنفّذه، والأخطاء الشائعة.
-- **اختبر نفسك:** أسئلة تدريبية على أهم أفكار البرنامج (صح/خطأ، اختيار من متعدد، تمرين RACI، ودراسة حالة للسعة والمخاطر ونقطة الرافعة) مع الإجابة والتعليل.
-- **دراسات حالة:** كوارث ملاعب ومهرجانات (هيلزبره، هيسل، لوف باريد، بورسعيد، ستاد دو فرانس)، بتسلسل زمني ومصادر.
-- **المشاركة:** رسالة واتساب، صورة، أو PDF، ومشاركة الفعالية كاملة برابط أو ملف.
-
-بيانات خططك تُحفظ في متصفحك فقط، ولا تُرسل لأي خادم. يستخدم الموقع Google Analytics لإحصاء الزيارات فقط.
+دليل مدير الحشود أداة ويب مجانية بالعربية والإنجليزية لمدير الحشود في أي فعالية، سواء كانت مباراة أو حفلاً أو مهرجاناً أو معرضاً أو تجمعاً عاماً: قائمة تحقق من ست مراحل مع مالك وموعد لكل بند، وحاسبة السعة الآمنة بطريقة الدليل الأخضر، ومصفوفة RACI، وتقييم المخاطر ونقطة الرافعة، وخطة الإخلاء والطوارئ، ووضع يوم الفعالية، ودروس من كوارث الحشود، وأسئلة تدريبية. المحتوى مقتبس بتصرّف من برنامج «إدارة الحشود في الفعاليات الرياضية – مسار مدير الحشود» (معهد إعداد القادة / وزارة الرياضة)، وبيانات الخطط تُحفظ في المتصفح فقط.
 
 ## Overview
 
-A free Arabic/English site that helps a crowd manager **learn** and then **build an action plan** for any event, whether a match, concert, festival, exhibition or public gathering, and follow it through to event day and beyond.
+The Crowd Manager Event Checklist is a free Arabic/English web tool for crowd managers at any event, whether a match, concert, festival, exhibition or public gathering: a six-phase checklist with an owner and due date for every item, a safe capacity calculator using the Green Guide method, a RACI matrix, risk assessment with a leverage point, an evacuation and emergency plan, an event-day mode, lessons from crowd disasters and practice questions. The content is adapted from the “Crowd Management in Sports Events – Crowd Manager track” programme (Leaders Development Institute / Ministry of Sport), and plan data is stored only in the browser.
 
-The content comes from the "Crowd Management in Sports Events – Crowd Manager track" programme (Leaders Development Institute / Ministry of Sport), so its examples and case studies come from stadiums. The same principles (safe capacity, decision ownership, risk, communication, evacuation) apply to any crowded event.
+## الأدوات / Tools
 
-**What you can do**
-- **Checklist:** 6 phases (governance, capacity and flow, risk and emergency, safeguarding and communication, event day, post-event), with an owner and deadline for each item.
-- **Practical tools:** Green Guide safe-capacity calculator, RACI matrix, risk matrix with a consequence map and leverage point, and event-day mode with direct call and WhatsApp buttons for each agency by RACI.
-- **Learning content:** every checklist topic explained: what it is, why it matters, how to do it, and common mistakes.
-- **Test yourself:** practice questions on the programme's key ideas (true/false, multiple choice, a RACI exercise, and a capacity, risk and leverage case study) with answers and reasoning.
-- **Case studies:** stadium and festival disasters (Hillsborough, Heysel, Love Parade, Port Said, Stade de France), with timelines and sources.
-- **Sharing:** WhatsApp message, image or PDF, and full-event sharing by link or file.
-
-Your plan data stays in your browser only and is never sent to a server. The site uses Google Analytics only to count visits.
-
-## Files
-
-| File | Purpose |
+| الأداة | Tool |
 |---|---|
-| `index.html` | The complete site (data, styles and script in one file) |
-| `logo.svg`, `og.png` | Logo and social preview image |
-| `robots.txt`, `sitemap.xml` | Search engine files |
+| [قائمة التحقق](https://alioh.github.io/CMEC/checklist/) | [Checklist](https://alioh.github.io/CMEC/en/checklist/) |
+| [حاسبة السعة الآمنة](https://alioh.github.io/CMEC/capacity-calculator/) | [Safe capacity calculator](https://alioh.github.io/CMEC/en/capacity-calculator/) |
+| [مصفوفة RACI](https://alioh.github.io/CMEC/raci-matrix/) | [RACI matrix](https://alioh.github.io/CMEC/en/raci-matrix/) |
+| [تقييم المخاطر](https://alioh.github.io/CMEC/risk-assessment/) | [Risk assessment](https://alioh.github.io/CMEC/en/risk-assessment/) |
+| [خطة الإخلاء والطوارئ](https://alioh.github.io/CMEC/evacuation-plan/) | [Evacuation & emergency plan](https://alioh.github.io/CMEC/en/evacuation-plan/) |
+| [يوم الفعالية](https://alioh.github.io/CMEC/event-day/) | [Event day](https://alioh.github.io/CMEC/en/event-day/) |
+| [دروس الكوارث](https://alioh.github.io/CMEC/crowd-disasters/) | [Disaster lessons](https://alioh.github.io/CMEC/en/crowd-disasters/) |
+| [اختبر نفسك](https://alioh.github.io/CMEC/quiz/) | [Self-test](https://alioh.github.io/CMEC/en/quiz/) |
+| [عن الموقع](https://alioh.github.io/CMEC/about/) | [About](https://alioh.github.io/CMEC/en/about/) |
 
-Use `?lang=en` or `?lang=ar` to open in a specific language.
+## Structure and build
+
+The site is static (GitHub Pages). Every page exists in Arabic (`/CMEC/…`) and English (`/CMEC/en/…`) with its own title, description, canonical, hreflang, Open Graph tags and JSON-LD.
+
+| Path | Purpose |
+|---|---|
+| `src/` | Sources: `app.html` (layout and styles), `app.js` (the app), `data.js`, `cases.js`, `guide.js`, `quiz.js` (content), `site_content.py` (all static page text in both languages), `build.py` |
+| `index.html`, `*/index.html`, `en/**` | Generated pages (do not edit by hand) |
+| `assets/cmec.js`, `assets/cmec.css` | Generated shared app bundle |
+| `sitemap.xml`, `llms.txt`, `llms-full.txt`, `404.html`, `robots.txt` | Generated crawling files |
+| `logo.svg`, `og.png` | Logo and social preview image |
+
+To rebuild after a change: `cd src && python3 build.py` (needs Python 3 and Node.js). It writes the generated files to the repository root. Update `MODIFIED` in `build.py` when page text changes.
+
+Suggested GitHub topics: `crowd-management`, `crowd-safety`, `event-management`, `safety-checklist`, `risk-assessment`, `saudi-arabia`, `arabic`.
+
+## Disclaimer
+
+The site supports planning and learning; it does not replace official regulations or the approval of the competent safety authority for any capacity or plan.
 
 ## AI Disclosure
 
 This application was built using AI assistance. While the logic and scaffolding were generated by AI, the architecture, prompt engineering, and final reviews were guided by a human.
-
----
-
-<p align="center">Built as a reference by <a href="https://alioh.com">alioh.com</a></p>
