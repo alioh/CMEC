@@ -15,6 +15,8 @@ PUBLISHED = "2026-12-10"   # first public commit
 MODIFIED = "2026-12-23"    # last content change (update when page text changes)
 # Google Search Console HTML-file verification: set to ("googleXXXX.html", "google-site-verification: googleXXXX.html")
 GSC_VERIFICATION = None
+# Google Search Console meta-tag verification (added to the Arabic home page /CMEC/ only)
+GSC_META = '<meta name="google-site-verification" content="gbu-u2MGIQ5LHElnj4eJzDLq25MNBeVJpCPSyAx6qXQ" />'
 
 SRC = os.path.dirname(os.path.abspath(__file__))
 # Output: dist/ when run from a working folder; the repo root when run from the repo's src/ folder
@@ -215,7 +217,7 @@ def page(key, lang):
 <meta name="description" content="{E(d["desc"])}">
 <meta name="author" content="{AUTHOR["name"]}">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<link rel="canonical" href="{abs_url(key, lang)}">
+{GSC_META + chr(10) if key == "home" and lang == "ar" else ""}<link rel="canonical" href="{abs_url(key, lang)}">
 <link rel="alternate" hreflang="ar" href="{abs_url(key, "ar")}">
 <link rel="alternate" hreflang="en" href="{abs_url(key, "en")}">
 <link rel="alternate" hreflang="x-default" href="{abs_url(key, "ar")}">
